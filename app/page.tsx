@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
+import ResenaGoogle from "./components/ResenaGoogle";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 
 export const metadata: Metadata = {
@@ -379,6 +380,10 @@ export default function Home() {
           <p>Hablo español e inglés.</p>
         </div>
       </section>
+
+      <div className="max-w-4xl mx-auto px-6">
+        <ResenaGoogle />
+      </div>
 
       {/* ZONAS */}
       <section className="max-w-6xl mx-auto px-6 py-20">

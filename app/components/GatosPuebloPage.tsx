@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
+import ResenaGoogle from "./ResenaGoogle";
 
 type Faq = { q: string; a: string };
 
@@ -106,6 +107,8 @@ export default function GatosPuebloPage({
       </p>
 
       <MedicacionInfo animal="tu gato" />
+
+      <ResenaGoogle />
 
       <h2 className="text-2xl font-semibold mb-4">Sobre mí</h2>
       <p className="mb-8">

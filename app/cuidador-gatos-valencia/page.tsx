@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import MedicacionInfo from "../components/MedicacionInfo";
 import { barrios } from "./barrios";
+import ResenaGoogle from "../components/ResenaGoogle";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
 const title = "Cat sitter en Valencia | Cuidador de gatos a domicilio | KuidaPet";
@@ -174,6 +175,8 @@ export default function CuidadorGatosValencia() {
           </div>
         ))}
       </div>
+
+      <ResenaGoogle />
 
       <h2 className="text-2xl font-semibold mb-4">Solicitar información</h2>
       <p className="mb-6">
