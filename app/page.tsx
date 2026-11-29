@@ -703,6 +703,9 @@ export default function Home() {
       <a href="/cookies" className="hover:text-green-600">
         Política de Cookies
       </a>
+      <a href="/condiciones-de-reserva" className="hover:text-green-600">
+  Reservas y cancelación
+</a>
 
     </div>
 
