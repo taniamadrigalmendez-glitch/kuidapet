@@ -1,9 +1,21 @@
 import Link from "next/link";
+import { barrios } from "../cuidador-gatos-valencia/barrios";
 
 const grupos = [
   {
+    titulo: "Valencia capital (solo gatos)",
+    enlaces: [
+      { href: "/cuidador-gatos-valencia", texto: "Cuidador de gatos en Valencia" },
+      ...barrios.map((b) => ({
+        href: `/cuidador-gatos-valencia/${b.slug}`,
+        texto: `Gatos en ${b.nombre}`,
+      })),
+    ],
+  },
+  {
     titulo: "Alginet",
     enlaces: [
+      { href: "/cuidador-gatos-alginet", texto: "Cuidador de gatos en Alginet" },
       { href: "/cuidador-mascotas-alginet", texto: "Cuidado de mascotas en Alginet" },
       { href: "/cuidador-perros-alginet", texto: "Cuidador de perros en Alginet" },
       { href: "/paseador-perros-alginet", texto: "Paseador de perros en Alginet" },
@@ -12,6 +24,7 @@ const grupos = [
   {
     titulo: "Benifaió",
     enlaces: [
+      { href: "/cuidador-gatos-benifaio", texto: "Cuidador de gatos en Benifaió" },
       { href: "/cuidador-mascotas-benifaio", texto: "Cuidado de mascotas en Benifaió" },
       { href: "/cuidador-perros-benifaio", texto: "Cuidador de perros en Benifaió" },
       { href: "/paseador-perros-benifaio", texto: "Paseador de perros en Benifaió" },
@@ -21,7 +34,6 @@ const grupos = [
     titulo: "Más zonas y servicios",
     enlaces: [
       { href: "/cuidador-mascotas-ribera-alta", texto: "Cuidador de mascotas en la Ribera Alta" },
-      { href: "/cuidador-gatos-valencia", texto: "Cuidador de gatos a domicilio" },
       { href: "/condiciones-de-reserva", texto: "Reservas y cancelación" },
     ],
   },
@@ -31,7 +43,7 @@ export default function EnlacesServicios() {
   return (
     <section className="max-w-6xl mx-auto px-6 py-12">
       <h2 className="text-3xl font-bold text-center mb-8">Servicios por zona</h2>
-      <div className="grid gap-6 md:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
         {grupos.map((g) => (
           <div key={g.titulo} className="rounded-2xl border border-gray-200 bg-gray-50 p-6">
             <h3 className="text-xl font-semibold mb-3">{g.titulo}</h3>

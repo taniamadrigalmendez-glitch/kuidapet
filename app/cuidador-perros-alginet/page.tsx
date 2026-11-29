@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-perros-alginet";
 const title = "Cuidador de perros a domicilio en Alginet | KuidaPet";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 const faqs = [
@@ -32,7 +33,7 @@ const faqs = [
   },
   {
     q: "¿Puedes dar medicación a mi perro?",
-    a: "Sí, siguiendo las pautas del veterinario. La medicación sencilla está incluida y la compleja tiene un suplemento de 3 € por visita.",
+    a: "Sí, siguiendo las pautas del veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita.",
   },
 ];
 
@@ -65,7 +66,7 @@ export default function Page() {
         <li>Salida corta para necesidades y seguimiento.</li>
         <li>Medicación pautada por el veterinario.</li>
         <li>Fotos, vídeos e informe personalizado.</li>
-        <li>Riego de plantas incluido sin coste adicional.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
       <h2>Para quién es este servicio</h2>
@@ -93,6 +94,9 @@ export default function Page() {
         el <Link href="/cuidador-mascotas-alginet">cuidado de mascotas a domicilio en Alginet</Link>.
         Si vives en Benifaió, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link>.
       </p>
+
+      <MedicacionInfo animal="tu perro" />
+
 
       <h2>Preguntas frecuentes</h2>
       {faqs.map((f) => (

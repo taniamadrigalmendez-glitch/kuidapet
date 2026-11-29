@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://kuidapet.es"),
 
   title:
-    "KuidaPet | Cuidado de mascotas a domicilio en Valencia y la Ribera Alta",
+    "KuidaPet | Cuidador de gatos y mascotas a domicilio en Valencia y la Ribera Alta",
 
   description:
     "Cuidado profesional de gatos, perros y pequeñas mascotas a domicilio. Visitas, administración de medicación, fotos, vídeos e informes en Alginet, Benifaió y la Ribera Alta (paseos en Alginet y Benifaió). En Valencia capital, cuidado de gatos a domicilio.",
@@ -33,12 +33,14 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "KuidaPet | Cuidado de mascotas a domicilio en Valencia y la Ribera Alta",
+      "KuidaPet | Cuidador de gatos y mascotas a domicilio en Valencia y la Ribera Alta",
 
     description:
       "Visitas a domicilio para gatos, perros y pequeñas mascotas. Medicación, fotos, vídeos, informes y riego de plantas incluido.",
 
     siteName: "KuidaPet",
+
+    images: ["/logo-kuidapet.png"],
 
     locale: "es_ES",
 

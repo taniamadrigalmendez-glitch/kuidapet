@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-perros-benifaio";
 const title = "Cuidador de perros a domicilio en Benifaió | KuidaPet";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 const faqs = [
@@ -28,7 +29,7 @@ const faqs = [
   },
   {
     q: "¿Puedes darle medicación a mi perro?",
-    a: "Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla está incluida y la compleja tiene un suplemento de 3 € por visita.",
+    a: "Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita.",
   },
   {
     q: "¿Mi perro se queda en tu casa?",
@@ -66,7 +67,7 @@ export default function Page() {
         <li>Medicación siguiendo las pautas del veterinario.</li>
         <li>Limpieza básica.</li>
         <li>Fotos, vídeos e informe personalizado.</li>
-        <li>Riego de plantas incluido sin coste adicional.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
       <h2>Cómo funciona</h2>
@@ -91,9 +92,12 @@ export default function Page() {
       <h2>Otros servicios en Benifaió</h2>
       <p>
         También ofrezco <Link href="/paseador-perros-benifaio">paseos para perros en Benifaió</Link> y
-        cuidado de <Link href="/cuidador-mascotas-benifaio">gatos y pequeñas mascotas</Link>. Si vives
+        cuidado de <Link href="/cuidador-gatos-benifaio">gatos</Link> y <Link href="/cuidador-mascotas-benifaio">pequeñas mascotas</Link>. Si vives
         en Alginet, mira el <Link href="/cuidador-perros-alginet">cuidado de perros en Alginet</Link>.
       </p>
+
+      <MedicacionInfo animal="tu perro" />
+
 
       <h2>Preguntas frecuentes</h2>
       {faqs.map((f) => (

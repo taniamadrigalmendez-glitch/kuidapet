@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-alginet";
 const title = "Cuidador de mascotas a domicilio en Alginet | KuidaPet";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 const faqs = [
@@ -24,7 +25,7 @@ const faqs = [
   },
   {
     q: "¿Puedes darle medicación a mi mascota?",
-    a: "Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla está incluida en la visita y la compleja tiene un suplemento de 3 € por visita. También existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.",
+    a: "Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita. También existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.",
   },
   {
     q: "¿Recibiré fotos y vídeos de mi mascota?",
@@ -36,7 +37,7 @@ const faqs = [
   },
   {
     q: "¿Riegas las plantas?",
-    a: "Sí. El riego de plantas está incluido sin coste adicional durante las visitas programadas.",
+    a: "Sí, es un extra gratis: durante las visitas programadas riego tus plantas sin coste adicional, para que al volver encuentres la casa como la dejaste.",
   },
 ];
 
@@ -67,7 +68,7 @@ export default function Page() {
       <p>
         Alimentación, agua fresca, limpieza del arenero, compañía, enriquecimiento ambiental,
         administración de medicación y envío de fotos y vídeos durante las visitas. Más información en
-        la página de <Link href="/cuidador-gatos-valencia">cuidado de gatos a domicilio</Link>.
+        la página de <Link href="/cuidador-gatos-alginet">cuidador de gatos en Alginet</Link>.
       </p>
 
       <h2>Servicios para perros</h2>
@@ -92,7 +93,7 @@ export default function Page() {
         <li>Administración de medicación cuando sea necesaria.</li>
         <li>Fotos y vídeos durante cada visita.</li>
         <li>Informe personalizado.</li>
-        <li>Riego de plantas incluido.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
       <h2>Tarifas en Alginet</h2>
@@ -132,6 +133,9 @@ export default function Page() {
       <p>
         Si vives en Benifaió, consulta el <Link href="/cuidador-mascotas-benifaio">cuidado de mascotas en Benifaió</Link>.
       </p>
+
+      <MedicacionInfo animal="tu mascota" />
+
 
       <h2>Preguntas frecuentes</h2>
       {faqs.map((f) => (

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 const celda = { border: "1px solid #d1d5db", padding: "10px 14px", textAlign: "left" as const };

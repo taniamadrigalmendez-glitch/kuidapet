@@ -1,6 +1,7 @@
-import Image from "next/image";
 import type { Metadata } from "next";
+import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
+import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -15,19 +16,21 @@ export default function Home() {
 <div className="flex justify-center mb-0">
   <img
     src="/logo-kuidapet.png"
-    alt="KuidaPet"
+    alt="KuidaPet, cuidado de gatos y mascotas a domicilio"
+    width={384}
+    height={384}
     className="w-72 md:w-96 h-auto"
   />
 </div>
 
         <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight text-center">
-  Cuidado de mascotas a domicilio en Alginet, Benifaió, Valencia y la Ribera Alta
+  Cuidador de gatos y mascotas a domicilio en Valencia, Alginet, Benifaió y la Ribera Alta
 </h1>
 
         <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-10 text-center">
-  Servicio profesional de cuidado de gatos, perros y pequeñas mascotas a domicilio
-  en Alginet, Benifaió, Valencia y la Ribera Alta. Visitas personalizadas,
-  medicación, fotos, vídeos e informes durante cada servicio.
+  Cuido a tu gato en su propia casa en Valencia capital (zona Avenida Pérez Galdós)
+  y en la Ribera Alta, donde también atiendo perros y pequeñas mascotas. Visitas
+  personalizadas, medicación, fotos, vídeos e informe en cada servicio.
 </p>
 
 
@@ -35,7 +38,7 @@ export default function Home() {
           <div>✅ Español e inglés</div>
           <div>✅ Medicación</div>
           <div>✅ Fotos y vídeos</div>
-          <div>✅ Riego de plantas incluido</div>
+          <div>✅ Extra gratis: riego de plantas</div>
         </div>
 <div className="flex justify-center">
         <a
@@ -83,11 +86,11 @@ export default function Home() {
 
             <div className="bg-white rounded-xl p-6 border">
               <h3 className="font-semibold mb-2">
-                Valor añadido
+                Extra gratis
               </h3>
 
               <p>
-                Riego de plantas incluido sin coste adicional.
+                Riego de tus plantas durante las visitas, sin coste adicional.
               </p>
             </div>
 
@@ -178,7 +181,7 @@ export default function Home() {
           </h2>
 
           <p className="text-gray-600 mb-10">
-            Todas las visitas incluyen fotos, vídeos, informe personalizado y riego de plantas sin coste adicional.
+            Todas las visitas incluyen fotos, vídeos, informe personalizado y, como extra gratis, riego de plantas.
           </p>
 <div className="bg-amber-50 border border-amber-300 rounded-xl p-6 mb-8">
   <h3 className="font-bold text-lg mb-3">
@@ -190,7 +193,7 @@ export default function Home() {
     <li>✅ Mascota adicional: +3 € por visita</li>
     <li>✅ Perro adicional compatible: +8 € por visita</li>
     <li>✅ Medicación compleja: +3 € por visita</li>
-    <li>✅ Riego de plantas incluido</li>
+    <li>✅ Extra gratis: riego de plantas</li>
     <li>✅ Suplemento por desplazamiento fuera de Alginet y Benifaió</li>
     <li>✅ En temporada alta las visitas pueden ajustarse a una duración aproximada de entre 30 y 45 minutos</li>
 
@@ -225,12 +228,12 @@ export default function Home() {
         <span>🐠 Peces ornamentales</span>
       </div>
       <div className="mt-6">
-  <a
+  <Link
     href="/cuidador-gatos-valencia"
     className="text-green-600 font-semibold hover:underline"
   >
     Más información sobre el cuidado de gatos →
-  </a>
+  </Link>
 </div>
     </div>
   </div>
@@ -256,12 +259,12 @@ export default function Home() {
 </p>
 
 <div className="mt-6">
-  <a
+  <Link
     href="/cuidador-mascotas-alginet"
     className="text-green-600 font-semibold hover:underline"
   >
     Más información sobre el cuidado de mascotas en Alginet →
-  </a>
+  </Link>
 </div>
 
 </div>
@@ -320,22 +323,31 @@ export default function Home() {
                 💊 Información sobre la medicación
               </h3>
 
-              <p className="mb-3">
-                La medicación sencilla está incluida en las visitas.
-              </p>
+              <p className="mb-2 font-semibold">Sencilla: incluida en la visita</p>
+              <ul className="list-disc pl-6 mb-3 space-y-1">
+                {MED_SENCILLA.map((m) => (
+                  <li key={m}>{m}</li>
+                ))}
+              </ul>
 
-              <p className="mb-3">
-                El Plan Medicación (38 €) está pensado para mascotas que necesitan dos visitas diarias.
+              <p className="mb-2 font-semibold">
+                Compleja: <strong>+3 € por visita</strong>
               </p>
+              <ul className="list-disc pl-6 mb-3 space-y-1">
+                {MED_COMPLEJA.map((m) => (
+                  <li key={m}>{m}</li>
+                ))}
+              </ul>
 
               <p>
-                La medicación compleja tiene un suplemento de <strong>+3 € por visita</strong>.
+                El Plan Medicación (38 €) está pensado para tratamientos con dos tomas diarias, como la
+                insulina. Siempre sigo las pautas de tu veterinario.
               </p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-xl p-6">
               <h3 className="text-xl font-semibold mb-3">
-                🌿 Riego de plantas incluido
+                🌿 Extra gratis: riego de plantas
               </h3>
 
               <p>
@@ -347,6 +359,25 @@ export default function Home() {
 
         </div>
 
+      </section>
+
+      {/* SOBRE MÍ */}
+      <section className="bg-gray-50 py-20">
+        <div className="max-w-4xl mx-auto px-6">
+          <h2 className="text-3xl font-bold mb-6">Sobre mí</h2>
+          <p className="mb-4">
+            Llevo 4 años cuidando mascotas a domicilio. Detrás de KuidaPet estoy yo: soy quien va a tu
+            casa, quien conoce a tu mascota en la pre-visita y quien te envía las fotos, los vídeos y el
+            informe de cada visita.
+          </p>
+          <p className="mb-4">
+            Me encantan los gatos porque son los que más ganan quedándose en casa: mantienen su
+            territorio, sus olores y su rutina, y se ahorran el estrés del transportín y de las
+            residencias. También doy medicación, incluida la insulina para gatos diabéticos, siempre
+            con las pautas de tu veterinario.
+          </p>
+          <p>Hablo español e inglés.</p>
+        </div>
       </section>
 
       {/* ZONAS */}
@@ -364,7 +395,8 @@ export default function Home() {
             </h3>
 
             <p>
-              Alginet, Benifaió, Algemesí, Carlet, Almussafes y alrededores.
+              Gatos, perros y pequeñas mascotas en Alginet, Benifaió, Algemesí, Carlet, L&apos;Alcúdia,
+              Almussafes y alrededores. Paseos de perros solo en Alginet y Benifaió.
             </p>
           </div>
 
@@ -577,7 +609,7 @@ export default function Home() {
   </summary>
 
   <p className="mt-4">
-    Sí. La medicación sencilla está incluida en las visitas. La medicación compleja tiene un suplemento de 3 € por visita.
+    Sí. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita. Para tratamientos de dos tomas al día, como la insulina, existe el Plan Medicación (2 visitas de 30 min) por 38 €.
   </p>
 </details>
 
@@ -587,7 +619,7 @@ export default function Home() {
   </summary>
 
   <p className="mt-4">
-    Sí. El riego de plantas está incluido sin coste adicional durante las visitas programadas.
+    Sí, es un extra gratis: durante las visitas programadas riego tus plantas sin coste adicional, para que al volver encuentres la casa como la dejaste.
   </p>
 </details>
 
@@ -597,7 +629,7 @@ export default function Home() {
   </summary>
 
   <p className="mt-4">
-    En Alginet, Benifaió y el resto de la Ribera Alta (Algemesí, Carlet, L'Alcúdia, Almussafes y poblaciones cercanas) cuido gatos, perros y pequeñas mascotas; los paseos de perros son solo en Alginet y Benifaió. En Valencia capital solo cuido gatos, en un radio de unos 5 km alrededor de la Avenida Pérez Galdós.
+    En Alginet, Benifaió y el resto de la Ribera Alta (Algemesí, Carlet, L&apos;Alcúdia, Almussafes y poblaciones cercanas) cuido gatos, perros y pequeñas mascotas; los paseos de perros son solo en Alginet y Benifaió. En Valencia capital solo cuido gatos, en un radio de unos 5 km alrededor de la Avenida Pérez Galdós.
   </p>
 </details>
 

@@ -1,0 +1,152 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
+
+type Faq = { q: string; a: string };
+
+type Props = {
+  pueblo: string;
+  intro: ReactNode;
+  porQue: ReactNode;
+  otrosEnlaces: ReactNode;
+  faqsPropias: Faq[];
+  /** Texto sobre el desplazamiento. Por defecto: incluido. */
+  desplazamiento?: string;
+  /** Enlace de vuelta (por defecto, a la portada). */
+  volver?: { href: string; texto: string };
+};
+
+const enlace = "text-green-700 underline hover:text-green-900";
+
+const despIncluido = (pueblo: string) => `En ${pueblo} el desplazamiento está incluido.`;
+
+export function faqsGatos(pueblo: string, propias: Faq[], desplazamiento = despIncluido(pueblo)): Faq[] {
+  return [
+    ...propias,
+    {
+      q: `¿Cuánto cuesta un cuidador de gatos en ${pueblo}?`,
+      a: `La visita estándar de 45-60 minutos cuesta 24 € e incluye hasta 3 mascotas. La visita ampliada de 75-90 minutos cuesta 35 €. ${desplazamiento} El precio es el mismo todos los días, también fines de semana y festivos.`,
+    },
+    {
+      q: `¿Puedes darle medicación a mi gato?`,
+      a: `Sí, siempre con las pautas de tu veterinario. ${MED_RESUMEN} Para tratamientos de dos tomas al día, como la insulina, existe el Plan Medicación (2 visitas de 30 min) por 38 €.`,
+    },
+    {
+      q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
+      a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,
+    },
+    {
+      q: `¿Cómo reservo y qué pasa si cancelo?`,
+      a: `Me escribes por WhatsApp, hacemos una pre-visita (15 €) y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas.`,
+    },
+  ];
+}
+
+export default function GatosPuebloPage({
+  pueblo,
+  intro,
+  porQue,
+  otrosEnlaces,
+  faqsPropias,
+  desplazamiento = despIncluido(pueblo),
+  volver = { href: "/", texto: "← Volver a KuidaPet" },
+}: Props) {
+  const faqs = faqsGatos(pueblo, faqsPropias, desplazamiento);
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
+  return (
+    <main className="max-w-4xl mx-auto px-6 py-16 leading-relaxed">
+      <p className="mb-6">
+        <Link href={volver.href} className={enlace}>
+          {volver.texto}
+        </Link>
+      </p>
+
+      <h1 className="text-4xl font-bold mb-6">Cuidador de gatos a domicilio en {pueblo}</h1>
+      <div className="mb-8 space-y-4">{intro}</div>
+
+      <h2 className="text-2xl font-semibold mb-4">¿Qué incluye cada visita a tu gato?</h2>
+      <ul className="list-disc pl-6 mb-8 space-y-2">
+        <li>Comida y agua fresca, respetando sus horarios.</li>
+        <li>Limpieza del arenero en cada visita.</li>
+        <li>Juego, mimos y compañía, al ritmo que tu gato quiera.</li>
+        <li>Revisión de que come, bebe y está bien.</li>
+        <li>Medicación cuando la necesite, con las pautas de tu veterinario.</li>
+        <li>Fotos, vídeos e informe personalizado tras cada visita.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
+      </ul>
+
+      <h2 className="text-2xl font-semibold mb-4">¿Por qué cuidar a tu gato en casa en {pueblo}?</h2>
+      <div className="mb-8 space-y-4">{porQue}</div>
+
+      <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos en {pueblo}</h2>
+      <ul className="list-disc pl-6 mb-4 space-y-2">
+        <li>Visita estándar (45-60 min): 24 €</li>
+        <li>Visita ampliada (75-90 min): 35 €</li>
+        <li>Plan medicación (2 visitas de 30 min): 38 €</li>
+        <li>Compañía prolongada (4 horas): 90 €</li>
+        <li>Hasta 3 mascotas incluidas. Mascota adicional: +3 € por visita</li>
+        <li>Pre-visita y entrega de llaves: 15 €</li>
+      </ul>
+      <p className="mb-8">
+        {desplazamiento} Mismo precio todos los días del año, sin
+        recargos por fines de semana ni festivos. Consulta las{" "}
+        <Link href="/condiciones-de-reserva" className={enlace}>
+          condiciones de reserva y cancelación
+        </Link>
+        .
+      </p>
+
+      <MedicacionInfo animal="tu gato" />
+
+      <h2 className="text-2xl font-semibold mb-4">Sobre mí</h2>
+      <p className="mb-8">
+        Llevo 4 años cuidando mascotas a domicilio. Soy yo quien va a tu casa, quien conoce a tu gato
+        en la pre-visita y quien te envía las fotos y el informe de cada visita. Hablo español e
+        inglés.
+      </p>
+
+      <h2 className="text-2xl font-semibold mb-4">Otros servicios y zonas</h2>
+      <div className="mb-8">{otrosEnlaces}</div>
+
+      <h2 className="text-2xl font-semibold mb-4">Preguntas frecuentes</h2>
+      <div className="mb-8 space-y-6">
+        {faqs.map((f) => (
+          <div key={f.q}>
+            <h3 className="text-xl font-semibold mb-2">{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))}
+      </div>
+
+      <p className="mb-4">
+        <a
+          href={
+            "https://wa.me/34654533971?text=" +
+            encodeURIComponent(`Hola, quiero información sobre el cuidado de mi gato en ${pueblo}.`)
+          }
+          className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg font-semibold"
+        >
+          Solicitar presupuesto por WhatsApp
+        </a>
+      </p>
+      <p>
+        También puedes llamar al{" "}
+        <a href="tel:+34654533971" className={enlace}>
+          654 53 39 71
+        </a>
+        .
+      </p>
+
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+    </main>
+  );
+}

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-ribera-alta";
-const title = `Cuidador de mascotas a domicilio en Carlet, Algemesí, L'Alcúdia y Almussafes | KuidaPet`;
+const title = `Cuidador de gatos y mascotas a domicilio en Carlet, Algemesí, L'Alcúdia y Almussafes | KuidaPet`;
 const description = `Cuidado de gatos, perros y pequeñas mascotas a domicilio en Carlet, L'Alcúdia, Algemesí y Almussafes. Chalets, pisos y fincas. Suplemento de desplazamiento claro. Pide presupuesto por WhatsApp.`;
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 // ===== Para cambiar los suplementos, edita solo los números "sup" =====
@@ -87,7 +88,7 @@ export default function Page() {
     <main style={{ maxWidth: 800, margin: "0 auto", padding: "40px 20px", lineHeight: 1.7 }}>
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
-      <h1>Cuidador de mascotas a domicilio en Carlet, L'Alcúdia, Algemesí y Almussafes</h1>
+      <h1>Cuidador de gatos y mascotas a domicilio en Carlet, L&apos;Alcúdia, Algemesí y Almussafes</h1>
       <p>
         Cuido gatos, perros y pequeñas mascotas en su propia casa en los pueblos de la Ribera Alta que
         rodean Alginet. Tu mascota se queda en su entorno, con su rutina, y tú recibes fotos, vídeos e
@@ -132,11 +133,22 @@ export default function Page() {
 
       {pueblos.map((p) => (
         <section key={p.nombre}>
-          <h2>Cuidador de mascotas en {p.nombre}</h2>
+          <h2>Cuidador de gatos y mascotas en {p.nombre}</h2>
           <p>{p.texto}</p>
           <p>El suplemento de desplazamiento en {p.nombre} es de {p.sup} € por visita.</p>
         </section>
       ))}
+
+      <h2>Cuidado de gatos en la Ribera Alta</h2>
+      <p>
+        Los gatos son quienes más ganan quedándose en casa: mantienen su territorio, su arenero y sus
+        rutinas, sin el estrés del transportín ni de una residencia. En todos estos pueblos hago
+        visitas diarias o dos visitas al día si tu gato necesita medicación, por ejemplo insulina.
+        Si vives en Alginet o Benifaió, mira el{" "}
+        <Link href="/cuidador-gatos-alginet">cuidador de gatos en Alginet</Link> y el{" "}
+        <Link href="/cuidador-gatos-benifaio">cuidador de gatos en Benifaió</Link>, con
+        desplazamiento incluido.
+      </p>
 
       <h2>Valencia ciudad: solo gatos</h2>
       <p>
@@ -151,17 +163,22 @@ export default function Page() {
         <li>Limpieza básica y compañía.</li>
         <li>Administración de medicación pautada por el veterinario.</li>
         <li>Fotos, vídeos e informe personalizado.</li>
-        <li>Riego de plantas incluido sin coste adicional.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
       <h2>Más información por servicio</h2>
       <p>
-        <Link href="/cuidador-mascotas-alginet">Mascotas en Alginet</Link>,{" "}
+        <Link href="/cuidador-gatos-alginet">Gatos en Alginet</Link>,{" "}
+        <Link href="/cuidador-gatos-benifaio">gatos en Benifaió</Link>,{" "}
+        <Link href="/cuidador-mascotas-alginet">mascotas en Alginet</Link>,{" "}
         <Link href="/cuidador-mascotas-benifaio">mascotas en Benifaió</Link>,{" "}
         <Link href="/cuidador-perros-alginet">perros en Alginet</Link>,{" "}
         <Link href="/cuidador-perros-benifaio">perros en Benifaió</Link> y{" "}
         <Link href="/condiciones-de-reserva">condiciones de reserva</Link>.
       </p>
+
+      <MedicacionInfo animal="tu mascota" />
+
 
       <h2>Preguntas frecuentes</h2>
       {faqs.map((f) => (

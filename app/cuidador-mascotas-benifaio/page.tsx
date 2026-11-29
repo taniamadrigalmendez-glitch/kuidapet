@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-benifaio";
 const title = "Cuidador de mascotas a domicilio en Benifaió | KuidaPet";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 const faqs = [
@@ -24,11 +25,11 @@ const faqs = [
   },
   {
     q: "¿Y si mi mascota necesita medicación?",
-    a: "La medicación sencilla está incluida. La compleja tiene un suplemento de 3 € por visita, y también existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.",
+    a: "La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita. También existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.",
   },
   {
     q: "¿Riegas las plantas?",
-    a: "Sí, durante las visitas programadas y sin coste adicional.",
+    a: "Sí, es un extra gratis: durante las visitas programadas riego tus plantas sin coste adicional.",
   },
   {
     q: "¿Cómo reservo?",
@@ -65,7 +66,7 @@ export default function Page() {
         <li>Compañía y enriquecimiento ambiental.</li>
         <li>Administración de medicación pautada por el veterinario.</li>
         <li>Fotos, vídeos e informe personalizado.</li>
-        <li>Riego de plantas incluido.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
       <h2>Tarifas para gatos y pequeñas mascotas</h2>
@@ -79,12 +80,16 @@ export default function Page() {
       </ul>
       <p>En Benifaió el desplazamiento está incluido.</p>
 
-      <h2>Servicios para perros</h2>
+      <h2>Otros servicios en Benifaió</h2>
       <p>
+        Si tienes gato, mira el <Link href="/cuidador-gatos-benifaio">cuidador de gatos en Benifaió</Link>.
         Si tienes perro, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link> y
         los <Link href="/paseador-perros-benifaio">paseos para perros en Benifaió</Link>. Si vives en
         Alginet, tienes el <Link href="/cuidador-mascotas-alginet">cuidado de mascotas en Alginet</Link>.
       </p>
+
+      <MedicacionInfo animal="tu mascota" />
+
 
       <h2>Preguntas frecuentes</h2>
       {faqs.map((f) => (

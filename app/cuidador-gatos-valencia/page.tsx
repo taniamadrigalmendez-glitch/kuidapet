@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import MedicacionInfo from "../components/MedicacionInfo";
+import { barrios } from "./barrios";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
 const title = "Cat sitter en Valencia | Cuidador de gatos a domicilio | KuidaPet";
@@ -9,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
 const faqs = [
@@ -31,7 +33,7 @@ const faqs = [
   },
   {
     q: `¿Puedes darle medicación a mi gato?`,
-    a: `Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla está incluida y la compleja tiene un suplemento de 3 € por visita. También existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.`,
+    a: `Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita. También existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.`,
   },
   {
     q: `¿Cómo reservo y qué pasa si cancelo?`,
@@ -77,7 +79,7 @@ export default function CuidadorGatosValencia() {
         <li>Administración de medicación cuando sea necesario.</li>
         <li>Fotos y vídeos durante la visita.</li>
         <li>Informe personalizado tras cada visita.</li>
-        <li>Riego de plantas sin coste adicional.</li>
+        <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
       <h2 className="text-2xl font-semibold mb-4">Ventajas del cuidado de gatos a domicilio</h2>
@@ -98,7 +100,7 @@ export default function CuidadorGatosValencia() {
           incluido.
         </li>
         <li>
-          <strong>Ribera Alta:</strong> Carlet, L'Alcúdia, Algemesí, Almussafes, Catadau, Guadassuar y
+          <strong>Ribera Alta:</strong> Carlet, L&apos;Alcúdia, Algemesí, Almussafes, Catadau, Guadassuar y
           pueblos cercanos, con suplemento de desplazamiento.
         </li>
       </ul>
@@ -116,6 +118,29 @@ export default function CuidadorGatosValencia() {
           la Ribera Alta
         </Link>
         .
+      </p>
+
+      <h2 className="text-2xl font-semibold mb-4">Barrios de Valencia donde cuido gatos</h2>
+      <p className="mb-4">
+        Cuido gatos en un radio de unos 5 km alrededor de la Avenida Pérez Galdós. Estas son las zonas
+        principales:
+      </p>
+      <ul className="list-disc pl-6 mb-4 space-y-2">
+        {barrios.map((b) => (
+          <li key={b.slug}>
+            <Link
+              href={`/cuidador-gatos-valencia/${b.slug}`}
+              className="text-green-700 underline hover:text-green-900"
+            >
+              Cuidador de gatos en {b.nombre}
+            </Link>
+            {b.zonas.length > 1 ? `: ${b.zonas.join(", ")}` : ""}
+          </li>
+        ))}
+      </ul>
+      <p className="mb-8">
+        Si vives en Ciutat Vella, La Saïdia, Benicalap, Quart de Poblet u otra zona cercana, escríbeme
+        y te confirmo si llego.
       </p>
 
       <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos</h2>
@@ -136,6 +161,9 @@ export default function CuidadorGatosValencia() {
         </Link>
         .
       </p>
+
+      <MedicacionInfo animal="tu gato" />
+
 
       <h2 className="text-2xl font-semibold mb-4">Preguntas frecuentes</h2>
       <div className="mb-8 space-y-6">
