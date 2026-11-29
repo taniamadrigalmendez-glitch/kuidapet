@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
 import ResenaGoogle from "./components/ResenaGoogle";
+import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 
 export const metadata: Metadata = {
@@ -421,164 +422,13 @@ export default function Home() {
 {/* DISPONIBILIDAD */}
 <section className="bg-green-50 py-16">
   <div className="max-w-6xl mx-auto px-6">
-
-    <h2 className="text-3xl font-bold mb-4">
-      📅 Disponibilidad actual
+    <h2 className="text-3xl font-bold mb-4 text-center">
+      Disponibilidad
     </h2>
-
-    <p className="text-gray-600 mb-8">
-      Calendario orientativo actualizado manualmente.
-      Para confirmar fechas concretas, consulta disponibilidad por WhatsApp.
+    <p className="text-gray-600 mb-8 text-center">
+      Calendario orientativo. Para confirmar tus fechas, escríbeme por WhatsApp.
     </p>
-<div className="grid md:grid-cols-2 gap-8">
-
-  {/* DICIEMBRE */}
-
-  <div className="bg-white rounded-xl border p-6">
-
-    <h3 className="text-xl font-semibold mb-4">
-      Diciembre 2026
-    </h3>
-
-    <div className="grid grid-cols-7 gap-2 text-center text-sm">
-
-      <div className="font-semibold">L</div>
-      <div className="font-semibold">M</div>
-      <div className="font-semibold">X</div>
-      <div className="font-semibold">J</div>
-      <div className="font-semibold">V</div>
-      <div className="font-semibold">S</div>
-      <div className="font-semibold">D</div>
-
-      <div></div>
-
-      <div className="p-2 rounded bg-yellow-200">1</div>
-      <div className="p-2 rounded bg-yellow-200">2</div>
-      <div className="p-2 rounded bg-yellow-200">3</div>
-      <div className="p-2 rounded bg-yellow-200">4</div>
-      <div className="p-2 rounded bg-yellow-200">5</div>
-      <div className="p-2 rounded bg-yellow-200">6</div>
-      <div className="p-2 rounded bg-yellow-200">7</div>
-<div className="p-2 rounded bg-yellow-200">8</div>
-<div className="p-2 rounded bg-yellow-200">9</div>
-<div className="p-2 rounded bg-yellow-200">10</div>
-<div className="p-2 rounded bg-yellow-200">11</div>
-<div className="p-2 rounded bg-yellow-200">12</div>
-<div className="p-2 rounded bg-yellow-200">13</div>
-
-<div className="p-2 rounded bg-yellow-200">14</div>
-<div className="p-2 rounded bg-yellow-200">15</div>
-<div className="p-2 rounded bg-yellow-200">16</div>
-<div className="p-2 rounded bg-yellow-200">17</div>
-<div className="p-2 rounded bg-yellow-200">18</div>
-<div className="p-2 rounded bg-yellow-200">19</div>
-<div className="p-2 rounded bg-yellow-200">20</div>
-
-<div className="p-2 rounded bg-yellow-200">21</div>
-<div className="p-2 rounded bg-yellow-200">22</div>
-<div className="p-2 rounded bg-yellow-200">23</div>
-<div className="p-2 rounded bg-yellow-200">24</div>
-<div className="p-2 rounded bg-yellow-200">25</div>
-<div className="p-2 rounded bg-yellow-200">26</div>
-<div className="p-2 rounded bg-yellow-200">27</div>
-
-<div className="p-2 rounded bg-yellow-200">28</div>
-<div className="p-2 rounded bg-yellow-200">29</div>
-<div className="p-2 rounded bg-yellow-200">30</div>
-<div className="p-2 rounded bg-yellow-200">31</div>
-
-    </div>
-
-    <p className="mt-4 text-sm text-gray-600">
-      🟡 Plazas limitadas durante todo diciembre.
-    </p>
-
-  </div>
-
-  {/* ENERO */}
-
-  <div className="bg-white rounded-xl border p-6">
-
-    <h3 className="text-xl font-semibold mb-4">
-      Enero 2027
-    </h3>
-
-    <div className="grid grid-cols-7 gap-2 text-center text-sm">
-
-      <div className="font-semibold">L</div>
-      <div className="font-semibold">M</div>
-      <div className="font-semibold">X</div>
-      <div className="font-semibold">J</div>
-      <div className="font-semibold">V</div>
-      <div className="font-semibold">S</div>
-      <div className="font-semibold">D</div>
-      
-
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-
-      <div className="p-2 rounded bg-green-200">1</div>
-      <div className="p-2 rounded bg-green-200">2</div>
-      <div className="p-2 rounded bg-green-200">3</div>
-      <div className="p-2 rounded bg-green-200">4</div>
-<div className="p-2 rounded bg-green-200">5</div>
-<div className="p-2 rounded bg-green-200">6</div>
-<div className="p-2 rounded bg-green-200">7</div>
-<div className="p-2 rounded bg-green-200">8</div>
-<div className="p-2 rounded bg-green-200">9</div>
-<div className="p-2 rounded bg-green-200">10</div>
-
-<div className="p-2 rounded bg-green-200">11</div>
-<div className="p-2 rounded bg-green-200">12</div>
-<div className="p-2 rounded bg-green-200">13</div>
-<div className="p-2 rounded bg-green-200">14</div>
-<div className="p-2 rounded bg-green-200">15</div>
-<div className="p-2 rounded bg-green-200">16</div>
-<div className="p-2 rounded bg-green-200">17</div>
-
-<div className="p-2 rounded bg-green-200">18</div>
-<div className="p-2 rounded bg-green-200">19</div>
-<div className="p-2 rounded bg-green-200">20</div>
-<div className="p-2 rounded bg-green-200">21</div>
-<div className="p-2 rounded bg-green-200">22</div>
-<div className="p-2 rounded bg-green-200">23</div>
-<div className="p-2 rounded bg-green-200">24</div>
-
-<div className="p-2 rounded bg-green-200">25</div>
-<div className="p-2 rounded bg-green-200">26</div>
-<div className="p-2 rounded bg-green-200">27</div>
-<div className="p-2 rounded bg-green-200">28</div>
-<div className="p-2 rounded bg-green-200">29</div>
-<div className="p-2 rounded bg-green-200">30</div>
-<div className="p-2 rounded bg-green-200">31</div>
-
-    </div>
-
-    <p className="mt-4 text-sm text-gray-600">
-      🟢 Disponible.
-    </p>
-
-  </div>
-
-</div>
-
-<div className="flex flex-wrap gap-6 mt-8">
-
-  <div>
-    🟢 Disponible
-  </div>
-
-  <div>
-    🟡 Plazas limitadas
-  </div>
-
-  <div>
-    🔴 Completo
-  </div>
-
-</div>
+    <CalendarioDisponibilidad />
   </div>
 </section>
 {/* FAQ */}
