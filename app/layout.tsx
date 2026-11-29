@@ -5,6 +5,11 @@ import LocalBusinessSchema from "./components/LocalBusinessSchema";
 export const metadata: Metadata = {
   metadataBase: new URL("https://kuidapet.es"),
 
+  // Verificación de propiedad en Bing Webmaster Tools.
+  verification: {
+    other: { "msvalidate.01": "3624D6FC1A6EE2436148F5BC3652C203" },
+  },
+
   title:
     "KuidaPet | Cuidador de gatos y mascotas a domicilio en Valencia y la Ribera Alta",
 
