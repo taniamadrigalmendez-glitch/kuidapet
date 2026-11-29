@@ -30,7 +30,7 @@ export default function Page() {
       <ol>
         <li>Escríbeme por WhatsApp con las fechas, tu pueblo y los datos de tu mascota.</li>
         <li>Te confirmo disponibilidad y presupuesto.</li>
-        <li>Hacemos una pre-visita (22 €) para conocernos, repasar las rutinas y entregar las llaves.</li>
+        <li>Hacemos una pre-visita (15 €) para conocernos, repasar las rutinas y entregar las llaves.</li>
         <li>Abonas el servicio por adelantado y la reserva queda confirmada.</li>
       </ol>
 
@@ -73,7 +73,7 @@ export default function Page() {
       </div>
 
       <p>
-        <strong>Importante:</strong> si ya se ha realizado la pre-visita, 22 € no son reembolsables.
+        <strong>Importante:</strong> si ya se ha realizado la pre-visita, 15 € no son reembolsables.
       </p>
       <p>
         <strong>Ejemplo:</strong> reservas un servicio de 100 €. Si cancelas 10 días antes, te devuelvo
