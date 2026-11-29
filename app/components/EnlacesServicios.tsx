@@ -16,11 +16,13 @@ const grupos = [
       { href: "/cuidador-perros-benifaio", texto: "Cuidador de perros en Benifaió" },
       { href: "/paseador-perros-benifaio", texto: "Paseador de perros en Benifaió" },
     ],
-    {
+  },
+  {
     titulo: "Más zonas y servicios",
     enlaces: [
       { href: "/cuidador-mascotas-ribera-alta", texto: "Cuidador de mascotas en la Ribera Alta" },
       { href: "/cuidador-gatos-valencia", texto: "Cuidador de gatos a domicilio" },
+      { href: "/condiciones-de-reserva", texto: "Reservas y cancelación" },
     ],
   },
 ];
