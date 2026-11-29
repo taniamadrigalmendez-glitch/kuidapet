@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import LocalBusinessSchema from "./components/LocalBusinessSchema";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kuidapet.es"),
+
   title:
     "KuidaPet | Cuidado de mascotas a domicilio en Valencia y la Ribera Alta",
 
   description:
-    "Cuidado profesional de gatos, perros y pequeñas mascotas a domicilio. Visitas, paseos, administración de medicación, fotos, vídeos e informes. Servicio en Valencia, Alginet, Benifaió y la Ribera Alta.",
+    "Cuidado profesional de gatos, perros y pequeñas mascotas a domicilio. Visitas, administración de medicación, fotos, vídeos e informes en Alginet, Benifaió y la Ribera Alta (paseos en Alginet y Benifaió). En Valencia capital, cuidado de gatos a domicilio.",
 
   keywords: [
     "cuidado de mascotas",
@@ -14,7 +17,7 @@ export const metadata: Metadata = {
     "cuidador de gatos Valencia",
     "cuidado de gatos Valencia",
     "cat sitter Valencia",
-    "pet sitter Valencia",
+    "cat sitter a domicilio Valencia",
     "cuidador de perros Alginet",
     "cuidador de mascotas Benifaió",
     "cuidado de mascotas Ribera Alta",
@@ -55,7 +58,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body>
+        {children}
+        <LocalBusinessSchema />
+      </body>
     </html>
   );
 }

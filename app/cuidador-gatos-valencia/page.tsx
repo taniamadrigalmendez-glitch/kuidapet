@@ -125,7 +125,7 @@ export default function CuidadorGatosValencia() {
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>
         <li>Hasta 3 mascotas incluidas. Mascota adicional: +3 € por visita</li>
-        <li>Pre-visita y entrega de llaves: 22 €</li>
+        <li>Pre-visita y entrega de llaves: 15 €</li>
       </ul>
       <p className="mb-8">
         El precio es el mismo todos los días del año, sin recargos por fines de semana ni festivos.

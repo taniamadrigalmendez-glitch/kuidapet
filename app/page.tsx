@@ -1,5 +1,11 @@
 import Image from "next/image";
+import type { Metadata } from "next";
 import EnlacesServicios from "./components/EnlacesServicios";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
 export default function Home() {
   return (
     <main className="bg-white text-gray-900">
@@ -368,7 +374,7 @@ export default function Home() {
             </h3>
 
             <p>
-              Servicio de cuidado de gatos y pequeñas mascotas en la zona de Pérez Galdós y alrededores.
+              Solo cuidado de gatos, en un radio de unos 5 km alrededor de la Avenida Pérez Galdós.
             </p>
           </div>
 
@@ -591,7 +597,7 @@ export default function Home() {
   </summary>
 
   <p className="mt-4">
-    Trabajo en Valencia capital, Alginet, Benifaió, Algemesí, Carlet, Almussafes y poblaciones cercanas de la Ribera Alta.
+    En Alginet, Benifaió y el resto de la Ribera Alta (Algemesí, Carlet, L'Alcúdia, Almussafes y poblaciones cercanas) cuido gatos, perros y pequeñas mascotas; los paseos de perros son solo en Alginet y Benifaió. En Valencia capital solo cuido gatos, en un radio de unos 5 km alrededor de la Avenida Pérez Galdós.
   </p>
 </details>
 
