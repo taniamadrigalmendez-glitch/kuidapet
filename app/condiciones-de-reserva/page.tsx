@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const url = "https://kuidapet.es/condiciones-de-reserva";
-const title = "Reservas y política de cancelación | KuidaPet";
+const title = "Reservas, pago y política de cancelación | KuidaPet";
 const description =
-  "Cómo reservar el cuidado de tu mascota con KuidaPet: pre-visita, pago y política de cancelación.";
+  "Cómo reservar el cuidado de tu mascota con KuidaPet: pago por adelantado, política de cancelación con reembolso y tarifa única todos los días del año.";
 
 export const metadata: Metadata = {
   title,
@@ -13,49 +13,83 @@ export const metadata: Metadata = {
   openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet" },
 };
 
+const celda = { border: "1px solid #d1d5db", padding: "10px 14px", textAlign: "left" as const };
+
 export default function Page() {
   return (
     <main style={{ maxWidth: 800, margin: "0 auto", padding: "40px 20px", lineHeight: 1.7 }}>
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
-      <h1>Reservas y política de cancelación</h1>
+      <h1>Reservas, pago y política de cancelación</h1>
       <p>
-        Estas son las condiciones del servicio de cuidado de mascotas a domicilio de KuidaPet en
-        Alginet, Benifaió y la Ribera Alta.
+        Aquí tienes cómo reservar, cómo se paga y qué pasa si tus planes cambian, para que lo sepas
+        todo antes de empezar.
       </p>
 
       <h2>Cómo reservar</h2>
       <ol>
         <li>Escríbeme por WhatsApp con las fechas, tu pueblo y los datos de tu mascota.</li>
         <li>Te confirmo disponibilidad y presupuesto.</li>
-        <li>Hacemos una pre-visita (15 €) para conocernos, repasar las rutinas y entregar las llaves.</li>
-        <li>La reserva queda confirmada cuando ambas partes lo acordamos por WhatsApp.</li>
+        <li>Hacemos una pre-visita (22 €) para conocernos, repasar las rutinas y entregar las llaves.</li>
+        <li>Abonas el servicio por adelantado y la reserva queda confirmada.</li>
       </ol>
 
       <h2>Pago</h2>
       <p>
-        El pago se realiza al finalizar el servicio, por Bizum o transferencia. La pre-visita se
-        abona el mismo día en que se realiza.
+        Para bloquear tus fechas en mi agenda, el servicio se abona por completo por adelantado.
+        Puedes pagar por <strong>Bizum</strong>, <strong>transferencia bancaria</strong> o en{" "}
+        <strong>efectivo</strong>.
       </p>
 
       <h2>Política de cancelación</h2>
-      <ul>
-        <li>Cancelación con más de 48 horas de antelación: sin coste.</li>
-        <li>Cancelación entre 48 y 24 horas antes del servicio: se cobra el 50 % de las visitas reservadas.</li>
-        <li>Cancelación con menos de 24 horas o no presentación: se cobra el 100 % de la primera visita.</li>
-        <li>Si tengo que cancelar yo por causa de fuerza mayor, te aviso lo antes posible y no se cobra nada.</li>
-      </ul>
-
-      <h2>Cambios de fechas</h2>
       <p>
-        Puedes modificar las fechas avisando con la mayor antelación posible. Los cambios están
-        sujetos a mi disponibilidad.
+        Si tus planes cambian, tienes estas garantías de devolución. Los plazos se cuentan desde el
+        inicio del servicio.
       </p>
 
-      <h2>Temporada alta y festivos</h2>
+      <div style={{ overflowX: "auto" }}>
+        <table style={{ borderCollapse: "collapse", width: "100%" }}>
+          <thead>
+            <tr>
+              <th style={celda}>Cuándo avisas</th>
+              <th style={celda}>Reembolso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style={celda}>Con más de 7 días de antelación</td>
+              <td style={celda}><strong>100 %</strong></td>
+            </tr>
+            <tr>
+              <td style={celda}>Entre 7 días y 48 horas antes</td>
+              <td style={celda}><strong>50 %</strong></td>
+            </tr>
+            <tr>
+              <td style={celda}>Con menos de 48 horas</td>
+              <td style={celda}><strong>Sin reembolso</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       <p>
-        En temporada alta (Navidad, Semana Santa, verano y festivos) conviene reservar con
-        antelación, y las visitas pueden ajustarse a 30-45 minutos.
+        <strong>Importante:</strong> si ya se ha realizado la pre-visita, 22 € no son reembolsables.
+      </p>
+      <p>
+        <strong>Ejemplo:</strong> reservas un servicio de 100 €. Si cancelas 10 días antes, te devuelvo
+        100 €. Si cancelas 5 días antes, 50 €. Si cancelas el día anterior, no hay reembolso.
+      </p>
+      <p>
+        Para cancelar, avísame por WhatsApp. Si soy yo quien tiene que cancelar por causa de fuerza
+        mayor, te devuelvo el importe completo.
+      </p>
+
+      <h2>Tarifa única</h2>
+      <p>
+        El precio del servicio es el mismo todos los días del año: sin recargos sorpresa por fines de
+        semana ni festivos. En Alginet y Benifaió el desplazamiento está incluido. En el resto de
+        pueblos de la Ribera Alta se añade un suplemento de desplazamiento, que te indico en el
+        presupuesto antes de reservar.
       </p>
 
       <h2>Servicios y zonas</h2>
