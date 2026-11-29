@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const url = "https://kuidapet.es/cuidador-mascotas-ribera-alta";
-const title = "Cuidador de mascotas a domicilio en Carlet, Algemesí, L'Alcúdia y Almussafes | KuidaPet";
+const title = `Cuidador de mascotas a domicilio en Carlet, Algemesí, L'Alcúdia y Almussafes | KuidaPet`;
 const description = `Cuidado de gatos, perros y pequeñas mascotas a domicilio en Carlet, L'Alcúdia, Algemesí y Almussafes. Chalets, pisos y fincas. Suplemento de desplazamiento claro. Pide presupuesto por WhatsApp.`;
 
 export const metadata: Metadata = {
@@ -15,27 +15,27 @@ export const metadata: Metadata = {
 // ===== Para cambiar los suplementos, edita solo los números "sup" =====
 const pueblos = [
   {
-    nombre: "Carlet",
-    distancia: "7 km de Alginet",
-    sup: 6,
+    nombre: `Carlet`,
+    distancia: `7 km de Alginet`,
+    sup: 4,
     texto: `Cubro todo el término de Carlet: casco urbano, chalets y fincas. Está a unos 7 km de Alginet, así que puedo ir a diario, también si tu gato necesita dos visitas al día o tu perro medicación.`,
   },
   {
-    nombre: "L'Alcúdia",
-    distancia: "8 km de Alginet",
-    sup: 6,
+    nombre: `L'Alcúdia`,
+    distancia: `8 km de Alginet`,
+    sup: 4,
     texto: `Cubro todo L'Alcúdia, tanto pisos como chalets y fincas. Está a unos 8 km de Alginet y organizo mis rutas para llegar a tu casa en los horarios que necesite tu mascota.`,
   },
   {
-    nombre: "Algemesí",
-    distancia: "9 km de Alginet",
-    sup: 7,
+    nombre: `Algemesí`,
+    distancia: `9 km de Alginet`,
+    sup: 5,
     texto: `Cubro todo Algemesí, con sus pisos, chalets y fincas de los alrededores. Está a unos 9 km de Alginet, y también atiendo gatos, perros y pequeñas mascotas en tu domicilio.`,
   },
   {
-    nombre: "Almussafes",
-    distancia: "Cerca de Benifaió",
-    sup: 6,
+    nombre: `Almussafes`,
+    distancia: `Cerca de Benifaió`,
+    sup: 4,
     texto: `Cubro todo Almussafes, en pisos, chalets o fincas, tanto para gatos como para perros y pequeñas mascotas.`,
   },
 ];
