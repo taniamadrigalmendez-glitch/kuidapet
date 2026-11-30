@@ -100,7 +100,10 @@ export default function Page() {
       <p>
         No vendo ni cedo tus datos a terceros, salvo obligación legal. Para poder prestar el servicio
         utilizo proveedores que pueden acceder a ellos solo para esa función: el servicio de
-        mensajería WhatsApp, el proveedor de alojamiento y red de la web (Cloudflare) y, si procede,
+        mensajería WhatsApp, el servicio de inteligencia artificial de Anthropic (que uso para redactar
+        el informe de cada visita a partir de lo que le cuento; le envío la ficha de tu mascota sin
+        teléfonos ni datos de contacto, y reviso cada informe antes de mandártelo), el proveedor de
+        alojamiento y red de la web (Cloudflare) y, si procede,
         mi asesoría fiscal o contable.
       </p>
 
