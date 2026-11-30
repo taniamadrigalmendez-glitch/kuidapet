@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { barrios } from "../cuidador-gatos-valencia/barrios";
+import { pueblosRibera } from "./pueblosRibera";
 
 const grupos = [
   {
@@ -34,6 +35,7 @@ const grupos = [
     titulo: "Más zonas y servicios",
     enlaces: [
       { href: "/cuidador-mascotas-ribera-alta", texto: "Cuidador de mascotas en la Ribera Alta" },
+      ...pueblosRibera.map((p) => ({ href: `/cuidador-gatos-${p.slug}`, texto: `Gatos en ${p.nombre}` })),
       { href: "/guias", texto: "Guías para cuidar a tu mascota" },
       { href: "/condiciones-de-reserva", texto: "Reservas y cancelación" },
     ],

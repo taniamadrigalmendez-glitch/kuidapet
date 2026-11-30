@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { barrios } from "./cuidador-gatos-valencia/barrios";
 import { guias } from "./guias/guias";
+import { pueblosRibera } from "./components/pueblosRibera";
 
 export const dynamic = "force-static";
 
@@ -14,7 +15,7 @@ const paginas: { ruta: string; lastModified: string; priority: number }[] = [
   { ruta: "/cuidador-gatos-benifaio", lastModified: "2026-11-29", priority: 0.9 },
   { ruta: "/cuidador-mascotas-alginet", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/cuidador-mascotas-benifaio", lastModified: "2026-11-29", priority: 0.8 },
-  { ruta: "/cuidador-mascotas-ribera-alta", lastModified: "2026-11-29", priority: 0.8 },
+  { ruta: "/cuidador-mascotas-ribera-alta", lastModified: "2026-11-30", priority: 0.8 },
   { ruta: "/cuidador-perros-alginet", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/cuidador-perros-benifaio", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/paseador-perros-alginet", lastModified: "2026-11-29", priority: 0.8 },
@@ -28,6 +29,12 @@ const paginasGuias = [
   ...guias.map((g) => ({ ruta: `/guias/${g.slug}`, lastModified: g.fecha, priority: 0.6 })),
 ];
 
+const paginasPueblos = pueblosRibera.map((p) => ({
+  ruta: `/cuidador-gatos-${p.slug}`,
+  lastModified: "2026-11-30",
+  priority: 0.8,
+}));
+
 const paginasBarrios = barrios.map((b) => ({
   ruta: `/cuidador-gatos-valencia/${b.slug}`,
   lastModified: "2026-11-29",
@@ -35,7 +42,7 @@ const paginasBarrios = barrios.map((b) => ({
 }));
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [...paginas, ...paginasBarrios, ...paginasGuias].map((p) => ({
+  return [...paginas, ...paginasPueblos, ...paginasBarrios, ...paginasGuias].map((p) => ({
     url: `${base}${p.ruta}`,
     lastModified: p.lastModified,
     priority: p.priority,

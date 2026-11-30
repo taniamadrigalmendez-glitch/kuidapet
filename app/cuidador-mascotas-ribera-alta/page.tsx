@@ -3,6 +3,7 @@ import Link from "next/link";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
+import { supDe } from "../components/pueblosRibera";
 
 const url = "https://kuidapet.es/cuidador-mascotas-ribera-alta";
 const title = `Cuidador de gatos y mascotas en la Ribera Alta | KuidaPet`;
@@ -15,30 +16,34 @@ export const metadata: Metadata = {
   openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
-// ===== Para cambiar los suplementos, edita solo los números "sup" =====
+// ===== Los suplementos se cambian en app/components/pueblosRibera.ts =====
 const pueblos = [
   {
+    slug: "carlet",
     nombre: `Carlet`,
     distancia: `7 km de Alginet`,
-    sup: 4,
+    sup: supDe("carlet"),
     texto: `Cubro todo el término de Carlet: casco urbano, chalets y fincas. Está a unos 7 km de Alginet, así que puedo ir a diario, también si tu gato necesita dos visitas al día o tu perro medicación.`,
   },
   {
+    slug: "alcudia",
     nombre: `L'Alcúdia`,
     distancia: `8 km de Alginet`,
-    sup: 4,
+    sup: supDe("alcudia"),
     texto: `Cubro todo L'Alcúdia, tanto pisos como chalets y fincas. Está a unos 8 km de Alginet y organizo mis rutas para llegar a tu casa en los horarios que necesite tu mascota.`,
   },
   {
+    slug: "algemesi",
     nombre: `Algemesí`,
     distancia: `9 km de Alginet`,
-    sup: 5,
+    sup: supDe("algemesi"),
     texto: `Cubro todo Algemesí, con sus pisos, chalets y fincas de los alrededores. Está a unos 9 km de Alginet, y también atiendo gatos, perros y pequeñas mascotas en tu domicilio.`,
   },
   {
+    slug: "almussafes",
     nombre: `Almussafes`,
     distancia: `Cerca de Benifaió`,
-    sup: 4,
+    sup: supDe("almussafes"),
     texto: `Cubro todo Almussafes, en pisos, chalets o fincas, tanto para gatos como para perros y pequeñas mascotas.`,
   },
 ];
@@ -138,6 +143,10 @@ export default function Page() {
           <h2>Cuidador de gatos y mascotas en {p.nombre}</h2>
           <p>{p.texto}</p>
           <p>El suplemento de desplazamiento en {p.nombre} es de {p.sup} € por visita.</p>
+          <p>
+            Más información en la página de{" "}
+            <Link href={`/cuidador-gatos-${p.slug}`}>cuidador de gatos en {p.nombre}</Link>.
+          </p>
         </section>
       ))}
 

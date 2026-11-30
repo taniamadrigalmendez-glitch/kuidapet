@@ -16,6 +16,8 @@ type Props = {
   faqsPropias: Faq[];
   /** Texto sobre el desplazamiento. Por defecto: incluido. */
   desplazamiento?: string;
+  /** Frase final de "Qué incluye". Por defecto: desplazamiento incluido. */
+  queIncluyeDesp?: string;
   /** Enlace de vuelta (por defecto, a la portada). */
   volver?: { href: string; texto: string };
   /** Bloque «Cómo reservar»: zona y frase introductoria. */
@@ -68,6 +70,7 @@ export default function GatosPuebloPage({
   reservar = { zona: "tu pueblo", intro: "Cuido gatos, perros y pequeñas mascotas: el proceso es el mismo para todos." },
   plural = false,
   quien,
+  queIncluyeDesp,
 }: Props) {
   const faqs = faqsGatos(pueblo, faqsPropias, desplazamiento, plural);
   const faqLd = {
@@ -105,7 +108,7 @@ export default function GatosPuebloPage({
       <h2 className="text-2xl font-semibold mb-4">¿Por qué cuidar a tu gato en casa en {pueblo}?</h2>
       <div className="mb-8 space-y-4">{porQue}</div>
 
-      <QueIncluye desplazamiento={`Y con el desplazamiento incluido en ${pueblo}.`} />
+      <QueIncluye desplazamiento={queIncluyeDesp ?? `Y con el desplazamiento incluido en ${pueblo}.`} />
 
       <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos en {pueblo}</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
