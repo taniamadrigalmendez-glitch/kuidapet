@@ -87,15 +87,18 @@ export default function MisInformes() {
         {claveNueva.trim() && (
           <p className={"text-xs " + (claveNueva.trim().startsWith("sk-ant-") && claveNueva.trim().length > 60 ? "text-green-700" : "text-amber-700")}>
             Has pegado {claveNueva.trim().length} caracteres
-            {claveNueva.trim().startsWith("sk-ant-") ? "" : ", pero no empieza por «sk-ant-»: revisa que sea la clave"}
-            {claveNueva.trim().length <= 60 ? ". Parece incompleta: una clave completa tiene unos 100 caracteres." : "."}
+            {claveNueva.trim().startsWith("sk-ant-")
+              ? claveNueva.trim().length <= 60
+                ? ". Parece incompleta: una clave completa tiene unos 100 caracteres."
+                : "."
+              : ". Eso no es una clave: tiene que empezar por «sk-ant-». Vuelve a la consola de Anthropic y pulsa el botón de copiar."}
           </p>
         )}
         <div className="flex flex-wrap gap-3">
           <button
             type="button"
             className={botonVerde}
-            disabled={claveNueva.trim().length < 20}
+            disabled={!claveNueva.trim().startsWith("sk-ant-") || claveNueva.trim().length < 20}
             onClick={() => { guardar({ ...datos, apiKey: claveNueva.trim() }); setClaveNueva(""); setVerAjustes(false); }}
           >
             Guardar clave
