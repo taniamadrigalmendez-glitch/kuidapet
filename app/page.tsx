@@ -171,6 +171,13 @@ export default function Home() {
             <p>
                 Servicio disponible exclusivamente en Alginet y Benifaió.
             </p>
+
+            <Link
+              href="/paseador-perros-alginet"
+              className="inline-block mt-3 text-green-600 font-semibold hover:underline"
+            >
+              Más información sobre paseos →
+            </Link>
           </div>
 
         </div>
@@ -197,7 +204,9 @@ export default function Home() {
   <ul className="space-y-2">
     <li>✅ Hasta 3 pequeñas mascotas incluidas</li>
     <li>✅ Mascota adicional: +3 € por visita</li>
+    <li>✅ Perros compatibles: se llevan bien entre ellos, tienen un tamaño y un ritmo parecidos y pueden estar y pasear juntos con seguridad. Lo comprobamos en la pre-visita</li>
     <li>✅ Perro adicional compatible: +8 € por visita</li>
+    <li>✅ Paseos: +9 € por cada perro adicional compatible en el paseo de 30 minutos y +15 € en el de 60 minutos</li>
     <li>✅ Medicación compleja: +3 € por visita</li>
     <li>✅ Extra gratis: riego de plantas</li>
     <li>✅ Desplazamiento incluido en Alginet, Benifaió y Valencia capital</li>
@@ -287,12 +296,37 @@ export default function Home() {
       * Servicio disponible exclusivamente en Alginet y Benifaió
     </p>
 
+    <p className="mb-4 text-gray-700">
+      <strong>¿Qué es un perro compatible?</strong> Dos o más perros son compatibles cuando se
+      llevan bien entre ellos, tienen un tamaño y un ritmo de paseo parecidos y caminan bien juntos
+      con correa. Lo comprobamos en la pre-visita; si no lo son, cada perro pasea por separado.
+    </p>
+
     <ul className="space-y-2">
       <li>30 minutos (1 perro): <strong>13 €</strong></li>
-      <li>30 minutos (2 perros compatibles): <strong>22 €</strong></li>
+      <li>Cada perro adicional compatible en el paseo de 30 minutos: <strong>+9 €</strong></li>
       <li>60 minutos (1 perro): <strong>22 €</strong></li>
-      <li>60 minutos (2 perros compatibles): <strong>37 €</strong></li>
+      <li>Cada perro adicional compatible en el paseo de 60 minutos: <strong>+15 €</strong></li>
     </ul>
+
+    <p className="mt-3 text-sm text-gray-600">
+      Ejemplo: 2 perros compatibles, 30 minutos = 22 €; 60 minutos = 37 €.
+    </p>
+
+    <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+      <Link
+        href="/paseador-perros-alginet"
+        className="text-green-600 font-semibold hover:underline"
+      >
+        Más información sobre paseos de perros en Alginet →
+      </Link>
+      <Link
+        href="/paseador-perros-benifaio"
+        className="text-green-600 font-semibold hover:underline"
+      >
+        Paseos de perros en Benifaió →
+      </Link>
+    </div>
 
   </div>
 </details>

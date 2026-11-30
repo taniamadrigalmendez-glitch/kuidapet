@@ -459,7 +459,7 @@ export const guias: Guia[] = [
     faqs: [
       {
         q: "¿Cuánto cuesta un paseador de perros?",
-        a: "En Alginet y Benifaió, el paseo de 30 minutos cuesta 13 € y el de 60 minutos, 22 €, para un perro. Para dos perros compatibles, 22 € el de 30 minutos y 37 € el de 60 minutos.",
+        a: "En Alginet y Benifaió, el paseo de 30 minutos cuesta 13 € y el de 60 minutos, 22 €, para un perro. Cada perro adicional compatible suma 9 € en el paseo de 30 minutos y 15 € en el de 60 minutos.",
       },
       {
         q: "¿Hacéis paseos en Valencia capital?",

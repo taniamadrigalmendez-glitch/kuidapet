@@ -120,8 +120,8 @@ export default function Page() {
       </ul>
       <h3>Paseos</h3>
       <ul>
-        <li>30 minutos (1 perro): 13 €</li>
-        <li>60 minutos (1 perro): 22 €</li>
+        <li>30 minutos (1 perro): 13 €. Cada perro adicional compatible: +9 €</li>
+        <li>60 minutos (1 perro): 22 €. Cada perro adicional compatible: +15 €</li>
       </ul>
       <p>
         Pre-visita y entrega de llaves: 15 €. En Alginet el desplazamiento está incluido. En
