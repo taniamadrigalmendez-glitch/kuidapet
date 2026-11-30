@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { barrios } from "./cuidador-gatos-valencia/barrios";
+import { guias } from "./guias/guias";
 
 export const dynamic = "force-static";
 
@@ -22,6 +23,11 @@ const paginas: { ruta: string; lastModified: string; priority: number }[] = [
   { ruta: "/condiciones-de-reserva", lastModified: "2026-11-29", priority: 0.5 },
 ];
 
+const paginasGuias = [
+  { ruta: "/guias", lastModified: "2026-11-30", priority: 0.6 },
+  ...guias.map((g) => ({ ruta: `/guias/${g.slug}`, lastModified: g.fecha, priority: 0.6 })),
+];
+
 const paginasBarrios = barrios.map((b) => ({
   ruta: `/cuidador-gatos-valencia/${b.slug}`,
   lastModified: "2026-11-29",
@@ -29,7 +35,7 @@ const paginasBarrios = barrios.map((b) => ({
 }));
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [...paginas, ...paginasBarrios].map((p) => ({
+  return [...paginas, ...paginasBarrios, ...paginasGuias].map((p) => ({
     url: `${base}${p.ruta}`,
     lastModified: p.lastModified,
     priority: p.priority,

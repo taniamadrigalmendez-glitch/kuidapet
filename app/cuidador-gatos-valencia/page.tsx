@@ -137,7 +137,11 @@ export default function CuidadorGatosValencia() {
         escondites. Además, no hay riesgo de contagios entre animales y tú sabes cada día cómo está
         gracias a las fotos, los vídeos y el informe. La residencia puede tener sentido para estancias
         muy largas o gatos que necesitan vigilancia las 24 horas; para todo lo demás, el cuidado en
-        casa suele ser mejor para él.
+        casa suele ser mejor para él. Lo explicamos con más detalle en la guía{" "}
+        <Link href="/guias/gato-de-vacaciones-residencia-o-cuidador" className="text-green-700 underline hover:text-green-900">
+          ¿residencia o cuidador para mi gato?
+        </Link>
+        .
       </p>
 
       <h2 className="text-2xl font-semibold mb-4">Gatos mayores, tímidos o con medicación</h2>

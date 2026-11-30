@@ -34,6 +34,7 @@ const grupos = [
     titulo: "Más zonas y servicios",
     enlaces: [
       { href: "/cuidador-mascotas-ribera-alta", texto: "Cuidador de mascotas en la Ribera Alta" },
+      { href: "/guias", texto: "Guías para cuidar a tu mascota" },
       { href: "/condiciones-de-reserva", texto: "Reservas y cancelación" },
     ],
   },
