@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "../components/faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
 
@@ -67,10 +67,7 @@ const faqs = [
     q: `¿Cuidas gatos en Valencia ciudad?`,
     a: `Sí, pero solo gatos y en un radio de unos 5 km alrededor de la Avenida Pérez Galdós, con el desplazamiento incluido.`,
   },
-  {
-    q: `¿Cómo reservo y cuál es la política de cancelación?`,
-    a: `Me escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear las fechas. Hay reembolso del 100 % con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Los detalles están en la página de condiciones de reserva.`,
-  },
+  faqReserva(),
   faqVeterinario("mi mascota", "tu mascota"),
   faqAntelacion(),
   faqLargaDuracion("tu mascota"),

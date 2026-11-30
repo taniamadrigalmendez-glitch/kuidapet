@@ -4,6 +4,7 @@ import EnlacesServicios from "./components/EnlacesServicios";
 import ResenaGoogle from "./components/ResenaGoogle";
 import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
 import ComoReservar from "./components/ComoReservar";
+import { faqReserva } from "./components/faqsComunes";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 
 export const metadata: Metadata = {
@@ -554,11 +555,11 @@ export default function Home() {
 
 <details className="border rounded-xl p-6">
   <summary className="font-semibold text-lg cursor-pointer">
-    ¿Con cuánta antelación debo reservar?
+    ¿Cómo reservo y qué pasa si cancelo?
   </summary>
 
   <p className="mt-4">
-    Cuanto antes mejor, especialmente en vacaciones, festivos y periodos de alta demanda.
+    {faqReserva().a}
   </p>
 </details>
 

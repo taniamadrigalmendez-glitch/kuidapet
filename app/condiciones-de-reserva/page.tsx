@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SENAL, PREVISITA } from "../components/pagos";
 
 const url = "https://kuidapet.es/condiciones-de-reserva";
 const title = "Reservas, pago y política de cancelación | KuidaPet";
-const description =
-  "Cómo reservar el cuidado de tu mascota con KuidaPet: pago por adelantado, política de cancelación con reembolso y tarifa única todos los días del año.";
+const description = `Cómo reservar el cuidado de tu mascota con KuidaPet: señal de ${SENAL} € que se descuenta del total, el resto en la pre-visita y cancelación con reembolso.`;
 
 export const metadata: Metadata = {
   title,
@@ -22,29 +22,71 @@ export default function Page() {
 
       <h1>Reservas, pago y política de cancelación</h1>
       <p>
-        Aquí tienes cómo reservar, cómo se paga y qué pasa si tus planes cambian, para que lo sepas
-        todo antes de empezar.
+        Aquí tienes cómo reservar, cuándo se paga cada cosa y qué pasa si tus planes cambian, para
+        que lo sepas todo antes de empezar.
       </p>
 
       <h2>Cómo reservar</h2>
       <ol>
-        <li>Escríbeme por WhatsApp con las fechas, tu pueblo y los datos de tu mascota.</li>
-        <li>Te confirmo disponibilidad y presupuesto.</li>
-        <li>Hacemos una pre-visita (15 €) para conocernos, repasar las rutinas y entregar las llaves.</li>
-        <li>Abonas el servicio por adelantado y la reserva queda confirmada.</li>
+        <li>
+          <strong>Escríbeme por WhatsApp</strong> con las fechas, tu pueblo o barrio y los datos de
+          tu mascota. Te respondo en 1 hora como máximo (de 8:00 a 20:00) con disponibilidad y
+          presupuesto.
+        </li>
+        <li>
+          <strong>Reserva con una señal de {SENAL} €</strong> por Bizum. Tus fechas quedan
+          bloqueadas y la señal se descuenta del total.
+        </li>
+        <li>
+          <strong>Nos conocemos en la pre-visita ({PREVISITA} €)</strong>: conocemos a tu mascota,
+          repasamos sus rutinas, apuntamos su veterinario y nos entregas las llaves. En ese momento
+          pagas la pre-visita y el resto del servicio.
+        </li>
+        <li>
+          <strong>Viaja tranquilo.</strong> Cada día recibes fotos, vídeos e informe de cómo está.
+        </li>
       </ol>
 
-      <h2>Pago</h2>
+      <h2>Cómo se paga</h2>
+      <div style={{ overflowX: "auto" }}>
+        <table style={{ borderCollapse: "collapse", width: "100%" }}>
+          <thead>
+            <tr>
+              <th style={celda}>Tu reserva</th>
+              <th style={celda}>Al reservar</th>
+              <th style={celda}>En la pre-visita</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style={celda}>3 visitas o más</td>
+              <td style={celda}>Señal de <strong>{SENAL} €</strong></td>
+              <td style={celda}>Pre-visita ({PREVISITA} €) + el resto del servicio</td>
+            </tr>
+            <tr>
+              <td style={celda}>1 o 2 visitas</td>
+              <td style={celda}>El servicio completo</td>
+              <td style={celda}>Pre-visita ({PREVISITA} €)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        Para bloquear tus fechas en mi agenda, el servicio se abona por completo por adelantado.
-        Puedes pagar por <strong>Bizum</strong>, <strong>transferencia bancaria</strong> o en{" "}
-        <strong>efectivo</strong>.
+        <strong>Ejemplo:</strong> reservas 7 visitas para tu gato a 24 € (168 €). Al reservar dejas
+        una señal de {SENAL} €. En la pre-visita pagas {PREVISITA} € de la pre-visita y{" "}
+        {168 - SENAL} € del resto del servicio. En total, {168 + PREVISITA} €, y no pagas nada más
+        durante el servicio.
+      </p>
+      <p>
+        La señal se paga por <strong>Bizum</strong>. El resto puedes pagarlo por{" "}
+        <strong>Bizum</strong>, <strong>transferencia bancaria</strong> o en{" "}
+        <strong>efectivo</strong>. El servicio queda siempre pagado antes de la primera visita.
       </p>
 
       <h2>Política de cancelación</h2>
       <p>
-        Si tus planes cambian, tienes estas garantías de devolución. Los plazos se cuentan desde el
-        inicio del servicio.
+        Si tus planes cambian, se te devuelve una parte de lo que hayas pagado del servicio según
+        cuándo avises. Los plazos se cuentan desde el inicio del servicio.
       </p>
 
       <div style={{ overflowX: "auto" }}>
@@ -52,7 +94,7 @@ export default function Page() {
           <thead>
             <tr>
               <th style={celda}>Cuándo avisas</th>
-              <th style={celda}>Reembolso</th>
+              <th style={celda}>Reembolso de lo pagado</th>
             </tr>
           </thead>
           <tbody>
@@ -73,32 +115,42 @@ export default function Page() {
       </div>
 
       <p>
-        <strong>Importante:</strong> si ya se ha realizado la pre-visita, 15 € no son reembolsables.
+        <strong>Importante:</strong> si la pre-visita ya se ha realizado, sus {PREVISITA} € no se
+        devuelven, porque ese trabajo ya está hecho.
       </p>
       <p>
-        <strong>Ejemplo:</strong> reservas un servicio de 100 €. Si cancelas 10 días antes, te devuelvo
-        100 €. Si cancelas 5 días antes, 50 €. Si cancelas el día anterior, no hay reembolso.
+        <strong>Ejemplos</strong> con la reserva de 7 visitas de antes:
       </p>
+      <ul>
+        <li>
+          Cancelas 10 días antes, cuando solo has dejado la señal: te devuelvo los {SENAL} €.
+        </li>
+        <li>
+          Cancelas 5 días antes, después de la pre-visita: te devuelvo el 50 % del servicio (84 €).
+          Los {PREVISITA} € de la pre-visita no se devuelven.
+        </li>
+        <li>Cancelas el día anterior: no hay reembolso.</li>
+      </ul>
       <p>
-        Para cancelar, avísame por WhatsApp. Si soy yo quien tiene que cancelar por causa de fuerza
-        mayor, te devuelvo el importe completo.
+        Para cancelar, avísame por WhatsApp. Si somos nosotras quienes tenemos que cancelar por causa
+        de fuerza mayor, te devolvemos todo lo que hayas pagado.
       </p>
 
       <h2>Tarifa única</h2>
       <p>
         El precio del servicio es el mismo todos los días del año: sin recargos sorpresa por fines de
         semana ni festivos. En Alginet, Benifaió y Valencia capital (unos 5 km alrededor de la Avenida
-        Pérez Galdós) el desplazamiento está incluido. En el resto de
-        pueblos de la Ribera Alta se añade un suplemento de desplazamiento, que te indico en el
-        presupuesto antes de reservar.
+        Pérez Galdós) el desplazamiento está incluido. En el resto de pueblos de la Ribera Alta se
+        añade un suplemento de desplazamiento, que te indico en el presupuesto antes de reservar.
       </p>
 
       <h2>Servicios y zonas</h2>
       <p>
         Consulta los servicios y tarifas en{" "}
         <Link href="/cuidador-mascotas-alginet">Alginet</Link>,{" "}
-        <Link href="/cuidador-mascotas-benifaio">Benifaió</Link> y{" "}
-        <Link href="/cuidador-mascotas-ribera-alta">la Ribera Alta</Link>.
+        <Link href="/cuidador-mascotas-benifaio">Benifaió</Link>,{" "}
+        <Link href="/cuidador-mascotas-ribera-alta">la Ribera Alta</Link> y{" "}
+        <Link href="/cuidador-gatos-valencia">Valencia capital (solo gatos)</Link>.
       </p>
 
       <p>

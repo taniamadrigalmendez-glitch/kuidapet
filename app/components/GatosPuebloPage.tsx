@@ -4,7 +4,7 @@ import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
 import ComoReservar from "./ComoReservar";
 import QueIncluye from "./QueIncluye";
 import ResenaGoogle from "./ResenaGoogle";
-import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "./faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "./faqsComunes";
 
 type Faq = { q: string; a: string };
 
@@ -53,10 +53,7 @@ export function faqsGatos(
       q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
       a: `Es muy habitual. No lo forzamos: comprobamos que come, bebe y usa el arenero, le dejamos su espacio y le damos tiempo para acercarse. En el informe te contamos cómo ha estado aunque no haya salido a saludar.`,
     },
-    {
-      q: `¿Cómo reservo y qué pasa si cancelo?`,
-      a: `Nos escribes por WhatsApp, hacemos una pre-visita (15 €) y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas.`,
-    },
+    faqReserva(plural),
   ];
 }
 

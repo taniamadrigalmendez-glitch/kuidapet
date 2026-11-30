@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "../components/faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
 import { barrios } from "./barrios";
@@ -43,10 +43,7 @@ const faqs = [
     q: `¿Puedes darle medicación a mi gato?`,
     a: `Sí, siguiendo siempre las pautas de tu veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita. También existe el Plan Medicación (2 visitas de 30 minutos) por 38 €.`,
   },
-  {
-    q: `¿Cómo reservo y qué pasa si cancelo?`,
-    a: `Nos escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Todos los detalles están en la página de condiciones de reserva.`,
-  },
+  faqReserva(true),
   {
     q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
     a: `Es muy habitual. No lo forzamos: comprobamos que come, bebe y usa el arenero, le dejamos su espacio y le damos tiempo para acercarse. En el informe te contamos cómo ha estado aunque no haya salido a saludar.`,

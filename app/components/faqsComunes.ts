@@ -1,3 +1,5 @@
+import { SENAL, PREVISITA } from "./pagos";
+
 // Preguntas frecuentes que se repiten en varias páginas.
 // Si cambias el texto aquí, cambia en toda la web.
 
@@ -27,3 +29,10 @@ export const faqLargaDuracion = (animal = "tu mascota", plural = false) => ({
     : `Sí, acepto reservas de larga duración, de varias semanas o más. Cuido de ${animal} con la misma rutina todos los días, te envío fotos, vídeos e informe en cada visita y te aviso con tiempo si queda poca comida, arena o medicación.`,
 });
 
+
+export const faqReserva = (plural = false) => ({
+  q: "¿Cómo reservo y qué pasa si cancelo?",
+  a: plural
+    ? `Nos escribes por WhatsApp y, si hay disponibilidad, reservas tus fechas con una señal de ${SENAL} € por Bizum, que se descuenta del total. El resto lo pagas en la pre-visita (${PREVISITA} €), cuando ya nos conocemos y antes de empezar. Si reservas 1 o 2 visitas, pagas el servicio al reservar. Si cancelas con más de 7 días de antelación te devolvemos el 100 % de lo pagado, y entre 7 días y 48 horas, el 50 %.`
+    : `Me escribes por WhatsApp y, si hay disponibilidad, reservas tus fechas con una señal de ${SENAL} € por Bizum, que se descuenta del total. El resto lo pagas en la pre-visita (${PREVISITA} €), cuando ya nos conocemos y antes de empezar. Si reservas 1 o 2 visitas, pagas el servicio al reservar. Si cancelas con más de 7 días de antelación te devuelvo el 100 % de lo pagado, y entre 7 días y 48 horas, el 50 %.`,
+});

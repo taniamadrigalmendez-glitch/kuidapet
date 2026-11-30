@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "How do I book and what is the cancellation policy?",
-    a: "Message us on WhatsApp, we meet you and your cat at home (meet & greet, €15) to collect the keys, and you pay in advance to secure your dates (Bizum, bank transfer or cash). Full refund if you cancel more than 7 days before, 50% between 7 days and 48 hours.",
+    a: "Message us on WhatsApp and, if we are available, book your dates with a €25 deposit by Bizum, which is deducted from the total. You pay the rest at the meet & greet (€15), once you have met us and before the service starts. For 1 or 2 visits, you pay the full service when booking. If you cancel more than 7 days before, you get 100% of what you paid back; between 7 days and 48 hours, 50%.",
   },
 ];
 
@@ -137,11 +137,15 @@ export default function Page() {
         ))}
       </ul>
 
-      <h2 className="text-2xl font-semibold mb-4">How to book in 3 steps</h2>
+      <h2 className="text-2xl font-semibold mb-4">How to book</h2>
       <ol className="list-decimal pl-6 mb-8 space-y-2">
         <li>Message us on WhatsApp with your dates, your neighbourhood and a bit about your cat.</li>
-        <li>We meet you and your cat at home and collect the keys (meet &amp; greet, €15).</li>
-        <li>You pay in advance to secure your dates, and enjoy your trip with daily updates.</li>
+        <li>Book your dates with a €25 deposit by Bizum. It is deducted from the total.</li>
+        <li>
+          We meet you and your cat at home and collect the keys (meet &amp; greet, €15). You pay the
+          rest of the service then, before it starts.
+        </li>
+        <li>Enjoy your trip: you get photos, videos and a report after every visit.</li>
       </ol>
 
       <h2 className="text-2xl font-semibold mb-4">Frequently asked questions</h2>
