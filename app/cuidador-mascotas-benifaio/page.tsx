@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-benifaio";
@@ -35,6 +36,7 @@ const faqs = [
     q: "¿Cómo reservo?",
     a: "Escríbeme por WhatsApp con las fechas y las mascotas que tienes. Hacemos una pre-visita (15 €) y listo.",
   },
+  faqVeterinario("mi mascota", "tu mascota"),
 ];
 
 export default function Page() {

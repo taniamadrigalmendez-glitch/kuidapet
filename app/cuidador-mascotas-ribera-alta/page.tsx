@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-ribera-alta";
@@ -69,6 +70,7 @@ const faqs = [
     q: `¿Cómo reservo y cuál es la política de cancelación?`,
     a: `Me escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear las fechas. Hay reembolso del 100 % con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Los detalles están en la página de condiciones de reserva.`,
   },
+  faqVeterinario("mi mascota", "tu mascota"),
 ];
 
 const celda = { border: "1px solid #d1d5db", padding: "10px 14px", textAlign: "left" as const };

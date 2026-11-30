@@ -450,6 +450,16 @@ export default function Home() {
 
 <details className="border rounded-xl p-6">
   <summary className="font-semibold text-lg cursor-pointer">
+    ¿Qué pasa si mi mascota enferma o necesita ir al veterinario?
+  </summary>
+
+  <p className="mt-4">
+    Te aviso enseguida y, si hace falta, llevo a tu mascota al veterinario que tú me indiques. En la pre-visita apuntamos sus datos y los de tu veterinario de confianza. Los gastos veterinarios corren por cuenta del dueño.
+  </p>
+</details>
+
+<details className="border rounded-xl p-6">
+  <summary className="font-semibold text-lg cursor-pointer">
     ¿Recibiré fotos y vídeos?
   </summary>
 

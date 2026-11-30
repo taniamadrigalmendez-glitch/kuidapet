@@ -12,11 +12,11 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* La web está diseñada en modo claro (cajas verdes, blancas y amarillas).
+   Se fuerza el modo claro aunque el visitante use modo oscuro, para que
+   ningún bloque quede con texto claro sobre fondo claro. */
+:root {
+  color-scheme: light;
 }
 
 body {

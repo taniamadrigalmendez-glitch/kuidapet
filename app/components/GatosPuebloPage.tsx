@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
 import ResenaGoogle from "./ResenaGoogle";
+import { faqVeterinario } from "./faqsComunes";
 
 type Faq = { q: string; a: string };
 
@@ -32,6 +33,7 @@ export function faqsGatos(pueblo: string, propias: Faq[], desplazamiento = despI
       q: `¿Puedes darle medicación a mi gato?`,
       a: `Sí, siempre con las pautas de tu veterinario. ${MED_RESUMEN} Para tratamientos de dos tomas al día, como la insulina, existe el Plan Medicación (2 visitas de 30 min) por 38 €.`,
     },
+    faqVeterinario("mi gato", "tu gato"),
     {
       q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
       a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,

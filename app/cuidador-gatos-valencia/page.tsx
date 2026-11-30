@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import { barrios } from "./barrios";
 import ResenaGoogle from "../components/ResenaGoogle";
@@ -40,6 +41,11 @@ const faqs = [
     q: `¿Cómo reservo y qué pasa si cancelo?`,
     a: `Me escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Todos los detalles están en la página de condiciones de reserva.`,
   },
+  {
+    q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
+    a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,
+  },
+  faqVeterinario("mi gato", "tu gato"),
 ];
 
 export default function CuidadorGatosValencia() {
@@ -159,6 +165,39 @@ export default function CuidadorGatosValencia() {
         suplemento en el presupuesto. Consulta las{" "}
         <Link href="/condiciones-de-reserva" className="text-green-700 underline hover:text-green-900">
           condiciones de reserva y cancelación
+        </Link>
+        .
+      </p>
+
+      <h2 className="text-2xl font-semibold mb-4">Cómo reservar en 3 pasos</h2>
+      <ol className="mb-4 grid gap-4 md:grid-cols-3">
+        <li className="rounded-xl border border-gray-200 bg-white p-5">
+          <p className="text-sm font-semibold text-green-700">1. Escríbeme</p>
+          <p className="mt-1">
+            Cuéntame por WhatsApp las fechas, tu barrio y cómo es tu gato. Te confirmo
+            disponibilidad y presupuesto.
+          </p>
+        </li>
+        <li className="rounded-xl border border-gray-200 bg-white p-5">
+          <p className="text-sm font-semibold text-green-700">2. Nos conocemos</p>
+          <p className="mt-1">
+            En la pre-visita (15 €) conozco a tu gato, repasamos sus rutinas, apuntamos su
+            veterinario y me entregas las llaves.
+          </p>
+        </li>
+        <li className="rounded-xl border border-gray-200 bg-white p-5">
+          <p className="text-sm font-semibold text-green-700">3. Viaja tranquilo</p>
+          <p className="mt-1">
+            Abonas el servicio y tus fechas quedan reservadas. Cada día recibes fotos, vídeos e
+            informe.
+          </p>
+        </li>
+      </ol>
+      <p className="mb-8 text-sm text-gray-600">
+        Trato directo, sin comisiones de plataformas. Pago por Bizum, transferencia o en efectivo.
+        Cancelación con reembolso del 100 % con más de 7 días de antelación. Más detalles en las{" "}
+        <Link href="/condiciones-de-reserva" className="text-green-700 underline hover:text-green-900">
+          condiciones de reserva
         </Link>
         .
       </p>

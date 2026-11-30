@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-alginet";
@@ -39,6 +40,7 @@ const faqs = [
     q: "¿Riegas las plantas?",
     a: "Sí, es un extra gratis: durante las visitas programadas riego tus plantas sin coste adicional, para que al volver encuentres la casa como la dejaste.",
   },
+  faqVeterinario("mi mascota", "tu mascota"),
 ];
 
 export default function Page() {

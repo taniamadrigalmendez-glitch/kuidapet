@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faqVeterinario } from "../components/faqsComunes";
 
 const url = "https://kuidapet.es/paseador-perros-alginet";
 const title = "Paseador de perros en Alginet | KuidaPet";
@@ -34,6 +35,7 @@ const faqs = [
     q: "¿Cubres otros pueblos con paseos?",
     a: "Los paseos están disponibles exclusivamente en Alginet y Benifaió.",
   },
+  faqVeterinario("mi perro", "tu perro"),
 ];
 
 export default function Page() {

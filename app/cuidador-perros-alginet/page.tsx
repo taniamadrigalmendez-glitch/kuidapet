@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-perros-alginet";
@@ -35,6 +36,7 @@ const faqs = [
     q: "¿Puedes dar medicación a mi perro?",
     a: "Sí, siguiendo las pautas del veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita.",
   },
+  faqVeterinario("mi perro", "tu perro"),
 ];
 
 export default function Page() {
