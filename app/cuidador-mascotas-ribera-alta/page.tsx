@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { faqVeterinario } from "../components/faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
 
@@ -72,6 +72,8 @@ const faqs = [
     a: `Me escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear las fechas. Hay reembolso del 100 % con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Los detalles están en la página de condiciones de reserva.`,
   },
   faqVeterinario("mi mascota", "tu mascota"),
+  faqAntelacion(),
+  faqLargaDuracion("tu mascota"),
 ];
 
 const celda = { border: "1px solid #d1d5db", padding: "10px 14px", textAlign: "left" as const };

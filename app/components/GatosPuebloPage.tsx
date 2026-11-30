@@ -1,8 +1,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
+import ComoReservar from "./ComoReservar";
 import ResenaGoogle from "./ResenaGoogle";
-import { faqVeterinario } from "./faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "./faqsComunes";
 
 type Faq = { q: string; a: string };
 
@@ -16,6 +17,8 @@ type Props = {
   desplazamiento?: string;
   /** Enlace de vuelta (por defecto, a la portada). */
   volver?: { href: string; texto: string };
+  /** Bloque «Cómo reservar»: zona y frase introductoria. */
+  reservar?: { zona: string; intro: string };
 };
 
 const enlace = "text-green-700 underline hover:text-green-900";
@@ -34,6 +37,8 @@ export function faqsGatos(pueblo: string, propias: Faq[], desplazamiento = despI
       a: `Sí, siempre con las pautas de tu veterinario. ${MED_RESUMEN} Para tratamientos de dos tomas al día, como la insulina, existe el Plan Medicación (2 visitas de 30 min) por 38 €.`,
     },
     faqVeterinario("mi gato", "tu gato"),
+    faqAntelacion(),
+    faqLargaDuracion("tu gato"),
     {
       q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
       a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,
@@ -53,6 +58,7 @@ export default function GatosPuebloPage({
   faqsPropias,
   desplazamiento = despIncluido(pueblo),
   volver = { href: "/", texto: "← Volver a KuidaPet" },
+  reservar = { zona: "tu pueblo", intro: "Cuido gatos, perros y pequeñas mascotas: el proceso es el mismo para todos." },
 }: Props) {
   const faqs = faqsGatos(pueblo, faqsPropias, desplazamiento);
   const faqLd = {
@@ -107,6 +113,8 @@ export default function GatosPuebloPage({
         </Link>
         .
       </p>
+
+      <ComoReservar mascota="tu gato" zona={reservar.zona} intro={reservar.intro} />
 
       <MedicacionInfo animal="tu gato" />
 

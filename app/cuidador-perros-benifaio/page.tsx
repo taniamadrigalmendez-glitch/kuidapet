@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { faqVeterinario } from "../components/faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-perros-benifaio";
@@ -37,6 +37,8 @@ const faqs = [
     a: "No. Voy yo a tu domicilio, así tu perro se queda en su casa, con su cama, sus juguetes y su rutina.",
   },
   faqVeterinario("mi perro", "tu perro"),
+  faqAntelacion(),
+  faqLargaDuracion("tu perro"),
 ];
 
 export default function Page() {

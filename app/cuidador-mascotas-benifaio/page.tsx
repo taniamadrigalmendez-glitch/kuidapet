@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { faqVeterinario } from "../components/faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
 
@@ -38,6 +38,8 @@ const faqs = [
     a: "Escríbeme por WhatsApp con las fechas y las mascotas que tienes. Hacemos una pre-visita (15 €) y listo.",
   },
   faqVeterinario("mi mascota", "tu mascota"),
+  faqAntelacion(),
+  faqLargaDuracion("tu mascota"),
 ];
 
 export default function Page() {

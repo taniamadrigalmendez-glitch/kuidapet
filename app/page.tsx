@@ -38,6 +38,7 @@ export default function Home() {
 
 
         <div className="flex flex-wrap justify-center gap-4 mb-10 text-sm md:text-base">
+          <div>✅ Respuesta en 1 hora como máximo</div>
           <div>✅ Español e inglés</div>
           <div>✅ Medicación</div>
           <div>✅ Fotos y vídeos</div>
@@ -467,6 +468,26 @@ export default function Home() {
 
   <p className="mt-4">
     Te aviso enseguida y, si hace falta, llevo a tu mascota al veterinario que tú me indiques. En la pre-visita apuntamos sus datos y los de tu veterinario de confianza. Los gastos veterinarios corren por cuenta del dueño.
+  </p>
+</details>
+
+<details className="border rounded-xl p-6">
+  <summary className="font-semibold text-lg cursor-pointer">
+    ¿Con cuánta antelación tengo que reservar?
+  </summary>
+
+  <p className="mt-4">
+    Lo ideal es reservar con 1 o 2 semanas de antelación. En temporada alta (Navidad, Semana Santa, julio, agosto y puentes) te recomiendo hacerlo con 3 o 4 semanas, porque las fechas se llenan antes. Si es de última hora, escríbeme igualmente: si tengo hueco, te ayudo.
+  </p>
+</details>
+
+<details className="border rounded-xl p-6">
+  <summary className="font-semibold text-lg cursor-pointer">
+    ¿Aceptas estancias largas?
+  </summary>
+
+  <p className="mt-4">
+    Sí, acepto reservas de larga duración, de varias semanas o más. Cuido de tu mascota con la misma rutina todos los días, te envío fotos, vídeos e informe en cada visita y te aviso con tiempo si queda poca comida, arena o medicación.
   </p>
 </details>
 

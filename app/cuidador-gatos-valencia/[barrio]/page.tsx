@@ -46,6 +46,7 @@ export default async function Page({ params }: Props) {
     <GatosPuebloPage
       pueblo={b.nombre}
       volver={{ href: "/cuidador-gatos-valencia", texto: "← Cuidador de gatos en Valencia" }}
+      reservar={{ zona: "tu barrio", intro: "En Valencia capital cuido solo gatos." }}
       desplazamiento={`En ${b.nombre} se aplica un suplemento de desplazamiento, que te indico en el presupuesto.`}
       intro={b.intro.map((t) => (
         <p key={t}>{t}</p>

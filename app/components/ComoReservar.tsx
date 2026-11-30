@@ -17,7 +17,7 @@ export default function ComoReservar({
   const pasos = [
     {
       titulo: "1. Escríbeme",
-      texto: `Cuéntame por WhatsApp las fechas, ${zona} y cómo es ${mascota}. Te confirmo disponibilidad y presupuesto.`,
+      texto: `Cuéntame por WhatsApp las fechas, ${zona} y cómo es ${mascota}. Te respondo en 1 hora como máximo (de 8:00 a 20:00) con disponibilidad y presupuesto.`,
     },
     {
       titulo: "2. Nos conocemos",

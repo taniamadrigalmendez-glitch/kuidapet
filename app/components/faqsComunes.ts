@@ -11,3 +11,14 @@ export const faqVeterinario = (animalPregunta = "mi mascota", animalRespuesta = 
   q: veterinarioPregunta(animalPregunta),
   a: veterinarioRespuesta(animalRespuesta),
 });
+
+export const faqAntelacion = () => ({
+  q: "¿Con cuánta antelación tengo que reservar?",
+  a: "Lo ideal es reservar con 1 o 2 semanas de antelación. En temporada alta (Navidad, Semana Santa, julio, agosto y puentes) te recomiendo hacerlo con 3 o 4 semanas, porque las fechas se llenan antes. Si es de última hora, escríbeme igualmente: si tengo hueco, te ayudo.",
+});
+
+export const faqLargaDuracion = (animal = "tu mascota") => ({
+  q: "¿Aceptas estancias largas?",
+  a: `Sí, acepto reservas de larga duración, de varias semanas o más. Cuido de ${animal} con la misma rutina todos los días, te envío fotos, vídeos e informe en cada visita y te aviso con tiempo si queda poca comida, arena o medicación.`,
+});
+

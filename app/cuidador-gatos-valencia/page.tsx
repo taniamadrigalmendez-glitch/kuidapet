@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { faqVeterinario } from "../components/faqsComunes";
+import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
 import { barrios } from "./barrios";
@@ -47,6 +47,8 @@ const faqs = [
     a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,
   },
   faqVeterinario("mi gato", "tu gato"),
+  faqAntelacion(),
+  faqLargaDuracion("tu gato"),
 ];
 
 export default function CuidadorGatosValencia() {
