@@ -291,7 +291,7 @@ export default function Home() {
       <li>30 minutos (1 perro): <strong>13 €</strong></li>
       <li>30 minutos (2 perros compatibles): <strong>22 €</strong></li>
       <li>60 minutos (1 perro): <strong>22 €</strong></li>
-      <li>Perro adicional compatible: <strong>+15 €</strong></li>
+      <li>60 minutos (2 perros compatibles): <strong>37 €</strong></li>
     </ul>
 
   </div>

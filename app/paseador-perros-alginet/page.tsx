@@ -17,11 +17,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "¿Cuánto cuesta un paseador de perros en Alginet?",
-    a: "El paseo de 30 minutos cuesta 13 € por perro y el de 60 minutos 22 €. Para dos perros compatibles, 30 minutos son 22 €.",
+    a: "El paseo de 30 minutos cuesta 13 € y el de 60 minutos 22 €, para un perro. Para dos perros compatibles, el de 30 minutos cuesta 22 € y el de 60 minutos 37 €.",
   },
   {
     q: "¿Hay suplemento por un segundo o tercer perro?",
-    a: "Si es compatible, el perro adicional tiene un suplemento de 15 € por paseo. Para dos perros en 30 minutos la tarifa es de 22 €.",
+    a: "Si es compatible, sí. En el paseo de 30 minutos el segundo perro suma 9 € (22 € los dos) y en el de 60 minutos suma 15 € (37 € los dos).",
+  },
+  {
+    q: "¿Qué significa que dos perros sean compatibles?",
+    a: "Que pueden pasear juntos con seguridad: se llevan bien entre ellos, tienen un tamaño y un ritmo de paseo parecidos, caminan bien con correa y no reaccionan mal al cruzarse con otros perros. Tampoco paseo juntos a una hembra en celo y a un macho sin castrar. Lo comprobamos en la pre-visita y, si no es así, cada perro pasea por separado.",
   },
   {
     q: "¿Puedo contratar paseos de forma recurrente?",
@@ -66,8 +70,12 @@ export default function Page() {
         <li>30 minutos (1 perro): 13 €</li>
         <li>30 minutos (2 perros compatibles): 22 €</li>
         <li>60 minutos (1 perro): 22 €</li>
-        <li>Perro adicional compatible: +15 €</li>
+        <li>60 minutos (2 perros compatibles): 37 € (+15 € por el segundo perro)</li>
       </ul>
+      <p>
+        Dos perros son compatibles cuando se llevan bien, tienen un tamaño y un ritmo de paseo
+        parecidos y caminan bien juntos con correa. Lo comprobamos en la pre-visita.
+      </p>
       <p>El desplazamiento en Alginet está incluido.</p>
 
       <h2>Cuándo conviene un paseo</h2>
