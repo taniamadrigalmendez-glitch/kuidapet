@@ -95,12 +95,18 @@ export async function generarInforme(
   return { informe: datos.informe, avisos: Array.isArray(datos.avisos) ? datos.avisos : [] };
 }
 
+// Mensaje original de Anthropic, para poder diagnosticar el problema.
+function detalle(e: InstanceType<typeof Anthropic.APIError>) {
+  const cuerpo = e.error as { error?: { message?: string } } | undefined;
+  return ` (Detalle: ${cuerpo?.error?.message ?? e.message})`;
+}
+
 export function mensajeDeError(e: unknown) {
-  if (e instanceof Anthropic.AuthenticationError) return "La clave de la IA no es válida. Revísala en Ajustes.";
+  if (e instanceof Anthropic.AuthenticationError) return "La clave de la IA no es válida o no se permite su uso desde el navegador." + detalle(e);
   if (e instanceof Anthropic.RateLimitError) return "Demasiadas peticiones seguidas. Espera un minuto y vuelve a intentarlo.";
   if (e instanceof Anthropic.APIConnectionError) return "No hay conexión a internet o el servicio no responde. Vuelve a intentarlo.";
   if (e instanceof Anthropic.BadRequestError)
-    return "La IA ha rechazado la petición. Si se repite, revisa que te quede saldo en la consola de Anthropic.";
-  if (e instanceof Anthropic.APIError) return `Error de la IA (${e.status ?? "?"}). Vuelve a intentarlo.`;
+    return "La IA ha rechazado la petición. Si se repite, revisa que te quede saldo en la consola de Anthropic." + detalle(e);
+  if (e instanceof Anthropic.APIError) return `Error de la IA (${e.status ?? "?"}). Vuelve a intentarlo.` + detalle(e);
   return e instanceof Error ? e.message : "Ha ocurrido un error inesperado.";
 }
