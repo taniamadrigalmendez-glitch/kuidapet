@@ -77,12 +77,25 @@ export default function MisInformes() {
           Pega aquí tu clave de la API de Anthropic (empieza por <code>sk-ant-</code>). Se guarda solo en
           este móvil y nunca se publica en la web.
         </p>
+        {datos.apiKey && (
+          <p className="text-sm">
+            Clave guardada ahora: <code>{datos.apiKey.slice(0, 11)}…{datos.apiKey.slice(-4)}</code> ({datos.apiKey.length} caracteres).
+            Compara el final con el que muestra la consola de Anthropic.
+          </p>
+        )}
         <input type="password" autoComplete="off" value={claveNueva} onChange={(e) => setClaveNueva(e.target.value)} className={campo} placeholder="sk-ant-…" />
+        {claveNueva.trim() && (
+          <p className={"text-xs " + (claveNueva.trim().startsWith("sk-ant-") && claveNueva.trim().length > 60 ? "text-green-700" : "text-amber-700")}>
+            Has pegado {claveNueva.trim().length} caracteres
+            {claveNueva.trim().startsWith("sk-ant-") ? "" : ", pero no empieza por «sk-ant-»: revisa que sea la clave"}
+            {claveNueva.trim().length <= 60 ? ". Parece incompleta: una clave completa tiene unos 100 caracteres." : "."}
+          </p>
+        )}
         <div className="flex flex-wrap gap-3">
           <button
             type="button"
             className={botonVerde}
-            disabled={!claveNueva.trim().startsWith("sk-ant-")}
+            disabled={claveNueva.trim().length < 20}
             onClick={() => { guardar({ ...datos, apiKey: claveNueva.trim() }); setClaveNueva(""); setVerAjustes(false); }}
           >
             Guardar clave
