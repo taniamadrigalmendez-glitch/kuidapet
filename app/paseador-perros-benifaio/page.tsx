@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { faqVeterinario, faqReserva } from "../components/faqsComunes";
+import { ResumenManada } from "../components/PaseoManada";
 
 const url = "https://kuidapet.es/paseador-perros-benifaio";
 const title = "Paseador de perros en Benifaió | KuidaPet";
 const description =
-  "Paseador de perros en Benifaió: paseos de 30 o 60 minutos desde 13 €. Servicio personalizado con fotos. Pide presupuesto por WhatsApp.";
+  "Paseador de perros en Benifaió: paseos individuales desde 13 € y paseo en manada con bono mensual de 150 €. Fotos en cada paseo. Pide presupuesto por WhatsApp.";
 
 export const metadata: Metadata = {
   title,
@@ -79,6 +80,8 @@ export default function Page() {
       </ul>
       <p>Ejemplo: 2 perros compatibles, 30 minutos = 22 €; 60 minutos = 37 €.</p>
       <p>El desplazamiento en Benifaió está incluido.</p>
+
+      <ResumenManada />
 
       <h2>Para qué perros es ideal</h2>
       <p>

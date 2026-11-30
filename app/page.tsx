@@ -6,6 +6,8 @@ import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
 import ComoReservar from "./components/ComoReservar";
 import { faqReserva } from "./components/faqsComunes";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
+import { MANADA, RUTA_MANADA } from "./components/PaseoManada";
+import ManadaIlustracion from "./components/ManadaIlustracion";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -57,6 +59,34 @@ export default function Home() {
         </a>
        </div>
 
+      </section>
+
+      {/* DESTACADO: PASEO EN MANADA */}
+      <section className="max-w-6xl mx-auto px-6 pb-10">
+        <Link
+          href={RUTA_MANADA}
+          aria-label="Ver horarios, plazas libres y normas del paseo en manada"
+          className="group rounded-2xl border-2 border-green-500 bg-green-50 p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6 transition hover:shadow-lg hover:-translate-y-0.5 hover:bg-green-100"
+        >
+          <div className="w-full md:w-64 shrink-0">
+            <ManadaIlustracion alto={160} />
+          </div>
+          <div>
+            <p className="text-sm font-bold uppercase tracking-wide text-green-700 mb-1">
+              Nuevo en Alginet y Benifaió · Plazas limitadas
+            </p>
+            <h2 className="text-2xl md:text-3xl font-bold mb-2">
+              🐕 Paseo en manada: que tu perro no pase el día solo
+            </h2>
+            <p className="text-gray-700">
+              Grupos de 2 o 3 perros compatibles, 45 minutos por la huerta, con recogida y vuelta a
+              casa. <strong>Desde {MANADA.mensual1} € al mes</strong>, menos de 7,50 € por paseo.
+            </p>
+          </div>
+          <span className="shrink-0 inline-block rounded-xl bg-green-600 px-6 py-3 text-white font-semibold group-hover:bg-green-700 text-center">
+            Ver plazas libres →
+          </span>
+        </Link>
       </section>
 
       {/* BENEFICIOS */}
@@ -312,6 +342,22 @@ export default function Home() {
     <p className="mt-3 text-sm text-gray-600">
       Ejemplo: 2 perros compatibles, 30 minutos = 22 €; 60 minutos = 37 €.
     </p>
+
+    <h4 className="mt-6 text-lg font-semibold">Paseo en manada (2 o 3 perros, 45 minutos)</h4>
+    <ul className="space-y-2 mt-2">
+      <li>Bono mensual, de lunes a viernes: <strong>150 €</strong> (2 perros de la misma casa: <strong>220 €</strong>)</li>
+      <li>Bono de 10 paseos, válido 3 meses: <strong>80 €</strong> (2 perros de la misma casa: <strong>120 €</strong>)</li>
+    </ul>
+    <p className="mt-2 text-sm text-gray-600">
+      Recogida y vuelta a casa incluidas. Los perros potencialmente peligrosos (PPP) y las hembras en
+      celo no pueden ir en manada.
+    </p>
+    <Link
+      href={RUTA_MANADA}
+      className="inline-block mt-2 text-green-600 font-semibold hover:underline"
+    >
+      Ver horarios, plazas libres y normas del paseo en manada →
+    </Link>
 
     <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
       <Link
