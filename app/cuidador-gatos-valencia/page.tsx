@@ -9,8 +9,8 @@ import QuienValencia from "../components/QuienValencia";
 import QueIncluye from "../components/QueIncluye";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
-const title = "Cat sitter en Valencia | Cuidador de gatos a domicilio | KuidaPet";
-const description = `Cat sitter en Valencia (zona Avenida Pérez Galdós): cuidado de gatos a domicilio con comida, arenero, medicación, fotos e informe en cada visita.`;
+const title = "Cuidador de gatos en Valencia a domicilio | Cat sitter | KuidaPet";
+const description = `Cuidador de gatos en Valencia a domicilio, zona Pérez Galdós: comida, arenero, medicación, fotos e informe en cada visita. Desde 24 €, sin suplemento.`;
 
 export const metadata: Metadata = {
   title,
@@ -20,6 +20,27 @@ export const metadata: Metadata = {
     languages: { es: url, en: "https://kuidapet.es/en/cat-sitter-valencia" },
   },
   openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
+};
+
+const servicioLd = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Cuidador de gatos a domicilio en Valencia",
+  serviceType: "Cuidado de gatos a domicilio (cat sitter)",
+  url,
+  provider: { "@id": "https://kuidapet.es/#negocio" },
+  areaServed: {
+    "@type": "GeoCircle",
+    name: "Valencia capital, alrededor de la Avenida Pérez Galdós",
+    geoMidpoint: { "@type": "GeoCoordinates", latitude: 39.4699, longitude: -0.3894 },
+    geoRadius: 5000,
+  },
+  offers: {
+    "@type": "Offer",
+    price: "24",
+    priceCurrency: "EUR",
+    description: "Visita de 45 a 60 minutos, hasta 3 gatos, sin suplemento de desplazamiento",
+  },
 };
 
 const faqs = [
@@ -75,13 +96,12 @@ export default function CuidadorGatosValencia() {
         </Link>
       </p>
 
-      <h1 className="text-4xl font-bold mb-6">
-        Cat sitter y cuidador de gatos a domicilio en Valencia
-      </h1>
+      <h1 className="text-4xl font-bold mb-2">Cuidador de gatos a domicilio en Valencia</h1>
+      <p className="mb-6 text-lg text-gray-600">Cat sitter en la zona de la Avenida Pérez Galdós</p>
 
       <p className="mb-6">
-        En KuidaPet somos tu cat sitter de confianza en Valencia. Cuidamos a tu gato en su propia
-        casa, rodeado de sus olores, rutinas y espacios habituales, para reducir el estrés que pueden
+        Si buscas un cuidador de gatos en Valencia de confianza, en KuidaPet cuidamos a tu gato en su
+        propia casa, rodeado de sus olores, rutinas y espacios habituales, para reducir el estrés que pueden
         causar los desplazamientos o las residencias. Después de cada visita recibes fotos, vídeos e
         informe personalizado.
       </p>
@@ -104,6 +124,38 @@ export default function CuidadorGatosValencia() {
         La mayoría de los gatos se adaptan mucho mejor cuando permanecen en su entorno habitual.
         Mantener sus horarios y su territorio ayuda a reducir el estrés y favorece su bienestar
         durante vacaciones, viajes o ausencias.
+      </p>
+
+      <h2 className="text-2xl font-semibold mb-4">Cuidador de gatos o residencia felina: ¿qué es mejor?</h2>
+      <p className="mb-4">
+        Para la mayoría de los gatos, quedarse en casa es la opción más tranquila. Un gato es un animal
+        territorial: el transportín, el coche y un espacio desconocido lleno de olores de otros
+        animales le generan estrés, y es habitual que deje de comer o se esconda durante días.
+      </p>
+      <p className="mb-8">
+        Con un cuidador de gatos a domicilio, tu gato mantiene su territorio, sus horarios y sus
+        escondites. Además, no hay riesgo de contagios entre animales y tú sabes cada día cómo está
+        gracias a las fotos, los vídeos y el informe. La residencia puede tener sentido para estancias
+        muy largas o gatos que necesitan vigilancia las 24 horas; para todo lo demás, el cuidado en
+        casa suele ser mejor para él.
+      </p>
+
+      <h2 className="text-2xl font-semibold mb-4">Gatos mayores, tímidos o con medicación</h2>
+      <p className="mb-8">
+        Son los que más agradecen quedarse en casa. Damos la medicación siguiendo las pautas de tu
+        veterinario, también la insulina para gatos diabéticos, y respetamos el ritmo de los gatos
+        tímidos: no los forzamos, les dejamos su espacio y comprobamos que comen, beben y usan el
+        arenero. Si tu gato necesita dos tomas al día, el Plan Medicación (2 visitas de 30 minutos)
+        cuesta 38 €.
+      </p>
+
+      <h2 className="text-2xl font-semibold mb-4">¿Cuánto cuesta un cuidador de gatos en Valencia?</h2>
+      <p className="mb-8">
+        La visita estándar de 45 a 60 minutos cuesta 24 € e incluye hasta 3 gatos, medicación sencilla,
+        fotos, vídeos e informe. Dentro de unos 5 km alrededor de la Avenida Pérez Galdós no hay
+        suplemento de desplazamiento, y el precio es el mismo todos los días del año, también en
+        Navidad, puentes y verano. La pre-visita para conocer a tu gato y recoger las llaves cuesta
+        15 €.
       </p>
 
       <h2 className="text-2xl font-semibold mb-4">Zonas de servicio</h2>
@@ -225,6 +277,7 @@ export default function CuidadorGatosValencia() {
       </p>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicioLd) }} />
     </main>
   );
 }

@@ -238,7 +238,7 @@ export default function Home() {
     href="/cuidador-gatos-valencia"
     className="text-green-600 font-semibold hover:underline"
   >
-    Más información sobre el cuidado de gatos →
+    Cuidador de gatos en Valencia →
   </Link>
 </div>
     </div>

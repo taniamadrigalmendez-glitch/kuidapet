@@ -68,9 +68,9 @@ export default async function Page({ params }: Props) {
               {i < cercanos.length - 1 ? ", " : ""}
             </span>
           ))}{" "}
-          y en el resto de la{" "}
+          y en el resto de la zona de Pérez Galdós. Consulta el servicio de{" "}
           <Link href="/cuidador-gatos-valencia" className={enlace}>
-            zona de Pérez Galdós en Valencia
+            cuidador de gatos en Valencia
           </Link>
           . En Valencia capital solo cuidamos gatos; perros, paseos y pequeñas mascotas los atendemos en{" "}
           <Link href="/cuidador-mascotas-alginet" className={enlace}>
