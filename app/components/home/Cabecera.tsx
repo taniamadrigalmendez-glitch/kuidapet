@@ -24,6 +24,7 @@ const enlaces = [
   { href: "/#servicios", texto: "Servicios" },
   { href: RUTA_MANADA, texto: "Paseo en manada" },
   { href: "/#tarifas", texto: "Tarifas" },
+  { href: "/#presupuesto", texto: "Presupuesto" },
   { href: "/guias", texto: "Guías" },
   { href: "/#sobre-mi", texto: "Sobre mí" },
   { href: "/#preguntas", texto: "Preguntas" },
@@ -41,7 +42,7 @@ export default function Cabecera() {
         </Link>
 
         {!ingles && (
-          <nav aria-label="Menú principal" className="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-700">
+          <nav aria-label="Menú principal" className="hidden xl:flex items-center gap-5 text-sm font-medium text-gray-700 whitespace-nowrap">
             <div className="relative group">
               <Link href="/#zonas" className="inline-flex items-center gap-1 text-green-800 font-semibold hover:text-green-700 transition-colors">
                 📍 Zonas <span aria-hidden="true" className="text-xs transition-transform group-hover:rotate-180">▾</span>
@@ -77,7 +78,7 @@ export default function Cabecera() {
             href={WHATSAPP}
             target="_blank"
             rel="noopener noreferrer"
-            className={(ingles ? "inline-block" : "hidden sm:inline-block") + " rounded-full bg-green-600 px-5 py-2 text-sm text-white font-semibold hover:bg-green-700 transition-colors"}
+            className={(ingles ? "inline-block" : "hidden sm:inline-block") + " whitespace-nowrap rounded-full bg-green-600 px-5 py-2 text-sm text-white font-semibold hover:bg-green-700 transition-colors"}
           >
             {ingles ? "WhatsApp" : "Escríbeme por WhatsApp"}
           </a>
@@ -88,7 +89,7 @@ export default function Cabecera() {
               aria-expanded={abierto}
               aria-controls="menu-movil"
               aria-label={abierto ? "Cerrar menú" : "Abrir menú"}
-              className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50"
+              className="xl:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50"
             >
               <span aria-hidden="true" className="text-xl leading-none">{abierto ? "✕" : "☰"}</span>
             </button>
@@ -97,7 +98,7 @@ export default function Cabecera() {
       </div>
 
       {abierto && !ingles && (
-        <nav id="menu-movil" aria-label="Menú móvil" className="lg:hidden border-t border-green-100 bg-white">
+        <nav id="menu-movil" aria-label="Menú móvil" className="xl:hidden border-t border-green-100 bg-white">
           <ul className="max-w-6xl mx-auto px-6 py-3">
             <li className="py-3 border-b border-gray-100">
               <p className="text-base font-semibold text-green-800 mb-2">📍 Zonas donde trabajo</p>

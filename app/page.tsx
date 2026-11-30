@@ -9,6 +9,7 @@ import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 import { MANADA, RUTA_MANADA } from "./components/PaseoManada";
 import ManadaIlustracion from "./components/ManadaIlustracion";
 import TarifasPestanas from "./components/home/TarifasPestanas";
+import CalculadoraPresupuesto from "./components/home/CalculadoraPresupuesto";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -263,10 +264,10 @@ export default function Home() {
                   Solicitar presupuesto por WhatsApp
                 </a>
                 <a
-                  href="#tarifas"
+                  href="#presupuesto"
                   className="inline-block rounded-xl border-2 border-green-600 px-8 py-4 text-green-700 font-semibold transition-colors hover:bg-green-50"
                 >
-                  Ver tarifas
+                  🧮 Calcula tu presupuesto
                 </a>
               </div>
             </div>
@@ -406,6 +407,18 @@ export default function Home() {
             </div>
 
             <TarifasPestanas pestanas={pestanas} />
+          </div>
+        </section>
+
+        {/* CALCULADORA DE PRESUPUESTO */}
+        <section id="presupuesto" className="py-20 scroll-mt-20">
+          <div className="max-w-6xl mx-auto px-6">
+            <h2 className="aparecer text-3xl md:text-4xl font-bold mb-4 text-center">🧮 Calcula tu presupuesto</h2>
+            <p className="text-gray-600 mb-10 text-center max-w-2xl mx-auto">
+              Elige tu zona, el servicio y los días, y mira el precio al momento. Después me lo envías por
+              WhatsApp con un clic y te confirmo la disponibilidad.
+            </p>
+            <CalculadoraPresupuesto />
           </div>
         </section>
 
