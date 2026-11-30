@@ -338,15 +338,20 @@ export default function MisInformes() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={archivar}
-              className={botonVerde + " text-center" + (cliente.telefono ? "" : " pointer-events-none opacity-50")}
+              className={botonVerde + " text-center"}
             >
-              Enviar por WhatsApp
+              {cliente.telefono ? "Enviar por WhatsApp" : "Enviar por WhatsApp (eliges el chat)"}
             </a>
             <button type="button" className={botonBorde} onClick={async () => { await navigator.clipboard.writeText(texto); archivar(); }}>
               Copiar texto
             </button>
           </div>
-          {!cliente.telefono && <p className="text-xs text-gray-500">Añade el WhatsApp del cliente en «Editar» para enviarlo con un toque.</p>}
+          {!cliente.telefono && (
+            <p className="text-xs text-gray-500">
+              Este cliente no tiene WhatsApp guardado: se abrirá WhatsApp para que elijas el chat. Añádelo en
+              «Editar» (con el 34 delante) para que vaya directo.
+            </p>
+          )}
           <p className="text-xs text-gray-500">Después, en WhatsApp, añade las fotos o el vídeo de la visita.</p>
         </div>
       )}
