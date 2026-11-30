@@ -339,6 +339,296 @@ export const guias: Guia[] = [
       frase: "¿Necesitas a alguien de confianza? Mira nuestro servicio de",
     },
   },
+  {
+    slug: "cuantas-horas-puede-estar-solo-un-perro",
+    titulo: "¿Cuántas horas puede estar solo un perro en casa?",
+    descripcion:
+      "Cuánto tiempo puede quedarse solo un perro según su edad, señales de que lo pasa mal y cómo organizarte si trabajas muchas horas o te vas de viaje.",
+    resumen: "Cuánto tiempo puede quedarse solo un perro según su edad y qué hacer si trabajas muchas horas.",
+    fecha: "2026-11-30",
+    secciones: [
+      {
+        h2: "Depende de la edad y del perro",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Cachorros: muy poco tiempo seguido, porque necesitan salir a hacer sus necesidades a menudo.",
+              "Perros adultos: la mayoría llevan bien unas 4 a 6 horas solos, si antes han paseado y jugado.",
+              "Perros mayores o con problemas de salud: necesitan salir más a menudo y que alguien les vigile.",
+            ],
+          },
+          {
+            tipo: "p",
+            texto:
+              "Son orientaciones generales: cada perro es distinto, y tu veterinario es quien mejor puede decirte cuánto aguanta el tuyo.",
+          },
+        ],
+      },
+      {
+        h2: "Señales de que lo pasa mal",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Ladra, llora o aúlla mucho rato cuando te vas.",
+              "Rompe cosas, sobre todo cerca de la puerta.",
+              "Hace sus necesidades en casa aunque normalmente no lo hace.",
+              "Te recibe con una excitación exagerada o está muy apagado.",
+            ],
+          },
+        ],
+      },
+      {
+        h2: "Cómo organizarte",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Un buen paseo antes de irte ayuda a que descanse mientras no estás.",
+              "Si trabajas jornadas largas, una visita o un paseo a mediodía le parte la espera.",
+              "Si te vas de viaje, un cuidador que lo visite en casa le permite seguir con su rutina, su cama y sus olores.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Puedo dejar a mi perro solo un fin de semana?",
+        a: "No es recomendable. Un perro necesita salir varias veces al día, comer, beber agua fresca y compañía. Si te vas, lo mejor es que alguien lo visite o lo pasee a diario.",
+      },
+      {
+        q: "¿Cuánto cuesta una visita para mi perro?",
+        a: "En Alginet y Benifaió, la visita de 45 a 60 minutos para un perro cuesta 25 € y el paseo de 30 minutos, 13 €, con el desplazamiento incluido.",
+      },
+    ],
+    enlace: {
+      href: "/cuidador-perros-alginet",
+      texto: "cuidador de perros a domicilio",
+      frase: "Si vives en Alginet, Benifaió o la Ribera Alta, mira nuestro servicio de",
+    },
+  },
+  {
+    slug: "cuanto-pasear-a-un-perro-al-dia",
+    titulo: "¿Cuánto hay que pasear a un perro al día?",
+    descripcion:
+      "Cuántos paseos y cuánto tiempo necesita tu perro al día según su edad, tamaño y energía, y qué hacer cuando no puedes sacarlo tú.",
+    resumen: "Cuántos paseos necesita tu perro según su edad y energía, y qué hacer si no puedes sacarlo.",
+    fecha: "2026-11-30",
+    secciones: [
+      {
+        h2: "Una orientación general",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "La mayoría de los perros adultos necesitan salir al menos tres veces al día, y que alguno de esos paseos sea largo y tranquilo, para olfatear y explorar. En total, muchos perros están bien con una hora o más de paseo repartida a lo largo del día.",
+          },
+          {
+            tipo: "lista",
+            items: [
+              "Perros jóvenes y con mucha energía: más tiempo de paseo y algo de juego.",
+              "Perros mayores: paseos más cortos y frecuentes, a su ritmo.",
+              "Razas pequeñas: también necesitan salir, aunque se cansen antes.",
+            ],
+          },
+        ],
+      },
+      {
+        h2: "No es solo hacer sus necesidades",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Olfatear, ver otros perros y explorar le cansan mentalmente y le ayudan a estar tranquilo en casa. Un perro que pasea poco suele aburrirse, ladrar más o romper cosas.",
+          },
+        ],
+      },
+      {
+        h2: "Cuando no puedes sacarlo tú",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Si trabajas muchas horas o te vas unos días, un paseador de perros puede encargarse del paseo de mediodía o de todos los paseos mientras estás fuera, con fotos para que veas cómo va.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Cuánto cuesta un paseador de perros?",
+        a: "En Alginet y Benifaió, el paseo de 30 minutos cuesta 13 € y el de 60 minutos, 22 €, para un perro. Si tienes dos perros compatibles, pregúntanos el precio.",
+      },
+      {
+        q: "¿Hacéis paseos en Valencia capital?",
+        a: "No. Los paseos de perros son solo en Alginet y Benifaió. En Valencia capital cuidamos solo gatos.",
+      },
+    ],
+    enlace: {
+      href: "/paseador-perros-alginet",
+      texto: "paseador de perros en Alginet",
+      frase: "¿Necesitas ayuda con los paseos? Mira nuestro servicio de",
+    },
+  },
+  {
+    slug: "gato-diabetico-insulina-vacaciones",
+    titulo: "Gato diabético: cómo irte de viaje sin cortar la insulina",
+    descripcion:
+      "Qué tener en cuenta si tu gato necesita insulina y te vas de viaje: horarios, comida, señales de alarma y quién puede ponérsela en casa.",
+    resumen: "Qué preparar si tu gato necesita insulina y te vas de viaje unos días.",
+    fecha: "2026-11-30",
+    secciones: [
+      {
+        h2: "Antes de nada",
+        bloques: [
+          {
+            tipo: "aviso",
+            texto:
+              "Esta guía no sustituye a tu veterinario. La dosis, el horario y cualquier cambio en el tratamiento los decide siempre él.",
+          },
+        ],
+      },
+      {
+        h2: "Por qué no se puede interrumpir",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Un gato diabético suele necesitar insulina dos veces al día, a horas fijas y normalmente junto con la comida. Saltarse dosis o cambiar los horarios puede descompensarlo, así que irse de viaje requiere que alguien de confianza siga exactamente la pauta.",
+          },
+        ],
+      },
+      {
+        h2: "Qué dejar preparado",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "La pauta escrita por tu veterinario: dosis, horas y qué hacer si no come.",
+              "Insulina suficiente, guardada en la nevera, y jeringas o agujas de sobra.",
+              "La comida que toma, medida por raciones si es posible.",
+              "El teléfono de tu veterinario y de una clínica de urgencias cercana.",
+            ],
+          },
+        ],
+      },
+      {
+        h2: "Señales de alarma",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "No come o come mucho menos de lo normal.",
+              "Está muy débil, tembloroso o desorientado.",
+              "Bebe y orina muchísimo más de lo habitual.",
+              "Vomita o está muy apagado.",
+            ],
+          },
+          {
+            tipo: "p",
+            texto: "Ante cualquiera de ellas, hay que contactar con el veterinario cuanto antes.",
+          },
+        ],
+      },
+      {
+        h2: "Quién puede ponerle la insulina",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Un cuidador de gatos con experiencia en medicación puede visitar a tu gato dos veces al día, a la hora de cada dosis, ponerle la insulina siguiendo la pauta y vigilar que come con normalidad. Así no tiene que salir de casa ni cambiar de rutina.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Ponéis insulina a gatos diabéticos?",
+        a: "Sí, siempre siguiendo la pauta de tu veterinario. Para dos dosis al día existe el Plan Medicación: 2 visitas de 30 minutos al día por 38 €.",
+      },
+      {
+        q: "¿Y si mi gato no quiere comer el día que no estás?",
+        a: "Te avisamos enseguida y seguimos las indicaciones que haya dejado tu veterinario para ese caso. Si hace falta, lo llevamos al veterinario que nos indiques; los gastos corren por cuenta del dueño.",
+      },
+    ],
+    enlace: {
+      href: "/cuidador-gatos-valencia",
+      texto: "cuidador de gatos con medicación",
+      frase: "En Valencia, Alginet, Benifaió y la Ribera Alta, mira nuestro servicio de",
+    },
+  },
+  {
+    slug: "conejo-cobaya-hamster-vacaciones",
+    titulo: "Conejo, cobaya o hámster: qué hacer en vacaciones",
+    descripcion:
+      "Cómo cuidar a tu conejo, cobaya, hámster u otra pequeña mascota cuando te vas de viaje: comida, limpieza, temperatura y visitas a domicilio.",
+    resumen: "Cómo cuidar a tu conejo, cobaya o hámster cuando te vas de viaje.",
+    fecha: "2026-11-30",
+    secciones: [
+      {
+        h2: "Las pequeñas mascotas también necesitan visitas",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Es habitual pensar que un conejo, una cobaya o un hámster pueden pasar unos días solos con comida de sobra, pero no es así. Necesitan heno y agua fresca a diario, limpieza de la jaula y alguien que compruebe que comen con normalidad: en estos animales, dejar de comer es una señal de alarma que hay que atender rápido.",
+          },
+        ],
+      },
+      {
+        h2: "Lo básico de cada visita",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Heno fresco y en abundancia para conejos y cobayas, y su pienso en la cantidad habitual.",
+              "Agua limpia en el bebedero o el cuenco.",
+              "Verdura fresca, solo la que ya suele comer.",
+              "Limpieza de la zona sucia de la jaula o el arenero.",
+              "Comprobar que come, que hace sus cacas con normalidad y que está activo.",
+            ],
+          },
+        ],
+      },
+      {
+        h2: "Cuidado con el calor",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Conejos y cobayas toleran mal el calor. En verano, deja la jaula en la zona más fresca de la casa, lejos de ventanas con sol, y pide a quien los cuide que vigile la temperatura.",
+          },
+        ],
+      },
+      {
+        h2: "Mejor en casa que de viaje",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Trasladar a una pequeña mascota a otra casa puede estresarla mucho. Con visitas a domicilio sigue en su jaula, con sus olores y su rutina.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Qué pequeñas mascotas cuidáis?",
+        a: "Conejos, cobayas, hámsters, ratones y jerbos, hurones, aves domésticas, tortugas y peces ornamentales, en Alginet, Benifaió y la Ribera Alta.",
+      },
+      {
+        q: "¿Cuánto cuesta?",
+        a: "La visita estándar de 45 a 60 minutos cuesta 24 € e incluye hasta 3 mascotas. En Alginet y Benifaió el desplazamiento está incluido.",
+      },
+    ],
+    enlace: {
+      href: "/cuidador-mascotas-alginet",
+      texto: "cuidado de pequeñas mascotas a domicilio",
+      frase: "En Alginet, Benifaió y la Ribera Alta ofrecemos",
+    },
+  },
 ];
 
 export const guiaPorSlug = (slug: string) => guias.find((g) => g.slug === slug);
