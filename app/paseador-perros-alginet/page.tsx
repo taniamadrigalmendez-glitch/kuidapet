@@ -6,7 +6,7 @@ import { ResumenManada } from "../components/PaseoManada";
 const url = "https://kuidapet.es/paseador-perros-alginet";
 const title = "Paseador de perros en Alginet | KuidaPet";
 const description =
-  "Paseador de perros en Alginet: paseos individuales desde 13 € y paseo en manada con bono mensual de 150 €. Fotos en cada paseo. Pide presupuesto por WhatsApp.";
+  "Paseador de perros en Alginet: paseos individuales desde 13 € y paseo en manada con bono de 20 paseos al mes por 150 €. Fotos en cada paseo. Pide presupuesto por WhatsApp.";
 
 export const metadata: Metadata = {
   title,

@@ -6,7 +6,7 @@ import ManadaIlustracion from "../components/ManadaIlustracion";
 
 const url = `https://kuidapet.es${RUTA_MANADA}`;
 const title = "Paseo de perros en grupo en Alginet y Benifaió | KuidaPet";
-const description = `Paseo en manada para perros en Alginet y Benifaió: grupos de 2 o 3 perros, 45 minutos, recogida en casa. Bono mensual de ${MANADA.mensual1} € o 10 paseos por ${MANADA.bono10_1} €. Consulta las plazas libres.`;
+const description = `Paseo en manada para perros en Alginet y Benifaió: grupos de 2 o 3 perros, 45 minutos, recogida en casa. Bono de 20 paseos al mes por ${MANADA.mensual1} € o 10 paseos por ${MANADA.bono10_1} €. Consulta las plazas libres.`;
 
 export const metadata: Metadata = {
   title,
@@ -43,8 +43,8 @@ export default function Page() {
         perros y vuelve a casa más tranquilo.
       </p>
       <p>
-        Desde <strong>{MANADA.mensual1} € al mes</strong> de lunes a viernes, es decir, menos de 7,50 €
-        por paseo. Siempre la misma cuidadora y grupos de 3 perros como máximo.
+        <strong>Bono de 20 paseos al mes, de lunes a viernes, por {MANADA.mensual1} €</strong>: solo
+        7,50 € por paseo. Siempre la misma cuidadora y grupos de 3 perros como máximo.
       </p>
 
       <h2>Por qué es importante que no pase tantas horas solo</h2>

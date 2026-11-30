@@ -81,7 +81,7 @@ export function PlazasManada() {
 export const faqsManada = () => [
   {
     q: "¿Cuánto cuesta el paseo en manada?",
-    a: `El bono mensual, de lunes a viernes, cuesta ${MANADA.mensual1} € con 1 perro y ${MANADA.mensual2} € con 2 perros de la misma casa. El bono de 10 paseos cuesta ${MANADA.bono10_1} € con 1 perro y ${MANADA.bono10_2} € con 2, vale durante 3 meses y se usa de lunes a viernes, excepto festivos. Cada paseo dura 45 minutos e incluye la recogida y la vuelta a casa.`,
+    a: `El bono mensual incluye 20 paseos de lunes a viernes y cuesta ${MANADA.mensual1} € con 1 perro (7,50 € por paseo) y ${MANADA.mensual2} € con 2 perros de la misma casa. El bono de 10 paseos cuesta ${MANADA.bono10_1} € con 1 perro y ${MANADA.bono10_2} € con 2, vale durante 3 meses y se usa de lunes a viernes, excepto festivos. Cada paseo dura 45 minutos e incluye la recogida y la vuelta a casa.`,
   },
   {
     q: "¿A qué hora son los paseos en manada?",
@@ -119,7 +119,7 @@ export function ResumenManada() {
       <h2 style={{ marginTop: 0 }}>Paseo en manada: desde {MANADA.mensual1} € al mes</h2>
       <p>
         Grupos pequeños de 2 o 3 perros compatibles, 45 minutos, con recogida y vuelta a casa. Bono
-        mensual de lunes a viernes por {MANADA.mensual1} € o bono de 10 paseos por {MANADA.bono10_1} €.
+        mensual de 20 paseos (lunes a viernes) por {MANADA.mensual1} € o bono de 10 paseos por {MANADA.bono10_1} €.
       </p>
       <p style={{ marginBottom: 0 }}>
         <Link href={RUTA_MANADA} style={{ fontWeight: 600 }}>
@@ -144,7 +144,7 @@ export default function PaseoManada() {
         </thead>
         <tbody>
           <tr>
-            <td style={celda}>Bono mensual (lunes a viernes)</td>
+            <td style={celda}>Bono mensual: 20 paseos (lunes a viernes)</td>
             <td style={celda}><strong>{MANADA.mensual1} €</strong></td>
             <td style={celda}><strong>{MANADA.mensual2} €</strong></td>
           </tr>
@@ -280,8 +280,9 @@ export default function PaseoManada() {
           Valenciana y locales de Alginet y Benifaió).
         </li>
         <li>
-          Bono mensual: los festivos que caen entre semana, y los días que yo no pueda pasear, se
-          recuperan otro día del mes o se descuentan del bono siguiente.
+          Bono mensual: incluye 20 paseos de lunes a viernes. En los meses con más de 20 días
+          laborables, acordamos qué días no hay paseo. Si por festivos, o porque yo no pueda pasear,
+          no llegas a los 20, los que falten se recuperan otro día o se descuentan del bono siguiente.
         </li>
         <li>
           Bono de 10 paseos: no se puede usar en festivos. Como el paseo no se descuenta, lo haces

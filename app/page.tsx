@@ -80,7 +80,7 @@ export default function Home() {
             </h2>
             <p className="text-gray-700">
               Grupos de 2 o 3 perros compatibles, 45 minutos por la huerta, con recogida y vuelta a
-              casa. <strong>Desde {MANADA.mensual1} € al mes</strong>, menos de 7,50 € por paseo.
+              casa. <strong>Bono de 20 paseos al mes por {MANADA.mensual1} €</strong>, solo 7,50 € por paseo.
             </p>
           </div>
           <span className="shrink-0 inline-block rounded-xl bg-green-600 px-6 py-3 text-white font-semibold group-hover:bg-green-700 text-center">
@@ -345,7 +345,7 @@ export default function Home() {
 
     <h4 className="mt-6 text-lg font-semibold">Paseo en manada (2 o 3 perros, 45 minutos)</h4>
     <ul className="space-y-2 mt-2">
-      <li>Bono mensual, de lunes a viernes: <strong>150 €</strong> (2 perros de la misma casa: <strong>220 €</strong>)</li>
+      <li>Bono mensual de 20 paseos (lunes a viernes): <strong>150 €</strong> (2 perros de la misma casa: <strong>220 €</strong>)</li>
       <li>Bono de 10 paseos, válido 3 meses: <strong>80 €</strong> (2 perros de la misma casa: <strong>120 €</strong>)</li>
     </ul>
     <p className="mt-2 text-sm text-gray-600">
