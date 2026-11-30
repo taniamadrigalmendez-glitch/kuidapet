@@ -113,3 +113,55 @@ html {
     animation: none !important;
   }
 }
+
+/* ===== Páginas interiores (todas menos la portada) =====
+   El contenido va en una tarjeta blanca sobre un fondo verde muy suave.
+   Están en @layer base para que las clases de cada página sigan mandando. */
+body {
+  background: #f5faf6;
+}
+body:has(main[data-portada]) {
+  background: #ffffff;
+}
+
+@layer base {
+  main:not([data-portada]) {
+    background: #ffffff;
+    border: 1px solid #e3efe5;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px -18px rgba(22, 101, 52, 0.35);
+    margin-top: 2rem !important;
+    margin-bottom: 1rem !important;
+  }
+  @media (max-width: 860px) {
+    main:not([data-portada]) {
+      width: calc(100% - 24px);
+      border-radius: 18px;
+      margin-top: 1rem !important;
+    }
+  }
+  main:not([data-portada]) h1 {
+    color: #14532d;
+  }
+  main:not([data-portada]) h2 {
+    color: #166534;
+  }
+  main:not([data-portada]) table {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  main:not([data-portada]) th {
+    background: #f0fdf4;
+  }
+  main:not([data-portada]) details {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 0.9rem 1.1rem;
+    margin: 0.6rem 0;
+    background: #ffffff;
+  }
+  main:not([data-portada]) summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+}
