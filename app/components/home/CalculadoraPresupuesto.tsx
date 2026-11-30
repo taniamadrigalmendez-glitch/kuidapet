@@ -256,6 +256,12 @@ export default function CalculadoraPresupuesto() {
         <p className="mt-3 text-xs text-gray-500">
           Precio orientativo. Te confirmo el presupuesto final y la disponibilidad por WhatsApp.
         </p>
+        <p className="mt-3 text-sm">
+          ¿Ya has reservado?{" "}
+          <Link href="/ficha-mascota" className="font-semibold text-green-700 hover:underline">
+            Rellena la ficha de tu mascota →
+          </Link>
+        </p>
       </div>
     </div>
   );

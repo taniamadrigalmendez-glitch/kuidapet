@@ -13,6 +13,7 @@ const servicios = [
 ];
 
 const legales = [
+  { href: "/ficha-mascota", texto: "📋 Ficha de tu mascota" },
   { href: "/condiciones-de-reserva", texto: "Reservas y cancelación" },
   { href: "/aviso-legal", texto: "Aviso legal" },
   { href: "/privacidad", texto: "Política de privacidad" },

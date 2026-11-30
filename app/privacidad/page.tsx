@@ -23,7 +23,7 @@ export default function Page() {
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
       <h1>Política de privacidad</h1>
-      <p>Última actualización: 29 de noviembre de 2026.</p>
+      <p>Última actualización: 30 de noviembre de 2026.</p>
       <p>
         En KuidaPet me tomo en serio la protección de tus datos. Aquí te explico qué datos trato, para
         qué, durante cuánto tiempo y cuáles son tus derechos, conforme al Reglamento (UE) 2016/679
@@ -48,16 +48,27 @@ export default function Page() {
         <li>
           <strong>Datos para prestar el servicio:</strong> dirección del domicilio donde se realiza
           el servicio, fechas, datos de acceso o llaves, y los datos de tu mascota (nombre, especie,
-          rutinas, alimentación y medicación pautada por su veterinario).
+          rutinas, alimentación, carácter, salud y medicación pautada por su veterinario).
+        </li>
+        <li>
+          <strong>Datos de otras personas que me facilitas:</strong> el nombre y el teléfono de tu
+          veterinario de confianza y de un contacto de emergencia, solo para avisarles si le pasa algo
+          a tu mascota o no consigo localizarte. Si me das el teléfono de otra persona, avísale de que
+          lo tengo y para qué.
         </li>
         <li>
           <strong>Datos de pago:</strong> la información necesaria para registrar el cobro del
           servicio por Bizum, transferencia o efectivo.
         </li>
         <li>
-          <strong>Datos de navegación:</strong> esta web no tiene formularios ni zona de usuarios. Al
-          visitarla, el proveedor de alojamiento puede registrar datos técnicos como la dirección IP
-          por motivos de seguridad.
+          <strong>Calculadora de presupuesto y ficha de tu mascota:</strong> lo que escribes en ellas
+          no se guarda ni se envía a esta web. Al pulsar el botón se abre WhatsApp con el texto
+          preparado, y solo me llega si decides enviarlo. Esta web no tiene zona de usuarios ni
+          contraseñas.
+        </li>
+        <li>
+          <strong>Datos de navegación:</strong> al visitar la web, el proveedor de alojamiento puede
+          registrar datos técnicos como la dirección IP por motivos de seguridad.
         </li>
       </ul>
 
