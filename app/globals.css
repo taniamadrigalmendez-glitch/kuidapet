@@ -65,3 +65,51 @@ body {
     color: #14532d;
   }
 }
+/* ===== Portada: desplazamiento suave y animaciones ligeras =====
+   Solo CSS: si el navegador no las admite, el contenido se ve igual, sin animar. */
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes flotar {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Las secciones aparecen poco a poco al bajar por la página. */
+@supports (animation-timeline: view()) {
+  .aparecer {
+    animation: aparecer linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+
+.flotar {
+  animation: flotar 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .aparecer,
+  .flotar {
+    animation: none !important;
+  }
+}
