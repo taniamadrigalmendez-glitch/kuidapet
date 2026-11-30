@@ -442,7 +442,7 @@ export default function Home() {
         </div>
 
         {/* ZONAS */}
-        <section className="max-w-6xl mx-auto px-6 py-20">
+        <section id="zonas" className="max-w-6xl mx-auto px-6 py-20 scroll-mt-20">
           <h2 className="aparecer text-3xl md:text-4xl font-bold mb-10 text-center">Zonas de servicio</h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className={"aparecer " + tarjeta}>
