@@ -112,11 +112,13 @@ export default function GatosPuebloPage({
 
       <ResenaGoogle />
 
-      <h2 className="text-2xl font-semibold mb-4">Sobre mí</h2>
+      <h2 className="text-2xl font-semibold mb-4">¿Quién va a cuidar de tu gato?</h2>
       <p className="mb-8">
-        Llevo 4 años cuidando mascotas a domicilio. Soy yo quien va a tu casa, quien conoce a tu gato
-        en la pre-visita y quien te envía las fotos y el informe de cada visita. Hablo español e
-        inglés.
+        Llevo 4 años cuidando mascotas a domicilio, después de muchos años en atención al cliente.
+        He aprendido que cada gato tiene su personalidad: lo que le gusta, lo que no y cuándo prefiere
+        su espacio, y me adapto a su ritmo. En casa vive Kira, mi perrita, que me enseñó todo lo que
+        un animal puede darte. Cuido de tu gato como me gustaría que cuidaran de ella, y te envío
+        fotos, vídeos e informe en cada visita. Hablo español e inglés.
       </p>
 
       <h2 className="text-2xl font-semibold mb-4">Otros servicios y zonas</h2>

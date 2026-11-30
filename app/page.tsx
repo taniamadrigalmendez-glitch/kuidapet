@@ -366,20 +366,27 @@ export default function Home() {
 
       {/* SOBRE MÍ */}
       <section className="bg-gray-50 py-20">
-        <div className="max-w-4xl mx-auto px-6">
-          <h2 className="text-3xl font-bold mb-6">Sobre mí</h2>
+        <div className="max-w-3xl mx-auto px-6 text-lg leading-relaxed">
+          <h2 className="text-3xl font-bold mb-6">¿Quién va a cuidar de tu mascota?</h2>
           <p className="mb-4">
-            Llevo 4 años cuidando mascotas a domicilio. Detrás de KuidaPet estoy yo: soy quien va a tu
-            casa, quien conoce a tu mascota en la pre-visita y quien te envía las fotos, los vídeos y el
-            informe de cada visita.
+            Sé lo que se siente al cerrar la puerta de casa y dejar atrás a quien más te espera. Por eso quiero que me conozcas un poco antes de confiarme a tu mascota.
           </p>
           <p className="mb-4">
-            Me encantan los gatos porque son los que más ganan quedándose en casa: mantienen su
-            territorio, sus olores y su rutina, y se ahorran el estrés del transportín y de las
-            residencias. También doy medicación, incluida la insulina para gatos diabéticos, siempre
-            con las pautas de tu veterinario.
+            Soy la persona que está detrás de KuidaPet. Durante muchos años trabajé en atención al cliente: aprendí a escuchar, a explicar las cosas con claridad y a no olvidar ningún detalle. Pero era un ritmo muy exigente, y sentía que necesitaba algo más tranquilo y con más sentido.
           </p>
-          <p>Hablo español e inglés.</p>
+          <p className="mb-4">
+            Hace cinco años llegué a España y tuve que empezar de cero. Me apunté a una plataforma para cuidar perros y, visita a visita, descubrí una vocación que no sabía que tenía. Los animales me han encantado desde niña, pero fue entonces cuando aprendí de verdad a conocerlos.
+          </p>
+          <p className="mb-4">
+            Cada mascota tiene su personalidad: lo que le gusta y lo que no, cómo pide mimos o cuándo prefiere estar a su aire. Me atrevería a decir que son como nosotros, pero con la inocencia y el amor de un niño. Yo me adapto a su ritmo, les hablo aunque no me entiendan 😄 y respeto sus rutinas para que te echen de menos lo justo.
+          </p>
+          <p className="mb-4">
+            En casa vive <strong>Kira</strong>, mi perrita. Ella me acompañó en una etapa difícil y me enseñó todo lo que un animal puede darte: calma, cariño y muy buena energía. Por eso cuido de tu mascota como me gustaría que cuidaran de Kira.
+          </p>
+          <p className="mb-4">
+            Y a ti no te dejo con la duda: después de cada visita recibes fotos, vídeos y un informe de cómo ha estado. Para que estés tranquilo estés donde estés.
+          </p>
+          <p className="text-base text-gray-600">Hablo español e inglés.</p>
         </div>
       </section>
 
