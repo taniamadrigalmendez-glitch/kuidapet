@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
+import ComoReservar from "../components/ComoReservar";
 
 const url = "https://kuidapet.es/cuidador-mascotas-alginet";
 const title = "Cuidador de mascotas a domicilio en Alginet | KuidaPet";
@@ -135,6 +136,8 @@ export default function Page() {
       <p>
         Si vives en Benifaió, consulta el <Link href="/cuidador-mascotas-benifaio">cuidado de mascotas en Benifaió</Link>.
       </p>
+
+      <ComoReservar />
 
       <MedicacionInfo animal="tu mascota" />
 

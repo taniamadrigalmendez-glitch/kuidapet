@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
+import ComoReservar from "../components/ComoReservar";
 
 const url = "https://kuidapet.es/cuidador-mascotas-ribera-alta";
 const title = `Cuidador de gatos y mascotas en la Ribera Alta | KuidaPet`;
@@ -178,6 +179,8 @@ export default function Page() {
         <Link href="/cuidador-perros-benifaio">perros en Benifaió</Link> y{" "}
         <Link href="/condiciones-de-reserva">condiciones de reserva</Link>.
       </p>
+
+      <ComoReservar />
 
       <MedicacionInfo animal="tu mascota" />
 

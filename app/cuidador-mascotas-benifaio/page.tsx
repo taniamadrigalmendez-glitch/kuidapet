@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { faqVeterinario } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
+import ComoReservar from "../components/ComoReservar";
 
 const url = "https://kuidapet.es/cuidador-mascotas-benifaio";
 const title = "Cuidador de mascotas a domicilio en Benifaió | KuidaPet";
@@ -89,6 +90,8 @@ export default function Page() {
         los <Link href="/paseador-perros-benifaio">paseos para perros en Benifaió</Link>. Si vives en
         Alginet, tienes el <Link href="/cuidador-mascotas-alginet">cuidado de mascotas en Alginet</Link>.
       </p>
+
+      <ComoReservar />
 
       <MedicacionInfo animal="tu mascota" />
 

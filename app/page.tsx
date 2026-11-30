@@ -3,6 +3,7 @@ import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
 import ResenaGoogle from "./components/ResenaGoogle";
 import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
+import ComoReservar from "./components/ComoReservar";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 
 export const metadata: Metadata = {
@@ -419,6 +420,10 @@ export default function Home() {
         </div>
 
       </section>
+{/* CÓMO RESERVAR */}
+<div className="max-w-6xl mx-auto px-6">
+  <ComoReservar />
+</div>
 {/* DISPONIBILIDAD */}
 <section className="bg-green-50 py-16">
   <div className="max-w-6xl mx-auto px-6">
