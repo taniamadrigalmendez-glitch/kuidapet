@@ -65,7 +65,7 @@ const faqs = [
   },
   {
     q: `¿Cuidas gatos en Valencia ciudad?`,
-    a: `Sí, pero solo gatos y en un radio de unos 5 km alrededor de la Avenida Pérez Galdós. Te indico el desplazamiento en el presupuesto.`,
+    a: `Sí, pero solo gatos y en un radio de unos 5 km alrededor de la Avenida Pérez Galdós, con el desplazamiento incluido.`,
   },
   {
     q: `¿Cómo reservo y cuál es la política de cancelación?`,

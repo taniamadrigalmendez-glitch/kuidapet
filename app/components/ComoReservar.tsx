@@ -7,21 +7,28 @@ type Props = {
   zona?: string;
   /** Frase opcional bajo el título, por ejemplo qué animales se cuidan. */
   intro?: string;
+  /** true en Valencia, donde las visitas las hace la madre (voz «nosotras»). */
+  plural?: boolean;
 };
 
 export default function ComoReservar({
   mascota = "tu mascota",
   zona = "tu pueblo",
   intro = "Cuido gatos, perros y pequeñas mascotas: el proceso es el mismo para todos.",
+  plural = false,
 }: Props) {
   const pasos = [
     {
-      titulo: "1. Escríbeme",
-      texto: `Cuéntame por WhatsApp las fechas, ${zona} y cómo es ${mascota}. Te respondo en 1 hora como máximo (de 8:00 a 20:00) con disponibilidad y presupuesto.`,
+      titulo: plural ? "1. Escríbenos" : "1. Escríbeme",
+      texto: plural
+        ? `Cuéntanos por WhatsApp las fechas, ${zona} y cómo es ${mascota}. Te respondemos en 1 hora como máximo (de 8:00 a 20:00) con disponibilidad y presupuesto.`
+        : `Cuéntame por WhatsApp las fechas, ${zona} y cómo es ${mascota}. Te respondo en 1 hora como máximo (de 8:00 a 20:00) con disponibilidad y presupuesto.`,
     },
     {
       titulo: "2. Nos conocemos",
-      texto: `En la pre-visita (15 €) conozco a ${mascota}, repasamos sus rutinas, apuntamos su veterinario y me entregas las llaves.`,
+      texto: plural
+        ? `En la pre-visita (15 €) conocemos a ${mascota}, repasamos sus rutinas, apuntamos su veterinario y nos entregas las llaves.`
+        : `En la pre-visita (15 €) conozco a ${mascota}, repasamos sus rutinas, apuntamos su veterinario y me entregas las llaves.`,
     },
     {
       titulo: "3. Viaja tranquilo",

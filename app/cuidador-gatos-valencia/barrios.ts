@@ -1,4 +1,4 @@
-// Barrios y municipios de Valencia donde cuido gatos (unos 5 km alrededor de
+// Barrios y municipios de Valencia donde cuidamos gatos (unos 5 km alrededor de
 // la Avenida Pérez Galdós). Cada uno genera su página en
 // /cuidador-gatos-valencia/<slug>. Para añadir una zona, copia un bloque.
 
@@ -23,21 +23,21 @@ export const barrios: Barrio[] = [
     tipo: "barrio",
     zonas: ["Patraix", "Sant Isidre", "Vara de Quart", "Safranar", "Favara"],
     intro: [
-      "Cuido a tu gato en su propia casa en Patraix mientras estás de vacaciones, de viaje o fuera unos días. Tu gato sigue con su rutina y tú recibes fotos, vídeos e informe después de cada visita.",
-      "Patraix está muy cerca de la Avenida Pérez Galdós, el centro de mi zona de trabajo en Valencia, así que llego con facilidad tanto al núcleo de Patraix como a Sant Isidre, Vara de Quart, Safranar o Favara.",
+      "Cuidamos a tu gato en su propia casa en Patraix mientras estás de vacaciones, de viaje o fuera unos días. Tu gato sigue con su rutina y tú recibes fotos, vídeos e informe después de cada visita.",
+      "Patraix está muy cerca de la Avenida Pérez Galdós, el centro de nuestra zona de trabajo en Valencia, así que llegamos con facilidad tanto al núcleo de Patraix como a Sant Isidre, Vara de Quart, Safranar o Favara.",
     ],
     porQue: [
       "En Patraix la mayoría de los gatos viven en pisos y conocen muy bien su casa: cada rincón, cada ventana y su sitio para dormir. Sacarlos de ahí para llevarlos a una residencia suele estresarlos más que quedarse solos con visitas diarias.",
-      "Con visitas a domicilio mantiene sus horarios de comida y su arenero, y yo compruebo cada día que come, bebe y está bien.",
+      "Con visitas a domicilio mantiene sus horarios de comida y su arenero, y yo comprobamos cada día que come, bebe y está bien.",
     ],
     faqs: [
       {
         q: "¿Cubres todo Patraix?",
-        a: "Sí: Patraix, Sant Isidre, Vara de Quart, Safranar y Favara. Si vives en el límite con otro barrio, escríbeme y lo confirmamos.",
+        a: "Sí: Patraix, Sant Isidre, Vara de Quart, Safranar y Favara. Si vives en el límite con otro barrio, escríbenos y lo confirmamos.",
       },
       {
         q: "¿Cuidas perros en Patraix?",
-        a: "No. En Valencia capital solo cuido gatos. Los perros y los paseos los atiendo en Alginet, Benifaió y la Ribera Alta.",
+        a: "No. En Valencia capital solo cuidamos gatos. Los perros y los paseos los atendemos en Alginet, Benifaió y la Ribera Alta.",
       },
     ],
     cerca: ["extramurs", "olivereta", "jesus", "xirivella"],
@@ -53,7 +53,7 @@ export const barrios: Barrio[] = [
     ],
     porQue: [
       "Los gatos son muy territoriales. Quedarse en su piso, con sus olores y su rutina, es casi siempre la opción más tranquila cuando tú no estás.",
-      "Después de cada visita te envío fotos, vídeos y un informe, para que sepas cómo está aunque estés lejos.",
+      "Después de cada visita te enviamos fotos, vídeos y un informe, para que sepas cómo está aunque estés lejos.",
     ],
     faqs: [
       {
@@ -62,7 +62,7 @@ export const barrios: Barrio[] = [
       },
       {
         q: "¿Puedes venir dos veces al día?",
-        a: "Sí. Para gatos con medicación, como la insulina, o cachorros, existe el Plan Medicación (2 visitas de 30 minutos) por 38 €. Extramurs está muy cerca de mi zona, así que es fácil de organizar.",
+        a: "Sí. Para gatos con medicación, como la insulina, o cachorros, existe el Plan Medicación (2 visitas de 30 minutos) por 38 €. Extramurs está muy cerca de nuestra zona, así que es fácil de organizar.",
       },
     ],
     cerca: ["patraix", "olivereta", "campanar", "ruzafa"],
@@ -73,12 +73,12 @@ export const barrios: Barrio[] = [
     tipo: "barrio",
     zonas: ["Nou Moles", "Soternes", "Tres Forques", "La Fontsanta", "La Llum"],
     intro: [
-      "Cuido gatos a domicilio en L'Olivereta: Nou Moles, Soternes, Tres Forques, La Fontsanta y La Llum. Tu gato se queda en casa y tú recibes fotos, vídeos e informe de cada visita.",
+      "Cuidamos gatos a domicilio en L'Olivereta: Nou Moles, Soternes, Tres Forques, La Fontsanta y La Llum. Tu gato se queda en casa y tú recibes fotos, vídeos e informe de cada visita.",
       "L'Olivereta está junto a la Avenida Pérez Galdós, así que es una de las zonas que mejor cubro en Valencia.",
     ],
     porQue: [
       "Un gato en su casa conserva su territorio, sus escondites y sus horarios. Es especialmente importante para gatos mayores, tímidos o con alguna enfermedad crónica.",
-      "Si tu gato necesita medicación, se la doy siguiendo las pautas de tu veterinario, incluida la insulina para gatos diabéticos.",
+      "Si tu gato necesita medicación, se la damos siguiendo las pautas de tu veterinario, incluida la insulina para gatos diabéticos.",
     ],
     faqs: [
       {
@@ -87,7 +87,7 @@ export const barrios: Barrio[] = [
       },
       {
         q: "Mi gato no se deja coger. ¿Es un problema?",
-        a: "No. Muchos gatos son así. No lo fuerzo: compruebo que come, bebe y usa el arenero, y le doy tiempo para acercarse si quiere.",
+        a: "No. Muchos gatos son así. No lo forzamos: comprobamos que come, bebe y usa el arenero, y le damos tiempo para acercarse si quiere.",
       },
     ],
     cerca: ["extramurs", "patraix", "mislata", "campanar"],
@@ -98,7 +98,7 @@ export const barrios: Barrio[] = [
     tipo: "barrio",
     zonas: ["Campanar", "Les Tendetes", "El Calvari", "Sant Pau"],
     intro: [
-      "Cuido a tu gato en su casa en Campanar mientras estás fuera: comida, agua, arenero, juego, medicación y fotos, vídeos e informe de cada visita.",
+      "Cuidamos a tu gato en su casa en Campanar mientras estás fuera: comida, agua, arenero, juego, medicación y fotos, vídeos e informe de cada visita.",
       "Cubro todo el distrito: Campanar, Les Tendetes, El Calvari y Sant Pau, a pocos minutos de la zona de Pérez Galdós.",
     ],
     porQue: [
@@ -112,7 +112,7 @@ export const barrios: Barrio[] = [
       },
       {
         q: "¿Puedo reservar solo un fin de semana?",
-        a: "Sí. Puedes reservar visitas sueltas o todos los días que estés fuera. Escríbeme por WhatsApp con las fechas.",
+        a: "Sí. Puedes reservar visitas sueltas o todos los días que estés fuera. Escríbenos por WhatsApp con las fechas.",
       },
     ],
     cerca: ["extramurs", "olivereta", "mislata"],
@@ -123,7 +123,7 @@ export const barrios: Barrio[] = [
     tipo: "barrio",
     zonas: ["La Raiosa", "L'Hort de Senabre", "La Creu Coberta", "Sant Marcel·lí", "Camí Real"],
     intro: [
-      "Si vives en el distrito de Jesús, cuido a tu gato en su propia casa: La Raiosa, L'Hort de Senabre, La Creu Coberta, Sant Marcel·lí y Camí Real.",
+      "Si vives en el distrito de Jesús, cuidamos a tu gato en su propia casa: La Raiosa, L'Hort de Senabre, La Creu Coberta, Sant Marcel·lí y Camí Real.",
       "Está muy cerca de la Avenida Pérez Galdós, así que puedo organizar visitas diarias o dos al día sin problema.",
     ],
     porQue: [
@@ -137,7 +137,7 @@ export const barrios: Barrio[] = [
       },
       {
         q: "¿Cuidas también conejos u otras mascotas en Valencia?",
-        a: "No. En Valencia capital solo cuido gatos. Las pequeñas mascotas y los perros los atiendo en Alginet, Benifaió y la Ribera Alta.",
+        a: "No. En Valencia capital solo cuidamos gatos. Las pequeñas mascotas y los perros los atendemos en Alginet, Benifaió y la Ribera Alta.",
       },
     ],
     cerca: ["patraix", "ruzafa", "extramurs"],
@@ -148,17 +148,17 @@ export const barrios: Barrio[] = [
     tipo: "barrio",
     zonas: ["Ruzafa (Russafa)", "Gran Vía", "Pla del Remei"],
     intro: [
-      "Cuido gatos a domicilio en Ruzafa (Russafa) y el resto de L'Eixample: Gran Vía y Pla del Remei. Tu gato se queda en casa y tú recibes fotos, vídeos e informe de cada visita.",
-      "Hablo español e inglés, así que si eres de fuera o prefieres comunicarte en inglés, no hay problema. English-speaking cat sitter in Ruzafa.",
+      "Cuidamos gatos a domicilio en Ruzafa (Russafa) y el resto de L'Eixample: Gran Vía y Pla del Remei. Tu gato se queda en casa y tú recibes fotos, vídeos e informe de cada visita.",
+      "Te atendemos en español o en inglés por WhatsApp, así que si eres de fuera no hay problema. English-speaking cat sitter in Ruzafa.",
     ],
     porQue: [
-      "En Ruzafa muchos gatos viven en pisos antiguos o con balcón. Conozco bien las precauciones: ventanas y balcones cerrados, comprobar que no se ha escondido en un sitio peligroso y que todo queda igual al salir.",
+      "En Ruzafa muchos gatos viven en pisos antiguos o con balcón. Conocemos bien las precauciones: ventanas y balcones cerrados, comprobar que no se ha escondido en un sitio peligroso y que todo queda igual al salir.",
       "Las visitas a domicilio le evitan el estrés del transportín y de una residencia.",
     ],
     faqs: [
       {
         q: "Do you speak English?",
-        a: "Yes. I speak Spanish and English, and I can send you the photos, videos and daily report in English.",
+        a: "Yes. We speak Spanish and English on WhatsApp, and we can send you the photos, videos and daily report in English.",
       },
       {
         q: "¿Cubres todo L'Eixample?",
@@ -173,12 +173,12 @@ export const barrios: Barrio[] = [
     tipo: "municipio",
     zonas: ["Mislata"],
     intro: [
-      "Cuido a tu gato en su propia casa en Mislata mientras estás de vacaciones, trabajando o fuera unos días. Después de cada visita recibes fotos, vídeos e informe.",
-      "Mislata está pegada a Valencia por el oeste, muy cerca de la Avenida Pérez Galdós, así que entra de lleno en mi zona de trabajo.",
+      "Cuidamos a tu gato en su propia casa en Mislata mientras estás de vacaciones, trabajando o fuera unos días. Después de cada visita recibes fotos, vídeos e informe.",
+      "Mislata está pegada a Valencia por el oeste, muy cerca de la Avenida Pérez Galdós, así que entra de lleno en nuestra zona de trabajo.",
     ],
     porQue: [
       "Los gatos llevan mal los cambios. Con visitas a domicilio siguen en su casa, con sus horarios de comida, su arenero limpio y alguien que vigila que están bien.",
-      "Si tu gato necesita medicación, se la doy con las pautas de tu veterinario, incluida la insulina.",
+      "Si tu gato necesita medicación, se la damos con las pautas de tu veterinario, incluida la insulina.",
     ],
     faqs: [
       {
@@ -187,7 +187,7 @@ export const barrios: Barrio[] = [
       },
       {
         q: "¿Cuidas perros en Mislata?",
-        a: "No. En Mislata y Valencia capital solo cuido gatos. Los perros los atiendo en Alginet, Benifaió y la Ribera Alta.",
+        a: "No. En Mislata y Valencia capital solo cuidamos gatos. Los perros los atendemos en Alginet, Benifaió y la Ribera Alta.",
       },
     ],
     cerca: ["olivereta", "campanar", "xirivella"],
@@ -198,12 +198,12 @@ export const barrios: Barrio[] = [
     tipo: "municipio",
     zonas: ["Xirivella"],
     intro: [
-      "Si vives en Xirivella y te vas unos días, cuido a tu gato en su casa: comida, agua, arenero, juego, medicación y fotos, vídeos e informe de cada visita.",
-      "Xirivella limita con Valencia, a pocos kilómetros de la Avenida Pérez Galdós, dentro de mi zona de trabajo.",
+      "Si vives en Xirivella y te vas unos días, cuidamos a tu gato en su casa: comida, agua, arenero, juego, medicación y fotos, vídeos e informe de cada visita.",
+      "Xirivella limita con Valencia, a pocos kilómetros de la Avenida Pérez Galdós, dentro de nuestra zona de trabajo.",
     ],
     porQue: [
       "Un gato que se queda en casa no sufre el viaje ni el cambio de entorno. Para gatos mayores o con enfermedades crónicas, esa estabilidad es muy importante.",
-      "Tú decides cuántas visitas al día necesita y yo me adapto a sus horarios.",
+      "Tú decides cuántas visitas al día necesita y yo nos adaptamos a sus horarios.",
     ],
     faqs: [
       {

@@ -5,6 +5,8 @@ import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
 import { barrios } from "./barrios";
 import ResenaGoogle from "../components/ResenaGoogle";
+import QuienValencia from "../components/QuienValencia";
+import QueIncluye from "../components/QueIncluye";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
 const title = "Cat sitter en Valencia | Cuidador de gatos a domicilio | KuidaPet";
@@ -13,7 +15,10 @@ const description = `Cat sitter en Valencia (zona Avenida Pérez Galdós): cuida
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: url },
+  alternates: {
+    canonical: url,
+    languages: { es: url, en: "https://kuidapet.es/en/cat-sitter-valencia" },
+  },
   openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
 };
 
@@ -24,7 +29,7 @@ const faqs = [
   },
   {
     q: `¿En qué zonas de Valencia cuidas gatos?`,
-    a: `En Valencia ciudad cuido gatos en la zona de la Avenida Pérez Galdós y alrededores. En Valencia ciudad solo ofrezco cuidado de gatos, no de perros. Si tu barrio queda cerca, escríbeme y lo miramos.`,
+    a: `En Valencia ciudad cuidamos gatos en la zona de la Avenida Pérez Galdós y alrededores. En Valencia ciudad solo ofrezco cuidado de gatos, no de perros. Si tu barrio queda cerca, escríbenos y lo miramos.`,
   },
   {
     q: `¿Cuántas visitas al día necesita mi gato?`,
@@ -40,15 +45,15 @@ const faqs = [
   },
   {
     q: `¿Cómo reservo y qué pasa si cancelo?`,
-    a: `Me escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Todos los detalles están en la página de condiciones de reserva.`,
+    a: `Nos escribes por WhatsApp, hacemos una pre-visita y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas. Todos los detalles están en la página de condiciones de reserva.`,
   },
   {
     q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
-    a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,
+    a: `Es muy habitual. No lo forzamos: comprobamos que come, bebe y usa el arenero, le dejamos su espacio y le damos tiempo para acercarse. En el informe te contamos cómo ha estado aunque no haya salido a saludar.`,
   },
-  faqVeterinario("mi gato", "tu gato"),
-  faqAntelacion(),
-  faqLargaDuracion("tu gato"),
+  faqVeterinario("mi gato", "tu gato", true),
+  faqAntelacion(true),
+  faqLargaDuracion("tu gato", true),
 ];
 
 export default function CuidadorGatosValencia() {
@@ -64,9 +69,12 @@ export default function CuidadorGatosValencia() {
 
   return (
     <main className="max-w-4xl mx-auto px-6 py-16">
-      <p className="mb-6">
+      <p className="mb-6 flex flex-wrap gap-4">
         <Link href="/" className="text-green-700 underline hover:text-green-900">
           ← Volver a KuidaPet
+        </Link>
+        <Link href="/en/cat-sitter-valencia" hrefLang="en" className="text-green-700 underline hover:text-green-900">
+          English version
         </Link>
       </p>
 
@@ -75,7 +83,7 @@ export default function CuidadorGatosValencia() {
       </h1>
 
       <p className="mb-6">
-        En KuidaPet soy tu cat sitter en Valencia y en la Ribera Alta. Cuido a tu gato en su propia
+        En KuidaPet somos tu cat sitter de confianza en Valencia. Cuidamos a tu gato en su propia
         casa, rodeado de sus olores, rutinas y espacios habituales, para reducir el estrés que pueden
         causar los desplazamientos o las residencias. Después de cada visita recibes fotos, vídeos e
         informe personalizado.
@@ -92,6 +100,8 @@ export default function CuidadorGatosValencia() {
         <li>🌿 Extra gratis: riego de tus plantas durante las visitas.</li>
       </ul>
 
+      <QuienValencia />
+
       <h2 className="text-2xl font-semibold mb-4">Ventajas del cuidado de gatos a domicilio</h2>
       <p className="mb-6">
         La mayoría de los gatos se adaptan mucho mejor cuando permanecen en su entorno habitual.
@@ -103,7 +113,7 @@ export default function CuidadorGatosValencia() {
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>
           <strong>Valencia ciudad:</strong> zona de la Avenida Pérez Galdós y alrededores. En Valencia
-          ciudad solo cuido gatos.
+          ciudad solo cuidamos gatos.
         </li>
         <li>
           <strong>Alginet y Benifaió:</strong> gatos, perros y pequeñas mascotas, con desplazamiento
@@ -130,9 +140,9 @@ export default function CuidadorGatosValencia() {
         .
       </p>
 
-      <h2 className="text-2xl font-semibold mb-4">Barrios de Valencia donde cuido gatos</h2>
+      <h2 className="text-2xl font-semibold mb-4">Barrios de Valencia donde cuidamos gatos</h2>
       <p className="mb-4">
-        Cuido gatos en un radio de unos 5 km alrededor de la Avenida Pérez Galdós. Estas son las zonas
+        Cuidamos gatos en un radio de unos 5 km alrededor de la Avenida Pérez Galdós. Estas son las zonas
         principales:
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
@@ -149,9 +159,11 @@ export default function CuidadorGatosValencia() {
         ))}
       </ul>
       <p className="mb-8">
-        Si vives en Ciutat Vella, La Saïdia, Benicalap, Quart de Poblet u otra zona cercana, escríbeme
-        y te confirmo si llego.
+        Si vives en Ciutat Vella, La Saïdia, Benicalap, Quart de Poblet u otra zona cercana, escríbenos
+        y te confirmamos si llegamos.
       </p>
+
+      <QueIncluye desplazamiento="Y sin suplemento de desplazamiento en unos 5 km alrededor de la Avenida Pérez Galdós." />
 
       <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
@@ -164,7 +176,8 @@ export default function CuidadorGatosValencia() {
       </ul>
       <p className="mb-8">
         El precio es el mismo todos los días del año, sin recargos por fines de semana ni festivos.
-        En Alginet y Benifaió el desplazamiento está incluido; en el resto de zonas te indico el
+        En Valencia capital (unos 5 km alrededor de la Avenida Pérez Galdós), Alginet y Benifaió el
+        desplazamiento está incluido. En el resto de pueblos de la Ribera Alta te indico el
         suplemento en el presupuesto. Consulta las{" "}
         <Link href="/condiciones-de-reserva" className="text-green-700 underline hover:text-green-900">
           condiciones de reserva y cancelación
@@ -172,7 +185,7 @@ export default function CuidadorGatosValencia() {
         .
       </p>
 
-      <ComoReservar mascota="tu gato" zona="tu barrio" intro="En Valencia capital cuido solo gatos." />
+      <ComoReservar mascota="tu gato" zona="tu barrio" intro="En Valencia capital cuidamos solo gatos." plural />
 
       <MedicacionInfo animal="tu gato" />
 
@@ -191,7 +204,7 @@ export default function CuidadorGatosValencia() {
 
       <h2 className="text-2xl font-semibold mb-4">Solicitar información</h2>
       <p className="mb-6">
-        Si buscas un cat sitter o un cuidador de gatos en Valencia o la Ribera Alta, escríbeme y te
+        Si buscas un cat sitter o un cuidador de gatos en Valencia o la Ribera Alta, escríbenos y te
         paso presupuesto sin compromiso.
       </p>
 

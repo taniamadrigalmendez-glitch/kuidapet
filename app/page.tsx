@@ -18,7 +18,8 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 py-8">
 <div className="flex justify-center mb-0">
   <img
-    src="/logo-kuidapet.png"
+    src="/logo-kuidapet.webp"
+    fetchPriority="high"
     alt="KuidaPet, cuidado de gatos y mascotas a domicilio"
     width={384}
     height={384}
@@ -198,7 +199,7 @@ export default function Home() {
     <li>✅ Perro adicional compatible: +8 € por visita</li>
     <li>✅ Medicación compleja: +3 € por visita</li>
     <li>✅ Extra gratis: riego de plantas</li>
-    <li>✅ Suplemento por desplazamiento fuera de Alginet y Benifaió</li>
+    <li>✅ Desplazamiento incluido en Alginet, Benifaió y Valencia capital</li>
     <li>✅ En temporada alta las visitas pueden ajustarse a una duración aproximada de entre 30 y 45 minutos</li>
 
   </ul>
@@ -314,11 +315,11 @@ export default function Home() {
               </h3>
 
               <p>
-                Los servicios realizados en Alginet y Benifaió tienen el desplazamiento incluido.
+                En Alginet, Benifaió y Valencia capital (unos 5 km alrededor de la Avenida Pérez Galdós) el desplazamiento está incluido.
               </p>
 
               <p className="mt-3">
-                Para servicios fuera de Alginet y Benifaió se aplicará un suplemento por desplazamiento según la distancia.
+                En el resto de pueblos de la Ribera Alta se aplica un pequeño suplemento según la distancia.
               </p>
             </div>
 
@@ -382,7 +383,7 @@ export default function Home() {
             Cada mascota tiene su personalidad: lo que le gusta y lo que no, cómo pide mimos o cuándo prefiere estar a su aire. Me atrevería a decir que son como nosotros, pero con la inocencia y el amor de un niño. Yo me adapto a su ritmo, les hablo aunque no me entiendan 😄 y respeto sus rutinas para que te echen de menos lo justo.
           </p>
           <p className="mb-4">
-            En casa vive <strong>Kira</strong>, mi perrita. Ella me acompañó en una etapa difícil y me enseñó todo lo que un animal puede darte: calma, cariño y muy buena energía. Por eso cuido de tu mascota como me gustaría que cuidaran de Kira.
+            En casa vive <strong>Kira</strong>, mi perrita. Ella me acompañó en una etapa difícil y me enseñó todo lo que un animal puede darte: calma, cariño y muy buena energía. Por eso cuido de tu mascota como me gustaría que cuidaran de Kira. KuidaPet es un negocio familiar: en Valencia capital, las visitas a los gatos las hace mi madre, con el mismo método y el mismo cariño.
           </p>
           <p className="mb-4">
             Y a ti no te dejo con la duda: después de cada visita recibes fotos, vídeos y un informe de cómo ha estado. Para que estés tranquilo estés donde estés.

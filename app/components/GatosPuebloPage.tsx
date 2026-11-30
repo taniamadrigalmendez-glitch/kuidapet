@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
 import ComoReservar from "./ComoReservar";
+import QueIncluye from "./QueIncluye";
 import ResenaGoogle from "./ResenaGoogle";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion } from "./faqsComunes";
 
@@ -19,13 +20,22 @@ type Props = {
   volver?: { href: string; texto: string };
   /** Bloque «Cómo reservar»: zona y frase introductoria. */
   reservar?: { zona: string; intro: string };
+  /** Voz «nosotras» (Valencia, donde las visitas las hace la madre). */
+  plural?: boolean;
+  /** Sustituye el bloque «¿Quién va a cuidar de tu gato?». */
+  quien?: ReactNode;
 };
 
 const enlace = "text-green-700 underline hover:text-green-900";
 
 const despIncluido = (pueblo: string) => `En ${pueblo} el desplazamiento está incluido.`;
 
-export function faqsGatos(pueblo: string, propias: Faq[], desplazamiento = despIncluido(pueblo)): Faq[] {
+export function faqsGatos(
+  pueblo: string,
+  propias: Faq[],
+  desplazamiento = despIncluido(pueblo),
+  plural = false,
+): Faq[] {
   return [
     ...propias,
     {
@@ -36,16 +46,16 @@ export function faqsGatos(pueblo: string, propias: Faq[], desplazamiento = despI
       q: `¿Puedes darle medicación a mi gato?`,
       a: `Sí, siempre con las pautas de tu veterinario. ${MED_RESUMEN} Para tratamientos de dos tomas al día, como la insulina, existe el Plan Medicación (2 visitas de 30 min) por 38 €.`,
     },
-    faqVeterinario("mi gato", "tu gato"),
-    faqAntelacion(),
-    faqLargaDuracion("tu gato"),
+    faqVeterinario("mi gato", "tu gato", plural),
+    faqAntelacion(plural),
+    faqLargaDuracion("tu gato", plural),
     {
       q: `Mi gato es muy tímido y se esconde. ¿Qué haces?`,
-      a: `Es muy habitual. No lo fuerzo: compruebo que come, bebe y usa el arenero, le dejo su espacio y le doy tiempo para acercarse. En el informe te cuento cómo ha estado aunque no haya salido a saludar.`,
+      a: `Es muy habitual. No lo forzamos: comprobamos que come, bebe y usa el arenero, le dejamos su espacio y le damos tiempo para acercarse. En el informe te contamos cómo ha estado aunque no haya salido a saludar.`,
     },
     {
       q: `¿Cómo reservo y qué pasa si cancelo?`,
-      a: `Me escribes por WhatsApp, hacemos una pre-visita (15 €) y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas.`,
+      a: `Nos escribes por WhatsApp, hacemos una pre-visita (15 €) y abonas el servicio por adelantado para bloquear tus fechas. Tienes reembolso del 100 % si cancelas con más de 7 días de antelación y del 50 % entre 7 días y 48 horas.`,
     },
   ];
 }
@@ -59,8 +69,10 @@ export default function GatosPuebloPage({
   desplazamiento = despIncluido(pueblo),
   volver = { href: "/", texto: "← Volver a KuidaPet" },
   reservar = { zona: "tu pueblo", intro: "Cuido gatos, perros y pequeñas mascotas: el proceso es el mismo para todos." },
+  plural = false,
+  quien,
 }: Props) {
-  const faqs = faqsGatos(pueblo, faqsPropias, desplazamiento);
+  const faqs = faqsGatos(pueblo, faqsPropias, desplazamiento, plural);
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -96,6 +108,8 @@ export default function GatosPuebloPage({
       <h2 className="text-2xl font-semibold mb-4">¿Por qué cuidar a tu gato en casa en {pueblo}?</h2>
       <div className="mb-8 space-y-4">{porQue}</div>
 
+      <QueIncluye desplazamiento={`Y con el desplazamiento incluido en ${pueblo}.`} />
+
       <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos en {pueblo}</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li>Visita estándar (45-60 min): 24 €</li>
@@ -114,20 +128,24 @@ export default function GatosPuebloPage({
         .
       </p>
 
-      <ComoReservar mascota="tu gato" zona={reservar.zona} intro={reservar.intro} />
+      <ComoReservar mascota="tu gato" zona={reservar.zona} intro={reservar.intro} plural={plural} />
 
       <MedicacionInfo animal="tu gato" />
 
       <ResenaGoogle />
 
-      <h2 className="text-2xl font-semibold mb-4">¿Quién va a cuidar de tu gato?</h2>
-      <p className="mb-8">
-        Llevo 4 años cuidando mascotas a domicilio, después de muchos años en atención al cliente.
-        He aprendido que cada gato tiene su personalidad: lo que le gusta, lo que no y cuándo prefiere
-        su espacio, y me adapto a su ritmo. En casa vive Kira, mi perrita, que me enseñó todo lo que
-        un animal puede darte. Cuido de tu gato como me gustaría que cuidaran de ella, y te envío
-        fotos, vídeos e informe en cada visita. Hablo español e inglés.
-      </p>
+      {quien ?? (
+        <>
+          <h2 className="text-2xl font-semibold mb-4">¿Quién va a cuidar de tu gato?</h2>
+          <p className="mb-8">
+            Llevo 4 años cuidando mascotas a domicilio, después de muchos años en atención al cliente.
+            He aprendido que cada gato tiene su personalidad: lo que le gusta, lo que no y cuándo prefiere
+            su espacio, y me adapto a su ritmo. En casa vive Kira, mi perrita, que me enseñó todo lo que
+            un animal puede darte. Cuido de tu gato como me gustaría que cuidaran de ella, y te envío
+            fotos, vídeos e informe en cada visita. Hablo español e inglés.
+          </p>
+        </>
+      )}
 
       <h2 className="text-2xl font-semibold mb-4">Otros servicios y zonas</h2>
       <div className="mb-8">{otrosEnlaces}</div>

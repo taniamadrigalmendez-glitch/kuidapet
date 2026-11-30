@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import GatosPuebloPage from "../../components/GatosPuebloPage";
 import { barrios, barrioPorSlug } from "../barrios";
+import QuienValencia from "../../components/QuienValencia";
 
 type Props = { params: Promise<{ barrio: string }> };
 
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!b) return {};
   const url = `https://kuidapet.es/cuidador-gatos-valencia/${b.slug}`;
   const title = `Cuidador de gatos a domicilio en ${b.nombre} | KuidaPet`;
-  const description = `Cat sitter en ${b.nombre} (Valencia): cuido a tu gato en su casa con comida, arenero, juego, medicación, fotos e informe en cada visita. Desde 24 €.`;
+  const description = `Cat sitter en ${b.nombre} (Valencia): cuidamos a tu gato en su casa con comida, arenero, juego, medicación, fotos e informe en cada visita. Desde 24 €.`;
   return {
     title,
     description,
@@ -46,8 +47,10 @@ export default async function Page({ params }: Props) {
     <GatosPuebloPage
       pueblo={b.nombre}
       volver={{ href: "/cuidador-gatos-valencia", texto: "← Cuidador de gatos en Valencia" }}
-      reservar={{ zona: "tu barrio", intro: "En Valencia capital cuido solo gatos." }}
-      desplazamiento={`En ${b.nombre} se aplica un suplemento de desplazamiento, que te indico en el presupuesto.`}
+      reservar={{ zona: "tu barrio", intro: "En Valencia capital cuidamos solo gatos." }}
+      plural
+      quien={<QuienValencia />}
+      desplazamiento={`En ${b.nombre} el desplazamiento está incluido, sin suplementos.`}
       intro={b.intro.map((t) => (
         <p key={t}>{t}</p>
       ))}
@@ -56,7 +59,7 @@ export default async function Page({ params }: Props) {
       ))}
       otrosEnlaces={
         <p>
-          También cuido gatos en{" "}
+          También cuidamos gatos en{" "}
           {cercanos.map((c, i) => (
             <span key={c.slug}>
               <Link href={`/cuidador-gatos-valencia/${c.slug}`} className={enlace}>
@@ -69,7 +72,7 @@ export default async function Page({ params }: Props) {
           <Link href="/cuidador-gatos-valencia" className={enlace}>
             zona de Pérez Galdós en Valencia
           </Link>
-          . En Valencia capital solo cuido gatos; perros, paseos y pequeñas mascotas los atiendo en{" "}
+          . En Valencia capital solo cuidamos gatos; perros, paseos y pequeñas mascotas los atendemos en{" "}
           <Link href="/cuidador-mascotas-alginet" className={enlace}>
             Alginet
           </Link>

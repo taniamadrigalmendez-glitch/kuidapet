@@ -57,8 +57,11 @@ body {
   main[style] li {
     margin: 0.35rem 0;
   }
-  main[style] a:not([style]) {
-    color: inherit;
+  main[style] a:not([style]):not([class]) {
+    color: #15803d; /* verde, igual que en el resto de páginas */
     text-decoration: underline;
+  }
+  main[style] a:not([style]):not([class]):hover {
+    color: #14532d;
   }
 }

@@ -87,7 +87,8 @@ export default function Page() {
       <h2>Tarifa única</h2>
       <p>
         El precio del servicio es el mismo todos los días del año: sin recargos sorpresa por fines de
-        semana ni festivos. En Alginet y Benifaió el desplazamiento está incluido. En el resto de
+        semana ni festivos. En Alginet, Benifaió y Valencia capital (unos 5 km alrededor de la Avenida
+        Pérez Galdós) el desplazamiento está incluido. En el resto de
         pueblos de la Ribera Alta se añade un suplemento de desplazamiento, que te indico en el
         presupuesto antes de reservar.
       </p>

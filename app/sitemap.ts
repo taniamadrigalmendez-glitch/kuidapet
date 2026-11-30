@@ -18,6 +18,7 @@ const paginas: { ruta: string; lastModified: string; priority: number }[] = [
   { ruta: "/cuidador-perros-benifaio", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/paseador-perros-alginet", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/paseador-perros-benifaio", lastModified: "2026-11-29", priority: 0.8 },
+  { ruta: "/en/cat-sitter-valencia", lastModified: "2026-11-30", priority: 0.8 },
   { ruta: "/condiciones-de-reserva", lastModified: "2026-11-29", priority: 0.5 },
 ];
 
