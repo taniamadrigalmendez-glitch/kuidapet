@@ -16,9 +16,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const b = barrioPorSlug((await params).barrio);
   if (!b) return {};
   const url = `https://kuidapet.es/cuidador-gatos-valencia/${b.slug}`;
-  const title = `Cuidador de gatos a domicilio en ${b.nombre} | Cat sitter Valencia | KuidaPet`;
-  const zonas = b.zonas.length > 1 ? ` (${b.zonas.join(", ")})` : "";
-  const description = `Cat sitter en ${b.nombre}${zonas}: cuido a tu gato en su casa con comida, arenero, juego, medicación, fotos, vídeos e informe en cada visita. Desde 24 €.`;
+  const title = `Cuidador de gatos a domicilio en ${b.nombre} | KuidaPet`;
+  const description = `Cat sitter en ${b.nombre} (Valencia): cuido a tu gato en su casa con comida, arenero, juego, medicación, fotos e informe en cada visita. Desde 24 €.`;
   return {
     title,
     description,

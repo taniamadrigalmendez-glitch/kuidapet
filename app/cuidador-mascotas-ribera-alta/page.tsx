@@ -3,8 +3,8 @@ import Link from "next/link";
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-mascotas-ribera-alta";
-const title = `Cuidador de gatos y mascotas a domicilio en Carlet, Algemesí, L'Alcúdia y Almussafes | KuidaPet`;
-const description = `Cuidado de gatos, perros y pequeñas mascotas a domicilio en Carlet, L'Alcúdia, Algemesí y Almussafes. Chalets, pisos y fincas. Suplemento de desplazamiento claro. Pide presupuesto por WhatsApp.`;
+const title = `Cuidador de gatos y mascotas en la Ribera Alta | KuidaPet`;
+const description = `Cuidado de gatos, perros y pequeñas mascotas a domicilio en Carlet, L'Alcúdia, Algemesí y Almussafes. Pisos, chalets y fincas. Presupuesto por WhatsApp.`;
 
 export const metadata: Metadata = {
   title,

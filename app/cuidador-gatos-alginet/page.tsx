@@ -5,7 +5,7 @@ import GatosPuebloPage from "../components/GatosPuebloPage";
 const url = "https://kuidapet.es/cuidador-gatos-alginet";
 const title = "Cuidador de gatos a domicilio en Alginet | Cat sitter | KuidaPet";
 const description =
-  "Cat sitter en Alginet: cuido a tu gato en su casa con comida, arenero, juego, medicación (también insulina), fotos, vídeos e informe. Desplazamiento incluido. Desde 24 €.";
+  "Cat sitter en Alginet: cuido a tu gato en su casa con comida, arenero, juego, medicación (también insulina), fotos e informe. Desplazamiento incluido.";
 
 export const metadata: Metadata = {
   title,

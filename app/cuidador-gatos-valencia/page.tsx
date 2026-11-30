@@ -6,7 +6,7 @@ import ResenaGoogle from "../components/ResenaGoogle";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
 const title = "Cat sitter en Valencia | Cuidador de gatos a domicilio | KuidaPet";
-const description = `Cat sitter en Valencia (zona Avenida Pérez Galdós) y la Ribera Alta: cuidado de gatos a domicilio con visitas, medicación, fotos, vídeos e informe en cada visita.`;
+const description = `Cat sitter en Valencia (zona Avenida Pérez Galdós): cuidado de gatos a domicilio con comida, arenero, medicación, fotos e informe en cada visita.`;
 
 export const metadata: Metadata = {
   title,
