@@ -85,7 +85,7 @@ export const faqsManada = () => [
   },
   {
     q: "¿A qué hora son los paseos en manada?",
-    a: "De lunes a viernes: la manada de Alginet sale de 10:45 a 12:00 y la de Benifaió de 12:15 a 13:30. En julio y agosto, por el calor, hay una sola manada de 7:30 a 8:45. La franja se asigna al contratar el bono, según las plazas libres.",
+    a: "De lunes a viernes: la manada de Alginet sale de 10:30 a 11:45 y la de Benifaió de 12:15 a 13:30. En julio y agosto, por el calor, hay una sola manada de 7:30 a 8:45. La franja se asigna al contratar el bono, según las plazas libres.",
   },
   {
     q: "¿Sueltas a los perros durante el paseo?",

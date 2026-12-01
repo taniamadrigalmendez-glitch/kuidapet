@@ -16,10 +16,10 @@ export type Manada = {
 };
 
 export const plazasManada = {
-  actualizado: "2026-11-30",
+  actualizado: "2026-12-01",
 
   manadas: [
-    { zona: "Alginet", horario: "10:45 a 12:00", ocupadas: 0, maximo: 3, abierta: true },
+    { zona: "Alginet", horario: "10:30 a 11:45", ocupadas: 0, maximo: 3, abierta: true },
     { zona: "Benifaió", horario: "12:15 a 13:30", ocupadas: 0, maximo: 3, abierta: true },
     { zona: "Tarde (Alginet o Benifaió)", horario: "16:00 a 17:15", ocupadas: 0, maximo: 3, abierta: false },
   ] as Manada[],

@@ -7,6 +7,7 @@ import { barrios } from "./barrios";
 import ResenaGoogle from "../components/ResenaGoogle";
 import QuienValencia from "../components/QuienValencia";
 import QueIncluye from "../components/QueIncluye";
+import CalendarioDisponibilidad from "../components/CalendarioDisponibilidad";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
 const title = "Cuidador de gatos en Valencia a domicilio | Cat sitter | KuidaPet";
@@ -237,6 +238,12 @@ export default function CuidadorGatosValencia() {
         </Link>
         .
       </p>
+
+      <section className="my-10 rounded-2xl border border-green-200 bg-green-50 p-6">
+        <h2 className="text-2xl font-semibold mb-2">Disponibilidad</h2>
+        <p className="mb-6 text-gray-600">Calendario orientativo. Para confirmar tus fechas, escríbenos por WhatsApp.</p>
+        <CalendarioDisponibilidad />
+      </section>
 
       <ComoReservar mascota="tu gato" zona="tu barrio" intro="En Valencia capital cuidamos solo gatos." plural />
 

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
 import ComoReservar from "./ComoReservar";
+import CalendarioDisponibilidad from "./CalendarioDisponibilidad";
 import QueIncluye from "./QueIncluye";
 import ResenaGoogle from "./ResenaGoogle";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "./faqsComunes";
@@ -127,6 +128,12 @@ export default function GatosPuebloPage({
         </Link>
         .
       </p>
+
+      <section className="my-10 rounded-2xl border border-green-200 bg-green-50 p-6">
+        <h2 className="text-2xl font-semibold mb-2">Disponibilidad</h2>
+        <p className="mb-6 text-gray-600">Calendario orientativo. Para confirmar tus fechas, escríbenos por WhatsApp.</p>
+        <CalendarioDisponibilidad />
+      </section>
 
       <ComoReservar mascota="tu gato" zona={reservar.zona} intro={reservar.intro} plural={plural} />
 
