@@ -505,7 +505,7 @@ export default function Home() {
         </section>
 
         {/* RESERVA */}
-        <section className="px-6 pb-16">
+        <section id="reservar" className="px-6 pb-16">
           <div className="aparecer max-w-4xl mx-auto rounded-3xl bg-gradient-to-br from-green-600 to-green-700 px-6 py-12 text-center text-white shadow-xl">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">🐾 ¿Listo para reservar?</h2>
             <p className="text-lg text-green-50 mb-8">

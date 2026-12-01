@@ -3,6 +3,7 @@ import "./globals.css";
 import LocalBusinessSchema from "./components/LocalBusinessSchema";
 import Cabecera from "./components/home/Cabecera";
 import PiePagina, { BotonWhatsApp } from "./components/home/PiePagina";
+import OrigenWhatsApp from "./components/OrigenWhatsApp";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kuidapet.es"),
@@ -72,6 +73,7 @@ export default function RootLayout({
         {children}
         <PiePagina />
         <BotonWhatsApp />
+        <OrigenWhatsApp />
         <LocalBusinessSchema />
       </body>
     </html>

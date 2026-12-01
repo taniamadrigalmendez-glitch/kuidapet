@@ -629,6 +629,216 @@ export const guias: Guia[] = [
       frase: "En Alginet, Benifaió y la Ribera Alta ofrecemos",
     },
   },
+  {
+    slug: "mascotas-navidad-nochevieja-petardos",
+    titulo: "Navidad y Nochevieja con perros y gatos: guía de seguridad",
+    descripcion:
+      "Comidas tóxicas, adornos peligrosos y petardos de Nochevieja: cómo proteger a tu perro o tu gato en Navidad y qué hacer si te vas de viaje.",
+    resumen: "Comidas tóxicas, adornos peligrosos y petardos: cómo cuidar a tu mascota en Navidad y Nochevieja.",
+    fecha: "2026-12-01",
+    secciones: [
+      {
+        h2: "Las fiestas también cambian su rutina",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Visitas, ruido, comidas fuera de horario, adornos nuevos y, en Nochevieja, petardos. Para un perro o un gato son muchos cambios a la vez. Con unas pocas precauciones evitas sustos y visitas de urgencia al veterinario en plenas fiestas.",
+          },
+        ],
+      },
+      {
+        h2: "Comidas navideñas que son peligrosas",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Chocolate y bombones: tóxicos para perros y gatos, más cuanto más puro es el cacao.",
+              "Uvas y pasas: muy peligrosas para los perros, incluso en poca cantidad. Ojo con las uvas de Nochevieja que caen al suelo.",
+              "Turrones y dulces «sin azúcar»: muchos llevan xilitol, un edulcorante muy tóxico para los perros.",
+              "Cebolla, ajo y puerro, también en salsas, rellenos y caldos.",
+              "Huesos cocinados de pavo, pollo o cordero: se astillan y pueden causar heridas u obstrucciones.",
+              "Alcohol, cava y restos de bebidas en vasos que se quedan a su alcance.",
+              "Comidas muy grasas, como piel, embutido o restos del asado: pueden provocar vómitos, diarrea o pancreatitis.",
+            ],
+          },
+          {
+            tipo: "aviso",
+            texto:
+              "Si tu mascota come algo de esta lista, llama a tu veterinario o a una urgencia veterinaria aunque todavía esté bien. No le provoques el vómito por tu cuenta.",
+          },
+          {
+            tipo: "p",
+            texto:
+              "Pide a tus invitados que no le den nada de la mesa y deja la basura bien cerrada: es la fuente de muchos atracones navideños.",
+          },
+        ],
+      },
+      {
+        h2: "Adornos y plantas que conviene vigilar",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Espumillón, cintas y lazos: a los gatos les encantan, pero tragados pueden causar una obstrucción intestinal grave.",
+              "Bolas de cristal y adornos pequeños: se rompen o se pueden tragar. Ponlos en la parte alta del árbol.",
+              "Cables de las luces: protégelos o desenchúfalos cuando no estés, sobre todo con cachorros y gatos jóvenes.",
+              "El agua del árbol natural: no dejes que beban de ella.",
+              "Plantas navideñas: la flor de Pascua irrita la boca y el estómago, y el muérdago, el acebo y las amarilis son tóxicos. Los lirios de los centros de flores son muy peligrosos para los gatos.",
+              "Velas encendidas: una cola o un salto en mal momento y hay un accidente.",
+            ],
+          },
+          {
+            tipo: "p",
+            texto:
+              "Si tienes gato, sujeta bien el árbol a la pared o a una base pesada: trepar por él es casi una tradición.",
+          },
+        ],
+      },
+      {
+        h2: "Petardos de Nochevieja: cómo ayudarle",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Pasea a tu perro antes de que anochezca, con correa y, si se asusta mucho, con arnés y collar a la vez. Muchos perros se escapan en Nochevieja.",
+              "Comprueba que lleva la placa con tu teléfono y que los datos del microchip están actualizados.",
+              "Prepárale un refugio: una habitación interior, con su cama, persianas bajadas y ventanas cerradas.",
+              "Pon música o la televisión de fondo para tapar los ruidos de fuera.",
+              "Si busca tu compañía, dásela con calma. Si prefiere esconderse, déjale: no le obligues a salir.",
+              "No le riñas ni le castigues por tener miedo, y no le dejes solo en el balcón, la terraza o el patio.",
+              "En los gatos, cierra bien ventanas y balcones: un gato asustado puede saltar.",
+            ],
+          },
+          {
+            tipo: "aviso",
+            texto:
+              "Si tu mascota lo pasa muy mal con los ruidos, habla con tu veterinario con unas semanas de antelación. Nunca le des tranquilizantes de personas.",
+          },
+        ],
+      },
+      {
+        h2: "Si te vas de viaje en Navidad",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Navidad y Fin de Año son temporada alta para los cuidadores de mascotas: las fechas se llenan pronto. Reserva con varias semanas de antelación y deja por escrito su comida, su medicación y el teléfono de tu veterinario.",
+          },
+          {
+            tipo: "p",
+            texto:
+              "Quedarse en casa, con su rutina, suele ser la opción más tranquila, sobre todo para los gatos. Si coincide con Nochevieja, pide que la visita de esa tarde sea antes de que empiecen los petardos y que dejen la casa preparada como un refugio.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿Qué hago si mi perro se ha comido uvas o chocolate?",
+        a: "Llama enseguida a tu veterinario o a una urgencia veterinaria, aunque parezca estar bien, e indica qué ha comido, cuánto y cuándo. No le provoques el vómito sin indicación veterinaria.",
+      },
+      {
+        q: "¿Cuidáis mascotas en Navidad y Nochevieja?",
+        a: "Sí. Las visitas cuestan lo mismo todos los días, también festivos. En Navidad las fechas se llenan pronto, así que conviene reservar con antelación por WhatsApp.",
+      },
+    ],
+    enlace: {
+      href: "/cuidador-mascotas-ribera-alta",
+      texto: "cuidado de mascotas a domicilio en Navidad",
+      frase: "En Valencia capital (gatos), Alginet, Benifaió y la Ribera Alta ofrecemos",
+    },
+  },
+  {
+    slug: "fallas-petardos-perros-gatos",
+    titulo: "Fallas y petardos: cómo proteger a tu perro o tu gato",
+    descripcion:
+      "Mascletàs, despertàs y la Cremà: cómo preparar a tu perro o tu gato para el ruido de las Fallas y qué hacer si te vas de Valencia esos días.",
+    resumen: "Cómo preparar a tu perro o tu gato para los petardos de las Fallas y qué hacer si te vas esos días.",
+    fecha: "2026-12-01",
+    secciones: [
+      {
+        h2: "Por qué las Fallas son tan duras para muchas mascotas",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Durante las Fallas los petardos no duran una noche: hay ruido casi a cualquier hora durante días, con despertàs por la mañana, mascletàs a mediodía, petardos por las calles y fuegos artificiales por la noche, hasta la Cremà. Y no solo en Valencia: muchos pueblos de la Ribera también celebran sus Fallas. Para un perro o un gato con miedo a los ruidos son días muy estresantes.",
+          },
+          {
+            tipo: "p",
+            texto:
+              "La buena noticia es que se puede preparar con tiempo, y que con unos cambios en la rutina lo pasan bastante mejor.",
+          },
+        ],
+      },
+      {
+        h2: "Prepáralo con semanas de antelación",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Si sabes que le dan miedo los petardos, habla con tu veterinario en febrero, no la víspera. Algunos tratamientos necesitan días o semanas para hacer efecto.",
+              "Pregunta por la desensibilización: acostumbrarle poco a poco a grabaciones de petardos a volumen muy bajo, siempre asociadas a algo agradable. Mejor con la guía de un profesional.",
+              "Revisa que el microchip tenga tus datos actualizados y que lleve una placa con tu teléfono.",
+              "Si sale con collar y le asustan los ruidos, añade un arnés bien ajustado para que no pueda soltarse.",
+            ],
+          },
+        ],
+      },
+      {
+        h2: "Durante las Fallas: paseos y casa",
+        bloques: [
+          {
+            tipo: "lista",
+            items: [
+              "Busca las horas más tranquilas para pasear y evita las de la despertà, la mascletà y la noche.",
+              "Paseos cortos, siempre con correa y lejos de las calles con falla y casales. Nunca lo sueltes, ni siquiera en un parque.",
+              "En casa, prepárale un refugio: una habitación interior, con su cama, persianas bajadas, ventanas cerradas y música o la televisión de fondo.",
+              "No le dejes solo en el balcón, la terraza ni el patio.",
+              "Si busca tu compañía, dásela con calma; si prefiere esconderse, déjale. No le riñas por tener miedo.",
+              "En los gatos, cierra ventanas y balcones: un gato asustado puede saltar o escaparse.",
+            ],
+          },
+          {
+            tipo: "aviso",
+            texto:
+              "Nunca le des tranquilizantes de personas. Cualquier medicación para el miedo a los ruidos debe pautarla tu veterinario.",
+          },
+        ],
+      },
+      {
+        h2: "Si te vas de Valencia durante las Fallas",
+        bloques: [
+          {
+            tipo: "p",
+            texto:
+              "Muchas familias aprovechan las Fallas para irse unos días. Para un gato, quedarse en su casa, con su rutina y su escondite, suele ser mucho más tranquilo que un traslado. Con visitas diarias alguien comprueba que come, bebe y usa el arenero, cierra bien ventanas y persianas y le deja el refugio preparado.",
+          },
+          {
+            tipo: "p",
+            texto:
+              "Las Fallas son temporada alta para los cuidadores de mascotas en Valencia: reserva con varias semanas de antelación.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "¿A qué hora es mejor pasear al perro en Fallas?",
+        a: "Evita las horas de la despertà por la mañana, la mascletà a mediodía y la noche, que es cuando más petardos y fuegos hay. Paseos cortos, con correa y lejos de las calles con falla.",
+      },
+      {
+        q: "¿Cuidáis gatos en Valencia durante las Fallas?",
+        a: "Sí. En Valencia capital cuidamos gatos a domicilio en un radio de unos 5 km alrededor de la Avenida Pérez Galdós, también en Fallas y festivos, al mismo precio. Conviene reservar con antelación.",
+      },
+    ],
+    enlace: {
+      href: "/cuidador-gatos-valencia",
+      texto: "cuidado de gatos a domicilio durante las Fallas",
+      frase: "En Valencia capital ofrecemos",
+    },
+  },
 ];
 
 export const guiaPorSlug = (slug: string) => guias.find((g) => g.slug === slug);
