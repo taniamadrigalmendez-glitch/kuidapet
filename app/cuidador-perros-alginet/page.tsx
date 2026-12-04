@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "¿Puedes dar medicación a mi perro?",
-    a: "Sí, siguiendo las pautas del veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones y curas) tiene un suplemento de 3 € por visita.",
+    a: "Sí, siguiendo las pautas del veterinario. La medicación sencilla (pastilla en la comida, pipeta, jarabe o gotas una vez por visita) está incluida. La compleja (pastilla directa en la boca, insulina, o varias medicaciones o limpieza básica de una herida) tiene un suplemento de 3 € por visita.",
   },
   faqVeterinario("mi perro", "tu perro"),
   faqReserva(),
