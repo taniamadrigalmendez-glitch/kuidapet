@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const TITULAR = "Tania Madrigal";
 const DOMICILIO = "Alginet (Valencia)";
 const EMAIL = "kuidapetvalencia@gmail.com";
 
 const url = "https://kuidapet.es/aviso-legal";
 const title = "Aviso legal | KuidaPet";
 const description =
-  "Datos de la titular de kuidapet.es y condiciones de uso de la web de KuidaPet, cuidado de mascotas a domicilio.";
+  "Datos identificativos de kuidapet.es y condiciones de uso de la web de KuidaPet, cuidado de mascotas a domicilio.";
 
 export const metadata: Metadata = {
   title,
@@ -25,13 +24,12 @@ export default function Page() {
       <h1>Aviso legal</h1>
       <p>Última actualización: 4 de diciembre de 2026.</p>
 
-      <h2>1. Datos de la titular</h2>
+      <h2>1. Datos identificativos</h2>
       <p>
         En cumplimiento de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio
-        Electrónico (LSSI-CE), te informo de que la titular de este sitio web es:
+        Electrónico (LSSI-CE), estos son los datos de este sitio web:
       </p>
       <ul>
-        <li>Titular: {TITULAR}</li>
         <li>Nombre comercial: KuidaPet</li>
         <li>Domicilio: {DOMICILIO}</li>
         <li>Correo electrónico: {EMAIL}</li>

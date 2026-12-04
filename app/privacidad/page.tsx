@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const TITULAR = "Tania Madrigal";
 const DOMICILIO = "Alginet (Valencia)";
 const EMAIL = "kuidapetvalencia@gmail.com";
 
@@ -32,7 +31,7 @@ export default function Page() {
 
       <h2>1. Responsable del tratamiento</h2>
       <ul>
-        <li>Titular: {TITULAR}</li>
+        <li>Nombre comercial: KuidaPet</li>
         <li>Domicilio: {DOMICILIO}</li>
         <li>Correo electrónico: {EMAIL}</li>
         <li>Teléfono y WhatsApp: 654 53 39 71</li>

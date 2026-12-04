@@ -1,6 +1,6 @@
 "use client";
 
-// Herramienta privada de Tania: dicta cómo fue la visita y la IA redacta el informe para WhatsApp.
+// Herramienta privada de la cuidadora: dicta cómo fue la visita y la IA redacta el informe para WhatsApp.
 // Todo (clave de la IA, clientes, fichas e informes) se guarda solo en este móvil, en localStorage.
 
 import { useEffect, useRef, useState } from "react";
