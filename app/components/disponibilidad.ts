@@ -16,7 +16,7 @@ export type Estado = "disponible" | "pocas" | "completo" | "no-disponible";
 
 export const disponibilidad = {
   // Fecha que se muestra como «Actualizado el…». Cámbiala al editar.
-  actualizado: "2026-11-29",
+  actualizado: "2026-12-04",
 
   // Aviso opcional encima del calendario. Pon null para quitarlo.
   // Ejemplo: "Agenda en pausa temporalmente. Escríbeme para reservar a partir de enero."
