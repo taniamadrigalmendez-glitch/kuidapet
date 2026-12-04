@@ -1,13 +1,9 @@
 import type { Metadata } from "next";
-import { Onest } from "next/font/google";
 import "./globals.css";
 import LocalBusinessSchema from "./components/LocalBusinessSchema";
 import Cabecera from "./components/home/Cabecera";
 import PiePagina, { BotonWhatsApp } from "./components/home/PiePagina";
 import OrigenWhatsApp from "./components/OrigenWhatsApp";
-
-// Letra de la portada nueva (se descarga en la compilación; el navegador no llama a Google).
-const onest = Onest({ subsets: ["latin"], variable: "--font-onest", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kuidapet.es"),
@@ -71,7 +67,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={onest.variable}>
+    <html lang="es">
       <body>
         <Cabecera />
         {children}
