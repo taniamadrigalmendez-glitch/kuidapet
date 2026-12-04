@@ -38,14 +38,17 @@ export default function Cabecera() {
     <header className="sticky top-0 z-40 border-b border-green-100 bg-white/90 backdrop-blur">
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg text-green-800">
-          <span aria-hidden="true" className="text-2xl">🐾</span> KuidaPet
+          {/* El dibujo de la casa con el perro y el gato, recortado del logo completo */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo-kuidapet-icono.png" alt="" width={190} height={120} className="h-10 w-auto" />
+          KuidaPet
         </Link>
 
         {!ingles && (
           <nav aria-label="Menú principal" className="hidden xl:flex items-center gap-5 text-sm font-medium text-gray-700 whitespace-nowrap">
             <div className="relative group">
               <Link href="/#zonas" className="inline-flex items-center gap-1 text-green-800 font-semibold hover:text-green-700 transition-colors">
-                📍 Zonas <span aria-hidden="true" className="text-xs transition-transform group-hover:rotate-180">▾</span>
+                Zonas <span aria-hidden="true" className="text-xs transition-transform group-hover:rotate-180">▾</span>
               </Link>
               <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity absolute left-1/2 -translate-x-1/2 top-full pt-3 w-80">
                 <ul className="rounded-2xl border border-green-100 bg-white p-2 shadow-xl">
@@ -101,7 +104,7 @@ export default function Cabecera() {
         <nav id="menu-movil" aria-label="Menú móvil" className="xl:hidden border-t border-green-100 bg-white">
           <ul className="max-w-6xl mx-auto px-6 py-3">
             <li className="py-3 border-b border-gray-100">
-              <p className="text-base font-semibold text-green-800 mb-2">📍 Zonas donde trabajo</p>
+              <p className="text-base font-semibold text-green-800 mb-2">Zonas donde trabajo</p>
               <ul className="grid gap-1">
                 {zonas.map((z) => (
                   <li key={z.href}>

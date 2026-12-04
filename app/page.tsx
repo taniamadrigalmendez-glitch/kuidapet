@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
-import ResenaGoogle from "./components/ResenaGoogle";
 import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
 import ComoReservar from "./components/ComoReservar";
 import { faqReserva } from "./components/faqsComunes";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 import { MANADA, RUTA_MANADA } from "./components/PaseoManada";
-import ManadaIlustracion from "./components/ManadaIlustracion";
 import TarifasPestanas from "./components/home/TarifasPestanas";
 import CalculadoraPresupuesto from "./components/home/CalculadoraPresupuesto";
 
@@ -19,22 +17,6 @@ const WHATSAPP =
   "https://wa.me/34654533971?text=Hola,%20he%20encontrado%20KuidaPet%20y%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20cuidado%20de%20mi%20mascota.";
 
 const enlace = "text-green-700 font-semibold hover:underline";
-const tarjeta =
-  "bg-white rounded-2xl p-6 border border-gray-200 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-green-300";
-
-const ventajas = [
-  { icono: "⏱️", texto: "Respuesta en 1 hora como máximo" },
-  { icono: "🗣️", texto: "Español e inglés" },
-  { icono: "💊", texto: "Medicación" },
-  { icono: "📸", texto: "Fotos y vídeos" },
-  { icono: "🌿", texto: "Extra gratis: riego de plantas" },
-];
-
-const beneficios = [
-  { icono: "💚", titulo: "Atención personalizada", texto: "Cada mascota recibe atención adaptada a sus necesidades y rutina.", fondo: "bg-green-100" },
-  { icono: "📲", titulo: "Seguimiento diario", texto: "Fotos, vídeos e informe personalizado después de cada visita.", fondo: "bg-sky-100" },
-  { icono: "🌿", titulo: "Extra gratis", texto: "Riego de tus plantas durante las visitas, sin coste adicional.", fondo: "bg-amber-100" },
-];
 
 const faqs = [
   {
@@ -96,10 +78,10 @@ function Precio({ texto, precio }: { texto: string; precio: string }) {
 const pestanas = [
   {
     id: "gatos",
-    titulo: "🐱 Gatos y pequeñas mascotas",
+    titulo: "Gatos y pequeñas mascotas",
     contenido: (
       <div>
-        <h3 className="text-xl font-semibold mb-3">🐱🐰🐹 Gatos y pequeñas mascotas</h3>
+        <h3 className="text-xl font-semibold mb-3">Gatos y pequeñas mascotas</h3>
         <ul>
           <Precio texto="Visita estándar (45-60 min)" precio="24 €" />
           <Precio texto="Visita ampliada (75-90 min)" precio="35 €" />
@@ -109,7 +91,7 @@ const pestanas = [
         <div className="mt-4 text-sm text-gray-600">
           <p><strong>Hasta 3 mascotas incluidas.</strong> Mascota adicional: <strong>+3 € por visita</strong></p>
           <div className="mt-4 flex flex-wrap gap-2">
-            {["🐰 Conejos", "🐹 Cobayas y hámsters", "🐭 Ratones y jerbos", "🦦 Hurones", "🐦 Aves domésticas", "🐢 Tortugas", "🐠 Peces ornamentales"].map((a) => (
+            {["Conejos", "Cobayas y hámsters", "Ratones y jerbos", "Hurones", "Aves domésticas", "Tortugas", "Peces ornamentales"].map((a) => (
               <span key={a} className="rounded-full bg-gray-100 px-3 py-1">{a}</span>
             ))}
           </div>
@@ -122,10 +104,10 @@ const pestanas = [
   },
   {
     id: "perros",
-    titulo: "🐶 Perros",
+    titulo: "Perros",
     contenido: (
       <div>
-        <h3 className="text-xl font-semibold mb-3">🐶 Perros</h3>
+        <h3 className="text-xl font-semibold mb-3">Perros</h3>
         <ul>
           <Precio texto="1 perro (45-60 min)" precio="25 €" />
           <Precio texto="2 perros compatibles (45-60 min)" precio="33 €" />
@@ -144,10 +126,10 @@ const pestanas = [
   },
   {
     id: "paseos",
-    titulo: "🚶 Paseos",
+    titulo: "Paseos",
     contenido: (
       <div>
-        <h3 className="text-xl font-semibold mb-2">🚶 Paseos</h3>
+        <h3 className="text-xl font-semibold mb-2">Paseos</h3>
         <p className="text-red-600 font-bold mb-3">* Servicio disponible exclusivamente en Alginet y Benifaió</p>
         <p className="mb-4 text-gray-700">
           <strong>¿Qué es un perro compatible?</strong> Dos o más perros son compatibles cuando se
@@ -186,17 +168,17 @@ const pestanas = [
   },
   {
     id: "extras",
-    titulo: "🔑 Pre-visita y extras",
+    titulo: "Pre-visita y extras",
     contenido: (
       <div className="space-y-6">
         <div>
-          <h3 className="text-xl font-semibold mb-2">🔑 Pre-visita</h3>
+          <h3 className="text-xl font-semibold mb-2">Pre-visita</h3>
           <ul>
             <Precio texto="Pre-visita presencial y entrega de llaves" precio="15 €" />
           </ul>
         </div>
         <div>
-          <h3 className="text-xl font-semibold mb-2">🚗 Desplazamientos</h3>
+          <h3 className="text-xl font-semibold mb-2">Desplazamientos</h3>
           <p>
             En Alginet, Benifaió y Valencia capital (unos 5 km alrededor de la Avenida Pérez Galdós) el
             desplazamiento está incluido.
@@ -204,7 +186,7 @@ const pestanas = [
           <p className="mt-2">En el resto de pueblos de la Ribera Alta se aplica un pequeño suplemento según la distancia.</p>
         </div>
         <div>
-          <h3 className="text-xl font-semibold mb-2">💊 Información sobre la medicación</h3>
+          <h3 className="text-xl font-semibold mb-2">Información sobre la medicación</h3>
           <p className="mb-2 font-semibold">Sencilla: incluida en la visita</p>
           <ul className="list-disc pl-6 mb-3 space-y-1">
             {MED_SENCILLA.map((m) => (
@@ -223,7 +205,7 @@ const pestanas = [
           </p>
         </div>
         <div>
-          <h3 className="text-xl font-semibold mb-2">🌿 Extra gratis: riego de plantas</h3>
+          <h3 className="text-xl font-semibold mb-2">Extra gratis: riego de plantas</h3>
           <p>Durante las visitas también puedo encargarme del riego de tus plantas sin coste adicional.</p>
         </div>
       </div>
@@ -231,301 +213,299 @@ const pestanas = [
   },
 ];
 
+
+// Fotos propias: solo mascotas, nunca la cara de la titular (hasta el alta, 28/12/2026).
+// Las de mascotas de clientes necesitan permiso del dueño por escrito.
+function Foto({ src, alt, ancho, alto, prioridad, pos }: { src: string; alt: string; ancho: number; alto: number; prioridad?: boolean; pos?: string }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={src}
+      alt={alt}
+      width={ancho}
+      height={alto}
+      loading={prioridad ? undefined : "lazy"}
+      fetchPriority={prioridad ? "high" : undefined}
+      style={pos ? { objectPosition: pos } : undefined}
+    />
+  );
+}
+
+function Fila({ nombre, detalle, precio }: { nombre: string; detalle: string; precio: string }) {
+  return (
+    <li>
+      <span className="p2-fila__nombre">
+        {nombre}
+        <small>{detalle}</small>
+      </span>
+      <span className="p2-fila__precio">{precio}</span>
+    </li>
+  );
+}
+
+const capitulos = [
+  {
+    n: "01",
+    titulo: "Antes: la pre-visita",
+    texto: "Nos conocemos en tu casa, recojo las llaves y apunto horarios, comidas y manías. Cuesta 15 €.",
+    foto: "/fotos/gato-alfombra.jpg",
+    alt: "Un gato gris tumbado en la alfombra rodeado de juguetes",
+    ancho: 1600,
+    alto: 1000,
+  },
+  {
+    n: "02",
+    titulo: "Durante: su rutina de siempre",
+    texto: "Comida, agua fresca, arenero o salida, juego y compañía. Si hace falta, la medicación y el riego de tus plantas.",
+    foto: "/fotos/gato-jugando.jpg",
+    alt: "Un gato gris jugando en casa",
+    ancho: 1600,
+    alto: 900,
+  },
+  {
+    n: "03",
+    titulo: "Después: fotos e informe",
+    texto: "Al terminar te llegan fotos, vídeos y un informe de cómo ha estado, estés donde estés.",
+    foto: "/fotos/perro-jirafa.jpg",
+    alt: "Un jack russell descansando en su manta de jirafas",
+    ancho: 1600,
+    alto: 900,
+  },
+];
+
 export default function Home() {
   return (
-    <>
-      <main data-portada className="bg-white text-gray-900">
-
-        {/* HERO */}
-        <section id="inicio" className="relative overflow-hidden bg-gradient-to-b from-green-50 via-white to-white">
-          <div aria-hidden="true" className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-green-200/40 blur-3xl" />
-          <div aria-hidden="true" className="pointer-events-none absolute top-40 -left-24 h-64 w-64 rounded-full bg-amber-200/40 blur-3xl" />
-
-          <div className="relative max-w-6xl mx-auto px-6 py-10 md:py-16 grid md:grid-cols-[1.2fr_1fr] gap-10 items-center">
-            <div className="text-center md:text-left">
-              <p className="inline-block rounded-full bg-white border border-green-200 px-4 py-1.5 text-sm font-semibold text-green-800 shadow-sm mb-5">
-                🐾 Cuidado de mascotas a domicilio
-              </p>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 leading-tight">
-                Cuidador de gatos y mascotas a domicilio en Valencia, Alginet, Benifaió y la Ribera Alta
-              </h1>
-              <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-8">
-                Cuido a tu gato en su propia casa en Valencia capital (zona Avenida Pérez Galdós)
-                y en la Ribera Alta, donde también atiendo perros y pequeñas mascotas. Visitas
-                personalizadas, medicación, fotos, vídeos e informe en cada servicio.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
-                <a
-                  href={WHATSAPP}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block rounded-xl bg-green-600 px-8 py-4 text-white font-semibold shadow-lg shadow-green-600/20 transition-all hover:bg-green-700 hover:-translate-y-0.5"
-                >
-                  Solicitar presupuesto por WhatsApp
-                </a>
-                <a
-                  href="#presupuesto"
-                  className="inline-block rounded-xl border-2 border-green-600 px-8 py-4 text-green-700 font-semibold transition-colors hover:bg-green-50"
-                >
-                  🧮 Calcula tu presupuesto
-                </a>
-              </div>
-            </div>
-
-            <div className="flex justify-center order-first md:order-none">
-              <div className="flotar rounded-full bg-white p-3 md:p-4 shadow-xl ring-8 ring-green-100">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/logo-kuidapet.webp"
-                  fetchPriority="high"
-                  alt="KuidaPet, cuidado de gatos y mascotas a domicilio"
-                  width={384}
-                  height={384}
-                  className="w-40 sm:w-56 md:w-80 h-auto rounded-full"
-                />
-              </div>
+    <main data-portada className="p2">
+      {/* PORTADA */}
+      <section id="inicio" className="p2-hero">
+        <div className="p2-wrap p2-split">
+          <div className="p2-hero__texto">
+            <p className="p2-kicker">Valencia capital, Alginet y Ribera Alta</p>
+            <h1>Cuidado de mascotas a domicilio en Valencia y la Ribera Alta</h1>
+            <p className="p2-lead">
+              Cuido de tu gato o tu perro en su propia casa mientras estás fuera. Visitas desde 24&nbsp;€,
+              con fotos e informe al terminar.
+            </p>
+            <div className="p2-botones">
+              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="p2-btn p2-btn--primario">
+                Pedir presupuesto por WhatsApp
+              </a>
+              <a href="#servicios" className="p2-btn p2-btn--tonal">Ver los precios</a>
             </div>
           </div>
+          <div className="p2-foto p2-hero__foto">
+            <Foto src="/fotos/hero-gato.jpg" alt="Una gata gris de ojos amarillos tumbada en casa" ancho={1200} alto={1600} prioridad pos="50% 40%" />
+            <div className="p2-flotante">
+              <span className="p2-flotante__fila"><span className="p2-punto" aria-hidden="true" /> Todos los días <span>8:00 a 20:00</span></span>
+              <strong>Respondo en menos de 1 hora</strong>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          <ul className="relative max-w-6xl mx-auto px-6 pb-10 flex flex-wrap justify-center gap-3 text-sm md:text-base">
-            {ventajas.map((v) => (
-              <li key={v.texto} className="rounded-full bg-white border border-gray-200 px-4 py-2 shadow-sm">
-                <span aria-hidden="true">{v.icono}</span> {v.texto}
+      {/* PRECIOS */}
+      <section id="servicios" className="p2-seccion">
+        <div className="p2-wrap p2-split">
+          <div className="p2-col">
+            <h2>Precios del cuidado a domicilio</h2>
+            <p className="p2-sub">Precio por visita. La medicación sencilla va incluida.</p>
+            <ul className="p2-filas">
+              <Fila nombre="Visita a gatos" detalle="45 a 60 minutos, hasta 3 gatos" precio="24 €" />
+              <Fila nombre="Visita a perros" detalle="Comida, salida corta y compañía" precio="25 €" />
+              <Fila nombre="Dos perros que conviven" detalle="Una sola visita" precio="33 €" />
+              <Fila nombre="Plan medicación" detalle="2 visitas de 30 minutos al día" precio="38 €" />
+              <Fila nombre="Compañía de 4 horas" detalle="Para quien no lleva bien la soledad" precio="90 €" />
+            </ul>
+            <a href="#tarifas" className="p2-enlace">Ver todas las tarifas y extras</a>
+          </div>
+          <div className="p2-foto">
+            <Foto src="/fotos/perro-manta.jpg" alt="Un perro de ojo azul acurrucado en una manta gris" ancho={1200} alto={1500} />
+          </div>
+        </div>
+      </section>
+
+      {/* ASÍ ES UNA VISITA */}
+      <section id="visita" className="p2-seccion">
+        <div className="p2-wrap">
+          <h2>Así es una visita</h2>
+          <p className="p2-sub">Siempre en el mismo orden, para que tu mascota no note el cambio.</p>
+          <ol className="p2-capitulos">
+            {capitulos.map((c) => (
+              <li key={c.n} className="p2-capitulo">
+                <div className="p2-foto">
+                  <Foto src={c.foto} alt={c.alt} ancho={c.ancho} alto={c.alto} />
+                </div>
+                <div className="p2-capitulo__tarjeta">
+                  <span className="p2-capitulo__num">{c.n} / 03</span>
+                  <h3>{c.titulo}</h3>
+                  <p>{c.texto}</p>
+                </div>
               </li>
             ))}
-          </ul>
-        </section>
-
-        {/* DESTACADO: PASEO EN MANADA */}
-        <section className="max-w-6xl mx-auto px-6 pb-12">
-          <Link
-            href={RUTA_MANADA}
-            aria-label="Ver horarios, plazas libres y normas del paseo en manada"
-            className="aparecer group rounded-3xl border-2 border-green-500 bg-green-50 p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-green-100"
-          >
-            <div className="w-full md:w-64 shrink-0">
-              <ManadaIlustracion alto={160} />
-            </div>
-            <div>
-              <p className="text-sm font-bold uppercase tracking-wide text-green-700 mb-1">
-                Nuevo en Alginet y Benifaió · Plazas limitadas
-              </p>
-              <h2 className="text-2xl md:text-3xl font-bold mb-2">
-                🐕 Paseo en manada: que tu perro no pase el día solo
-              </h2>
-              <p className="text-gray-700">
-                Grupos de 2 o 3 perros compatibles, 45 minutos por la huerta, con recogida y vuelta a
-                casa. <strong>Bono de 20 paseos al mes por {MANADA.mensual1} €</strong>, solo 7,50 € por paseo.
-              </p>
-            </div>
-            <span className="shrink-0 inline-block rounded-xl bg-green-600 px-6 py-3 text-white font-semibold transition-colors group-hover:bg-green-700 text-center">
-              Ver plazas libres →
-            </span>
-          </Link>
-        </section>
-
-        {/* BENEFICIOS */}
-        <section className="bg-gray-50 py-20">
-          <div className="max-w-6xl mx-auto px-6">
-            <h2 className="aparecer text-3xl md:text-4xl font-bold mb-10 text-center">¿Por qué elegir KuidaPet?</h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              {beneficios.map((b) => (
-                <div key={b.titulo} className={"aparecer " + tarjeta}>
-                  <div className={`mb-4 inline-flex h-14 w-14 items-center justify-center rounded-2xl text-2xl ${b.fondo}`} aria-hidden="true">
-                    {b.icono}
-                  </div>
-                  <h3 className="font-semibold text-lg mb-2">{b.titulo}</h3>
-                  <p className="text-gray-600">{b.texto}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* SERVICIOS */}
-        <section id="servicios" className="max-w-6xl mx-auto px-6 py-20 scroll-mt-20">
-          <h2 className="aparecer text-3xl md:text-4xl font-bold mb-10 text-center">Servicios</h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className={"aparecer " + tarjeta}>
-              <h3 className="text-xl font-semibold mb-3">🐱 Gatos y pequeñas mascotas</h3>
-              <p>Alimentación, agua fresca, limpieza básica, compañía, fotos, vídeos e informe personalizado.</p>
-              <div className="mt-4 text-sm text-gray-600">
-                <p className="mb-3 font-medium">También cuidamos:</p>
-                <ul className="flex flex-wrap gap-2">
-                  {["🐰 Conejos", "🐹 Cobayas y hámsters", "🐭 Ratones y jerbos", "🦦 Hurones", "🐦 Aves domésticas", "🐢 Tortugas", "🐠 Peces ornamentales"].map((a) => (
-                    <li key={a} className="rounded-full bg-gray-100 px-3 py-1">{a}</li>
-                  ))}
-                </ul>
-              </div>
-              <Link href="/cuidador-gatos-valencia" className={"inline-block mt-4 " + enlace}>Cuidador de gatos en Valencia →</Link>
-            </div>
-
-            <div className={"aparecer " + tarjeta}>
-              <h3 className="text-xl font-semibold mb-3">🐶 Perros</h3>
-              <p>Alimentación, compañía, enriquecimiento, salida corta para necesidades y seguimiento.</p>
-              <Link href="/cuidador-perros-alginet" className={"inline-block mt-4 " + enlace}>Cuidado de perros en Alginet →</Link>
-            </div>
-
-            <div className={"aparecer " + tarjeta}>
-              <h3 className="text-xl font-semibold mb-3">💊 Administración de medicación</h3>
-              <p>Siguiendo siempre las pautas facilitadas por el veterinario.</p>
-            </div>
-
-            <div className={"aparecer " + tarjeta}>
-              <h3 className="text-xl font-semibold mb-3">🚶 Paseos para perros</h3>
-              <p>Servicio disponible exclusivamente en Alginet y Benifaió. Paseo individual o en manada.</p>
-              <div className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
-                <Link href="/paseador-perros-alginet" className={enlace}>Más información sobre paseos →</Link>
-                <Link href={RUTA_MANADA} className={enlace}>Paseo en manada →</Link>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* TARIFAS */}
-        <section id="tarifas" className="bg-gray-50 py-20 scroll-mt-20">
-          <div className="max-w-6xl mx-auto px-6">
-            <h2 className="aparecer text-3xl md:text-4xl font-bold mb-4 text-center">Tarifas</h2>
-            <p className="text-gray-600 mb-10 text-center">
-              Todas las visitas incluyen fotos, vídeos, informe personalizado y, como extra gratis, riego de plantas.
-            </p>
-
-            <div className="aparecer bg-amber-50 border border-amber-300 rounded-2xl p-6 mb-8">
-              <h3 className="font-bold text-lg mb-3">ℹ️ Información importante</h3>
-              <ul className="grid md:grid-cols-2 gap-x-8 gap-y-2">
-                <li>✅ Hasta 3 pequeñas mascotas incluidas</li>
-                <li>✅ Mascota adicional: +3 € por visita</li>
-                <li>✅ Perros compatibles: se llevan bien entre ellos, tienen un tamaño y un ritmo parecidos y pueden estar y pasear juntos con seguridad. Lo comprobamos en la pre-visita</li>
-                <li>✅ Perro adicional compatible: +8 € por visita</li>
-                <li>✅ Paseos: +9 € por cada perro adicional compatible en el paseo de 30 minutos y +15 € en el de 60 minutos</li>
-                <li>✅ Medicación compleja: +3 € por visita</li>
-                <li>✅ Extra gratis: riego de plantas</li>
-                <li>✅ Desplazamiento incluido en Alginet, Benifaió y Valencia capital</li>
-                <li>✅ En temporada alta las visitas pueden ajustarse a una duración aproximada de entre 30 y 45 minutos</li>
-              </ul>
-            </div>
-
-            <TarifasPestanas pestanas={pestanas} />
-          </div>
-        </section>
-
-        {/* CALCULADORA DE PRESUPUESTO */}
-        <section id="presupuesto" className="py-20 scroll-mt-20">
-          <div className="max-w-6xl mx-auto px-6">
-            <h2 className="aparecer text-3xl md:text-4xl font-bold mb-4 text-center">🧮 Calcula tu presupuesto</h2>
-            <p className="text-gray-600 mb-10 text-center max-w-2xl mx-auto">
-              Elige tu zona, el servicio y los días, y mira el precio al momento. Después me lo envías por
-              WhatsApp con un clic y te confirmo la disponibilidad.
-            </p>
-            <CalculadoraPresupuesto />
-          </div>
-        </section>
-
-        {/* SOBRE MÍ */}
-        <section id="sobre-mi" className="py-20 scroll-mt-20">
-          <div className="aparecer max-w-3xl mx-auto px-6 text-lg leading-relaxed">
-            <div className="rounded-3xl bg-gradient-to-br from-green-50 to-amber-50 border border-green-100 p-8 md:p-10 shadow-sm">
-              <h2 className="text-3xl font-bold mb-6">¿Quién va a cuidar de tu mascota?</h2>
-              <p className="mb-4">
-                Sé lo que se siente al cerrar la puerta de casa y dejar atrás a quien más te espera. Por eso quiero que me conozcas un poco antes de confiarme a tu mascota.
-              </p>
-              <p className="mb-4">
-                Soy la persona que está detrás de KuidaPet. Durante muchos años trabajé en atención al cliente: aprendí a escuchar, a explicar las cosas con claridad y a no olvidar ningún detalle. Pero era un ritmo muy exigente, y sentía que necesitaba algo más tranquilo y con más sentido.
-              </p>
-              <p className="mb-4">
-                Hace cinco años llegué a España y tuve que empezar de cero. Me apunté a una plataforma para cuidar perros y, visita a visita, descubrí una vocación que no sabía que tenía. Los animales me han encantado desde niña, pero fue entonces cuando aprendí de verdad a conocerlos.
-              </p>
-              <p className="mb-4">
-                Cada mascota tiene su personalidad: lo que le gusta y lo que no, cómo pide mimos o cuándo prefiere estar a su aire. Me atrevería a decir que son como nosotros, pero con la inocencia y el amor de un niño. Yo me adapto a su ritmo, les hablo aunque no me entiendan 😄 y respeto sus rutinas para que te echen de menos lo justo.
-              </p>
-              <p className="mb-4">
-                En casa vive <strong>Kira</strong>, mi perrita. Ella me acompañó en una etapa difícil y me enseñó todo lo que un animal puede darte: calma, cariño y muy buena energía. Por eso cuido de tu mascota como me gustaría que cuidaran de Kira. KuidaPet es un negocio familiar: en Valencia capital, las visitas a los gatos las hace mi madre, con el mismo método y el mismo cariño.
-              </p>
-              <p className="mb-4">
-                Y a ti no te dejo con la duda: después de cada visita recibes fotos, vídeos y un informe de cómo ha estado. Para que estés tranquilo estés donde estés.
-              </p>
-              <p className="text-base text-gray-600">Hablo español e inglés.</p>
-            </div>
-          </div>
-        </section>
-
-        <div className="max-w-4xl mx-auto px-6">
-          <ResenaGoogle />
+          </ol>
         </div>
+      </section>
 
-        {/* ZONAS */}
-        <section id="zonas" className="max-w-6xl mx-auto px-6 py-20 scroll-mt-20">
-          <h2 className="aparecer text-3xl md:text-4xl font-bold mb-10 text-center">Zonas de servicio</h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className={"aparecer " + tarjeta}>
-              <h3 className="font-semibold text-xl mb-2">📍 Ribera Alta</h3>
+      {/* PASEOS */}
+      <section id="paseos" className="p2-seccion p2-oscuro">
+        <div className="p2-wrap p2-split">
+          <div className="p2-col">
+            <h2>Paseos en manada por la huerta</h2>
+            <p className="p2-sub">
+              De lunes a viernes por la mañana, entre naranjos de Alginet y Benifaió. Grupos pequeños de
+              perros que se llevan bien, con recogida y vuelta a casa.
+            </p>
+            <ul className="p2-filas">
+              <Fila nombre="Paseo suelto" detalle="30 o 60 minutos" precio="desde 13 €" />
+              <Fila nombre="Bono de 10 paseos" detalle="En manada, válido 3 meses" precio={`${MANADA.bono10_1} €`} />
+              <Fila nombre="Bono de 20 paseos al mes" detalle="7,50 € cada paseo" precio={`${MANADA.mensual1} €`} />
+            </ul>
+            <div className="p2-botones">
+              <Link href={RUTA_MANADA} className="p2-btn p2-btn--claro">Ver plazas libres</Link>
+            </div>
+          </div>
+          <div className="p2-foto">
+            <Foto src="/fotos/paseo-huerta.jpg" alt="Dos perros paseando por un camino junto a los naranjos" ancho={1200} alto={1600} />
+          </div>
+        </div>
+      </section>
+
+      {/* TARIFAS COMPLETAS */}
+      <section id="tarifas" className="p2-seccion p2-superficie">
+        <div className="p2-wrap">
+          <h2>Todas las tarifas</h2>
+          <p className="p2-sub">
+            Todas las visitas incluyen fotos, vídeos, informe y, como extra gratis, el riego de tus plantas.
+          </p>
+          <div className="p2-caja">
+            <ul className="p2-lista-info">
+              <li>Hasta 3 pequeñas mascotas incluidas; mascota adicional, +3 € por visita</li>
+              <li>Perro adicional compatible: +8 € por visita</li>
+              <li>Paseos: +9 € por perro adicional en 30 minutos y +15 € en 60 minutos</li>
+              <li>Medicación compleja: +3 € por visita</li>
+              <li>Desplazamiento incluido en Alginet, Benifaió y Valencia capital</li>
+              <li>En temporada alta las visitas pueden durar entre 30 y 45 minutos</li>
+              <li>
+                Perros compatibles: se llevan bien, tienen un tamaño y un ritmo parecidos y pueden pasear
+                juntos con seguridad. Lo comprobamos en la pre-visita
+              </li>
+            </ul>
+          </div>
+          <TarifasPestanas pestanas={pestanas} />
+        </div>
+      </section>
+
+      {/* CALCULADORA */}
+      <section id="presupuesto" className="p2-seccion">
+        <div className="p2-wrap">
+          <h2>Calcula tu presupuesto</h2>
+          <p className="p2-sub">
+            Elige tu zona, el servicio y los días, y mira el precio al momento. Después me lo envías por
+            WhatsApp con un clic y te confirmo la disponibilidad.
+          </p>
+          <CalculadoraPresupuesto />
+        </div>
+      </section>
+
+      {/* SOBRE MÍ */}
+      <section id="sobre-mi" className="p2-seccion p2-superficie">
+        <div className="p2-wrap p2-texto">
+          <h2>¿Quién va a cuidar de tu mascota?</h2>
+          <p>
+            Sé lo que se siente al cerrar la puerta de casa y dejar atrás a quien más te espera. Por eso quiero que me conozcas un poco antes de confiarme a tu mascota.
+          </p>
+          <p>
+            Soy la persona que está detrás de KuidaPet. Durante muchos años trabajé en atención al cliente: aprendí a escuchar, a explicar las cosas con claridad y a no olvidar ningún detalle. Pero era un ritmo muy exigente, y sentía que necesitaba algo más tranquilo y con más sentido.
+          </p>
+          <p>
+            Hace cinco años llegué a España y tuve que empezar de cero. Me apunté a una plataforma para cuidar perros y, visita a visita, descubrí una vocación que no sabía que tenía. Los animales me han encantado desde niña, pero fue entonces cuando aprendí de verdad a conocerlos.
+          </p>
+          <p>
+            Cada mascota tiene su personalidad: lo que le gusta y lo que no, cómo pide mimos o cuándo prefiere estar a su aire. Me atrevería a decir que son como nosotros, pero con la inocencia y el amor de un niño. Yo me adapto a su ritmo, les hablo aunque no me entiendan y respeto sus rutinas para que te echen de menos lo justo.
+          </p>
+          <p>
+            En casa vive <strong>Kira</strong>, mi perrita. Ella me acompañó en una etapa difícil y me enseñó todo lo que un animal puede darte: calma, cariño y muy buena energía. Por eso cuido de tu mascota como me gustaría que cuidaran de Kira. KuidaPet es un negocio familiar: en Valencia capital, las visitas a los gatos las hace mi madre, con el mismo método y el mismo cariño.
+          </p>
+          <p>
+            Y a ti no te dejo con la duda: después de cada visita recibes fotos, vídeos y un informe de cómo ha estado. Para que estés tranquilo estés donde estés.
+          </p>
+          <p className="p2-nota">Hablo español e inglés.</p>
+        </div>
+      </section>
+
+      {/* ZONAS */}
+      <section id="zonas" className="p2-seccion">
+        <div className="p2-wrap">
+          <h2>Zonas del cuidado a domicilio</h2>
+          <div className="p2-dos">
+            <div className="p2-caja">
+              <h3>Ribera Alta</h3>
               <p>
                 Gatos, perros y pequeñas mascotas en Alginet, Benifaió, Algemesí, Carlet, L&apos;Alcúdia,
                 Almussafes y alrededores. Paseos de perros solo en Alginet y Benifaió.
               </p>
+              <Link href="/cuidador-mascotas-alginet" className="p2-enlace">Cuidado de mascotas en Alginet</Link>
             </div>
-            <div className={"aparecer " + tarjeta}>
-              <h3 className="font-semibold text-xl mb-2">📍 Valencia capital</h3>
+            <div className="p2-caja">
+              <h3>Valencia capital</h3>
               <p>Solo cuidado de gatos, en un radio de unos 5 km alrededor de la Avenida Pérez Galdós.</p>
+              <Link href="/cuidador-gatos-valencia" className="p2-enlace">Cuidador de gatos en Valencia</Link>
             </div>
           </div>
-        </section>
-
-        {/* CÓMO RESERVAR */}
-        <div className="max-w-6xl mx-auto px-6">
           <ComoReservar />
         </div>
+      </section>
 
-        {/* DISPONIBILIDAD */}
-        <section id="disponibilidad" className="bg-green-50 py-16 scroll-mt-20">
-          <div className="max-w-6xl mx-auto px-6">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">Disponibilidad</h2>
-            <p className="text-gray-600 mb-8 text-center">
-              Calendario orientativo. Para confirmar tus fechas, escríbeme por WhatsApp.
-            </p>
-            <CalendarioDisponibilidad />
+      {/* DISPONIBILIDAD */}
+      <section id="disponibilidad" className="p2-seccion p2-superficie">
+        <div className="p2-wrap">
+          <h2>Disponibilidad</h2>
+          <p className="p2-sub">Calendario orientativo. Para confirmar tus fechas, escríbeme por WhatsApp.</p>
+          <CalendarioDisponibilidad />
+        </div>
+      </section>
+
+      {/* PREGUNTAS */}
+      <section id="preguntas" className="p2-seccion">
+        <div className="p2-wrap p2-split p2-split--arriba">
+          <div className="p2-col">
+            <h2>Preguntas sobre el cuidado</h2>
+            <div className="p2-faq">
+              {faqs.map((f) => (
+                <details key={f.q}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
           </div>
-        </section>
-
-        {/* FAQ */}
-        <section id="preguntas" className="max-w-4xl mx-auto px-6 py-20 scroll-mt-20">
-          <h2 className="aparecer text-3xl md:text-4xl font-bold mb-10 text-center">Preguntas frecuentes</h2>
-          <div className="space-y-3">
-            {faqs.map((f) => (
-              <details key={f.q} className="group rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition-shadow open:shadow-md">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-lg">
-                  {f.q}
-                  <span aria-hidden="true" className="text-2xl text-green-600 transition-transform duration-300 group-open:rotate-45">+</span>
-                </summary>
-                <p className="mt-4 text-gray-700">{f.a}</p>
-              </details>
-            ))}
+          <div className="p2-foto p2-foto--fija">
+            <Foto src="/fotos/gato-blanconegro.jpg" alt="Un gato blanco y negro de pelo largo descansando en casa" ancho={1000} alto={1250} />
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* RESERVA */}
-        <section id="reservar" className="px-6 pb-16">
-          <div className="aparecer max-w-4xl mx-auto rounded-3xl bg-gradient-to-br from-green-600 to-green-700 px-6 py-12 text-center text-white shadow-xl">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">🐾 ¿Listo para reservar?</h2>
-            <p className="text-lg text-green-50 mb-8">
-              Ya conoces los servicios, tarifas, disponibilidad y condiciones.
-              Escríbeme por WhatsApp y responderé personalmente a tu consulta.
-            </p>
-            <a
-              href="https://wa.me/34654533971"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block rounded-xl bg-white px-8 py-4 text-green-700 font-semibold shadow-lg transition-all hover:-translate-y-0.5 hover:bg-green-50"
-            >
-              Reservar por WhatsApp
+      {/* CIERRE */}
+      <section id="reservar" className="p2-seccion p2-cierre">
+        <div className="p2-wrap">
+          <div className="p2-cierre__cabeza">
+            <div>
+              <h2>Cuéntame qué necesita tu mascota</h2>
+              <p className="p2-sub">Respondo en menos de una hora, de 8:00 a 20:00.</p>
+            </div>
+            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="p2-btn p2-btn--primario">
+              Pedir presupuesto por WhatsApp
             </a>
           </div>
-        </section>
+          <div className="p2-foto p2-cierre__foto">
+            <Foto src="/fotos/perro-juguete.jpg" alt="Un perro tricolor tumbado en su manta mirando a cámara" ancho={1440} alto={656} />
+          </div>
+        </div>
+      </section>
 
+      <div className="p2-wrap">
         <EnlacesServicios />
-
-      </main>
-    </>
+      </div>
+    </main>
   );
 }

@@ -13,7 +13,7 @@ const servicios = [
 ];
 
 const legales = [
-  { href: "/ficha-mascota", texto: "📋 Ficha de tu mascota" },
+  { href: "/ficha-mascota", texto: "Ficha de tu mascota" },
   { href: "/condiciones-de-reserva", texto: "Reservas y cancelación" },
   { href: "/aviso-legal", texto: "Aviso legal" },
   { href: "/privacidad", texto: "Política de privacidad" },
@@ -41,7 +41,11 @@ export default function PiePagina() {
     <footer className="border-t border-green-100 bg-white mt-16">
       <div className="max-w-6xl mx-auto px-6 py-12 grid gap-10 md:grid-cols-3 text-sm">
         <div>
-          <p className="font-bold text-lg text-green-800 mb-2">🐾 KuidaPet</p>
+          <p className="flex items-center gap-2 font-bold text-lg text-green-800 mb-2">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo-kuidapet-icono.png" alt="" width={190} height={120} className="h-9 w-auto" />
+            KuidaPet
+          </p>
           <p className="text-gray-600 leading-relaxed">
             Cuidado de gatos, perros y pequeñas mascotas a domicilio en Alginet, Benifaió y la Ribera
             Alta, y de gatos en Valencia capital.

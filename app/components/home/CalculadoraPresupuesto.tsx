@@ -169,9 +169,9 @@ export default function CalculadoraPresupuesto() {
           valor={servicio}
           onChange={(v) => { setServicio(v); setMascotas(1); }}
           opciones={[
-            { id: "gatos", nombre: "🐱 Gatos y pequeñas mascotas" },
-            { id: "perros", nombre: "🐶 Visitas a perros", deshabilitada: !zona.perros },
-            { id: "paseo", nombre: "🚶 Paseos", deshabilitada: !zona.paseos },
+            { id: "gatos", nombre: "Gatos y pequeñas mascotas" },
+            { id: "perros", nombre: "Visitas a perros", deshabilitada: !zona.perros },
+            { id: "paseo", nombre: "Paseos", deshabilitada: !zona.paseos },
           ]}
         />
         {!zona.paseos && (
