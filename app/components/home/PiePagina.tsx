@@ -53,6 +53,22 @@ export default function PiePagina() {
           <p className="mt-3">
             <a href="tel:+34654533971" className="font-semibold text-green-700 hover:underline">654 53 39 71</a>
           </p>
+          {/* Solo Instagram: Facebook y TikTok aún no tienen contenido y restarían confianza. */}
+          <p className="mt-3">
+            <a
+              href="https://www.instagram.com/kuidapet.es"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 font-semibold text-green-700 hover:underline"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none" />
+              </svg>
+              Instagram @kuidapet.es
+            </a>
+          </p>
         </div>
         <div>
           <p className="font-semibold text-gray-900 mb-3">Servicios</p>
