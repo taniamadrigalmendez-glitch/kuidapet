@@ -319,3 +319,5 @@ body:has(main[data-portada]) {
 .p2-cierre__cabeza .p2-sub { margin: 0; }
 .p2-cierre__foto { aspect-ratio: 21 / 9; }
 @media (max-width: 759px) { .p2-cierre__foto { aspect-ratio: 4 / 3; } }
+/* etiqueta de novedad (paseo en manada): miel sobre verde bosque, para que se vea sin gritar */
+.p2-etiqueta { display: inline-block; margin: 0 0 20px; padding: 6px 14px; border-radius: 999px; background: var(--p2-miel); color: #1f2d27; font-size: 14px; font-weight: 600; letter-spacing: 0.01em; }

@@ -281,10 +281,11 @@ export default function Home() {
         <div className="p2-wrap p2-split">
           <div className="p2-hero__texto">
             <p className="p2-kicker">Valencia capital, Alginet y Ribera Alta</p>
-            <h1>Cuidado de mascotas a domicilio en Valencia y la Ribera Alta</h1>
+            <h1>Cuidador de gatos y mascotas a domicilio en Valencia, Alginet, Benifaió y la Ribera Alta</h1>
             <p className="p2-lead">
-              Cuido de tu gato o tu perro en su propia casa mientras estás fuera. Visitas desde 24&nbsp;€,
-              con fotos e informe al terminar.
+              Cuido a tu gato en su propia casa en Valencia capital (zona Avenida Pérez Galdós)
+              y en la Ribera Alta, donde también atiendo perros y pequeñas mascotas. Visitas
+              personalizadas, medicación, fotos, vídeos e informe en cada servicio. Desde 24&nbsp;€.
             </p>
             <div className="p2-botones">
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="p2-btn p2-btn--primario">
@@ -350,15 +351,16 @@ export default function Home() {
       <section id="paseos" className="p2-seccion p2-oscuro">
         <div className="p2-wrap p2-split">
           <div className="p2-col">
+            <p className="p2-etiqueta">Nuevo en Alginet y Benifaió · Plazas limitadas</p>
             <h2>Paseos en manada por la huerta</h2>
             <p className="p2-sub">
-              De lunes a viernes por la mañana, entre naranjos de Alginet y Benifaió. Grupos pequeños de
-              perros que se llevan bien, con recogida y vuelta a casa.
+              Que tu perro no pase el día solo. De lunes a viernes por la mañana, 45 minutos entre
+              naranjos con 2 o 3 perros que se llevan bien, con recogida y vuelta a casa.
             </p>
             <ul className="p2-filas">
               <Fila nombre="Paseo suelto" detalle="30 o 60 minutos" precio="desde 13 €" />
-              <Fila nombre="Bono de 10 paseos" detalle="En manada, válido 3 meses" precio={`${MANADA.bono10_1} €`} />
-              <Fila nombre="Bono de 20 paseos al mes" detalle="7,50 € cada paseo" precio={`${MANADA.mensual1} €`} />
+              <Fila nombre="Bono de 10 paseos" detalle={`En manada, válido 3 meses · 2 perros: ${MANADA.bono10_2} €`} precio={`${MANADA.bono10_1} €`} />
+              <Fila nombre="Bono de 20 paseos al mes" detalle={`7,50 € cada paseo · 2 perros: ${MANADA.mensual2} €`} precio={`${MANADA.mensual1} €`} />
             </ul>
             <div className="p2-botones">
               <Link href={RUTA_MANADA} className="p2-btn p2-btn--claro">Ver plazas libres</Link>
