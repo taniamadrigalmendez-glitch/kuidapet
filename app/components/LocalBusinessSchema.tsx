@@ -46,7 +46,7 @@ const schema = {
   // Perfiles en redes sociales. Si cambia algún usuario, actualízalo aquí.
   sameAs: [
     "https://www.instagram.com/kuidapet.es",
-    "https://www.facebook.com/profile.php?id=61596690766759",
+    "https://www.facebook.com/kuidapet.es",
     "https://www.tiktok.com/@kuidapet.valencia",
   ],
   address: {
