@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
 import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
+import ResenasGoogle from "./components/ResenasGoogle";
 import ComoReservar from "./components/ComoReservar";
 import { faqReserva } from "./components/faqsComunes";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
@@ -293,6 +294,7 @@ export default function Home() {
               </a>
               <a href="#servicios" className="p2-btn p2-btn--tonal">Ver los precios</a>
             </div>
+            <ResenasGoogle className="mt-5" />
           </div>
           <div className="p2-foto p2-hero__foto">
             <Foto src="/fotos/hero-gato.jpg" alt="Una gata gris de ojos amarillos tumbada en casa" ancho={1200} alto={1600} prioridad pos="50% 40%" />

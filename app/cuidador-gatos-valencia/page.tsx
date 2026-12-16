@@ -8,6 +8,7 @@ import ResenaGoogle from "../components/ResenaGoogle";
 import QuienValencia from "../components/QuienValencia";
 import QueIncluye from "../components/QueIncluye";
 import CalendarioDisponibilidad from "../components/CalendarioDisponibilidad";
+import ResenasGoogle from "../components/ResenasGoogle";
 
 const url = "https://kuidapet.es/cuidador-gatos-valencia";
 const title = "Cuidador de gatos en Valencia a domicilio | Cat sitter | KuidaPet";
@@ -98,7 +99,8 @@ export default function CuidadorGatosValencia() {
       </p>
 
       <h1 className="text-4xl font-bold mb-2">Cuidador de gatos a domicilio en Valencia</h1>
-      <p className="mb-6 text-lg text-gray-600">Cat sitter en la zona de la Avenida Pérez Galdós</p>
+      <p className="mb-4 text-lg text-gray-600">Cat sitter en la zona de la Avenida Pérez Galdós</p>
+      <ResenasGoogle className="mb-6" />
 
       <p className="mb-6">
         Si buscas un cuidador de gatos en Valencia de confianza, en KuidaPet cuidamos a tu gato en su
