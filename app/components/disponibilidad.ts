@@ -23,12 +23,12 @@ export const disponibilidad = {
   actualizado: "2026-12-17",
 
   // Aviso opcional encima del calendario. Pon null para quitarlo.
-  aviso: "Navidad completa del 20 al 31 de diciembre. Desde el 2 de enero quedan 2 plazas." as string | null,
+  aviso: "Completo del 20 de diciembre al 1 de enero. Del 2 al 4 de enero quedan 2 plazas y desde el 5 de enero hay plazas libres." as string | null,
 
   plazasPorDefecto: 3 as Plazas,
 
   rangos: [
-    { desde: "2026-12-20", hasta: "2026-12-31", plazas: 0 },
-    { desde: "2027-01-01", hasta: "2027-03-31", plazas: 2 },
+    { desde: "2026-12-20", hasta: "2027-01-01", plazas: 0 },
+    { desde: "2027-01-02", hasta: "2027-01-04", plazas: 2 },
   ] as { desde: string; hasta: string; plazas: Plazas }[],
 };
