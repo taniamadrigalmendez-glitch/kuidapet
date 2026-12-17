@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 const piso = [
   { t: "Sin jaulas ni boxes", d: "Tu perro está suelto por el piso, duerme dentro de casa y nunca se queda encerrado." },
   { t: "Puede subirse al sofá y a la cama", d: "Como en casa: si tu perro está acostumbrado a dormir en la cama o echarse en el sofá, aquí también puede." },
+  { t: "Paseos tranquilos por la huerta", d: "Varias veces al día por los caminos de la huerta de Alginet: sin tráfico, sin ruido y al ritmo de tu perro." },
   { t: "Climatizado", d: "Calefacción en invierno y aire acondicionado en verano. Nada de pasar frío o calor." },
   { t: `Máximo ${PLAZAS_ALOJAMIENTO} perros`, d: "Pocos perros, poco ruido y atención para cada uno." },
   { t: "Sin niños", d: "Un ambiente tranquilo, ideal para perros mayores, miedosos o que se estresan con facilidad." },
@@ -27,6 +28,7 @@ const piso = [
 
 const comparativa = [
   ["Dónde duerme", "En un box o jaula", "Dentro de casa, sin jaula"],
+  ["Paseos", "Patio o pista con muchos perros", "Paseos tranquilos por la huerta"],
   ["Sofá y cama", "Normalmente no", "Sí, como en casa"],
   ["Cuántos perros", "Muchos perros a la vez", `Máximo ${PLAZAS_ALOJAMIENTO}`],
   ["Quién lo cuida", "Personal por turnos", "Siempre la misma persona"],
@@ -37,7 +39,7 @@ const comparativa = [
 ];
 
 const conviene = [
-  "Tu perro es mayor y necesita calma, siestas y paseos cortos.",
+  "Tu perro es mayor y necesita calma, siestas y paseos cortos y tranquilos por la huerta.",
   "Está enfermo, toma medicación o se recupera de una operación.",
   "Tiene ansiedad, es miedoso o lo pasa mal con ruido y perros desconocidos.",
   "No se lleva bien con otros perros: puede quedarse en exclusiva.",
@@ -49,7 +51,7 @@ const conviene = [
 const faqs = [
   {
     q: "¿Cuánto cuesta dejar a mi perro en tu piso?",
-    a: `${NOCHE} € la noche. Si necesita cuidados especiales (medicación compleja, curas, postoperatorio) o tiene que estar en exclusiva, sin otros perros, son ${NOCHE_ESPECIAL} € la noche. La visita previa para conocernos es gratis.`,
+    a: `${NOCHE} € la noche. Si necesita cuidados especiales (medicación compleja, curas, postoperatorio) o tiene que estar en exclusiva, sin otros perros, son ${NOCHE_ESPECIAL} € la noche.`,
   },
   {
     q: "¿Usáis jaulas o boxes?",
@@ -61,7 +63,7 @@ const faqs = [
   },
   {
     q: "¿Es una casa con patio?",
-    a: "No, es un piso en Alginet, climatizado, sin niños y sin fumadores. Como no hay patio, los perros salen a pasear por la calle y los caminos de alrededor varias veces al día, a su ritmo.",
+    a: "No, es un piso en Alginet, climatizado, sin niños y sin fumadores. No hay patio, pero sí algo mejor: paseos tranquilos por los caminos de la huerta de Alginet varias veces al día, sin tráfico ni ruido y al ritmo de cada perro.",
   },
   {
     q: "¿Cuántos perros cuidas a la vez?",
@@ -85,7 +87,7 @@ const faqs = [
   },
   {
     q: "¿Cómo reservo?",
-    a: `Me escribes por WhatsApp con las fechas. Si hay plaza, quedamos para la visita previa, que es gratis, y si tu perro está a gusto, reservas con una señal de ${SENAL} € por Bizum que se descuenta del total.`,
+    a: `Me escribes por WhatsApp con las fechas. Si hay plaza, quedamos para la visita previa y, si tu perro está a gusto, reservas con una señal de ${SENAL} € por Bizum que se descuenta del total.`,
   },
   {
     q: "¿Dónde está el piso?",
@@ -116,7 +118,8 @@ export default function Page() {
       <ResenasGoogle className="mb-4" />
       <p>
         <strong>Tu perro no duerme en una jaula: duerme en mi piso, conmigo, y si quiere, en el sofá o en la cama.</strong> Cuido como
-        máximo {PLAZAS_ALOJAMIENTO} perros a la vez en un piso tranquilo y climatizado de Alginet. Me
+        máximo {PLAZAS_ALOJAMIENTO} perros a la vez en un piso tranquilo y climatizado de Alginet, con
+        paseos sin prisas por la huerta. Me
         especializo en los perros que peor lo pasan en una residencia: los mayores, los enfermos, los
         que tienen ansiedad y los que no pueden estar con otros perros.
       </p>
@@ -200,9 +203,9 @@ export default function Page() {
 
       <h2>Cómo es una estancia</h2>
       <ol>
-        <li><strong>Visita previa gratis:</strong> venís al piso, conozco a tu perro y vemos que está a gusto.</li>
+        <li><strong>Visita previa:</strong> venís al piso, conozco a tu perro y vemos que está a gusto.</li>
         <li><strong>Reserva:</strong> con una señal de {SENAL} € por Bizum que se descuenta del total.</li>
-        <li><strong>Durante la estancia:</strong> mantengo sus horarios de comida, paseo y medicación, y te mando fotos, vídeos e informe cada día.</li>
+        <li><strong>Durante la estancia:</strong> mantengo sus horarios de comida y medicación, salimos a pasear tranquilos por la huerta varias veces al día y te mando fotos, vídeos e informe cada día.</li>
         <li><strong>Recogida:</strong> te cuento cómo ha comido, dormido y cómo se ha encontrado.</li>
       </ol>
 
@@ -213,7 +216,6 @@ export default function Page() {
           Con cuidados especiales (medicación compleja, curas, postoperatorio) o en exclusiva, sin
           otros perros: <strong>{NOCHE_ESPECIAL} € la noche</strong>
         </li>
-        <li>Visita previa: <strong>gratis</strong></li>
       </ul>
       <p>
         Plazas limitadas: como máximo {PLAZAS_ALOJAMIENTO} perros pequeños o medianos a la vez. Los
