@@ -6,6 +6,7 @@ import { faqReserva } from "./components/faqsComunes";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
 import { SENAL, PREVISITA, NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO } from "./components/pagos";
 import { resenas } from "./components/resenas";
+import ResenasGoogleLista from "./components/ResenasGoogleLista";
 import TarifasPestanas from "./components/home/TarifasPestanas";
 import CalculadoraPresupuesto from "./components/home/CalculadoraPresupuesto";
 
@@ -433,11 +434,11 @@ export default function Home() {
       {/* OPINIONES */}
       <section id="opiniones" className="p3-seccion">
         <div className="p2-wrap">
-          {/* Cuando estén las reseñas automáticas de Google, van aquí, debajo de la nota. */}
+          {/* Nota y número de reseñas: se leen de Google al compilar (components/resenas.ts). */}
           <div className="p3-opiniones">
             <div>
               <h2>Lo que opinan nuestros clientes</h2>
-              <p className="p2-sub">Todas las opiniones son reales y están publicadas en mi ficha de Google.</p>
+              <p className="p2-sub">Todas las opiniones son reales y se actualizan solas desde mi ficha de Google.</p>
             </div>
             <div className="p3-nota">
               <span className="p3-nota__numero">{notaTexto}</span>
@@ -453,6 +454,8 @@ export default function Home() {
               </div>
             </div>
           </div>
+          {/* Textos de las reseñas, solo si se han leído de Google al compilar. */}
+          <ResenasGoogleLista dentro />
         </div>
       </section>
 

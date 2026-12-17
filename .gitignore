@@ -155,3 +155,6 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Reseñas de Google: se generan al compilar (scripts/resenas-google.mjs)
+app/components/resenas-google.json
