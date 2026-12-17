@@ -9,7 +9,7 @@
 
 export const resenas = {
   nota: 5.0,
-  total: 2,
+  total: 4,
 
   // Abre la ficha de KuidaPet en Google Maps.
   verUrl: "https://www.google.com/maps/place/?q=place_id:ChIJt9TZBK6tYQ0RO7lW5wPyuuI",
