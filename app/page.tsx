@@ -3,6 +3,7 @@ import Link from "next/link";
 import EnlacesServicios from "./components/EnlacesServicios";
 import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
 import ResenasGoogle from "./components/ResenasGoogle";
+import ResenasGoogleLista from "./components/ResenasGoogleLista";
 import ComoReservar from "./components/ComoReservar";
 import { faqReserva } from "./components/faqsComunes";
 import { MED_SENCILLA, MED_COMPLEJA } from "./components/MedicacionInfo";
@@ -375,6 +376,9 @@ export default function Home() {
       </section>
 
       {/* TARIFAS COMPLETAS */}
+      {/* RESEÑAS DE GOOGLE (solo si se han leído de Google al compilar) */}
+      <ResenasGoogleLista />
+
       <section id="tarifas" className="p2-seccion p2-superficie">
         <div className="p2-wrap">
           <h2>Todas las tarifas</h2>

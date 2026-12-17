@@ -3,11 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node scripts/resenas-google.mjs && next dev",
+    "build": "node scripts/resenas-google.mjs && next build",
     "start": "next start",
     "lint": "eslint",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs",
+    "resenas": "node scripts/resenas-google.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
