@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 
 const piso = [
   { t: "Sin jaulas ni boxes", d: "Tu perro está suelto por el piso, duerme dentro de casa y nunca se queda encerrado." },
+  { t: "Puede subirse al sofá y a la cama", d: "Como en casa: si tu perro está acostumbrado a dormir en la cama o echarse en el sofá, aquí también puede." },
   { t: "Climatizado", d: "Calefacción en invierno y aire acondicionado en verano. Nada de pasar frío o calor." },
   { t: `Máximo ${PLAZAS_ALOJAMIENTO} perros`, d: "Pocos perros, poco ruido y atención para cada uno." },
   { t: "Sin niños", d: "Un ambiente tranquilo, ideal para perros mayores, miedosos o que se estresan con facilidad." },
@@ -26,6 +27,7 @@ const piso = [
 
 const comparativa = [
   ["Dónde duerme", "En un box o jaula", "Dentro de casa, sin jaula"],
+  ["Sofá y cama", "Normalmente no", "Sí, como en casa"],
   ["Cuántos perros", "Muchos perros a la vez", `Máximo ${PLAZAS_ALOJAMIENTO}`],
   ["Quién lo cuida", "Personal por turnos", "Siempre la misma persona"],
   ["Por la noche", "Normalmente solo", "Acompañado"],
@@ -52,6 +54,10 @@ const faqs = [
   {
     q: "¿Usáis jaulas o boxes?",
     a: "No, nunca. Tu perro está suelto por el piso, como en su casa, y duerme dentro, acompañado.",
+  },
+  {
+    q: "¿Mi perro puede subirse al sofá o a la cama?",
+    a: "Sí. Puede subirse a los muebles y a la cama, como en su casa. Si en casa no le dejas, dímelo y respetamos tus normas.",
   },
   {
     q: "¿Es una casa con patio?",
@@ -109,7 +115,7 @@ export default function Page() {
       <h1>Alojamiento para perros sin jaulas en Alginet</h1>
       <ResenasGoogle className="mb-4" />
       <p>
-        <strong>Tu perro no duerme en una jaula: duerme en mi piso, conmigo.</strong> Cuido como
+        <strong>Tu perro no duerme en una jaula: duerme en mi piso, conmigo, y si quiere, en el sofá o en la cama.</strong> Cuido como
         máximo {PLAZAS_ALOJAMIENTO} perros a la vez en un piso tranquilo y climatizado de Alginet. Me
         especializo en los perros que peor lo pasan en una residencia: los mayores, los enfermos, los
         que tienen ansiedad y los que no pueden estar con otros perros.
