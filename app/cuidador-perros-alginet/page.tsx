@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "¿Tenéis residencia o guardería para perros en Alginet?",
-    a: "Residencia no, pero tu perro puede quedarse en mi casa de Alginet: como máximo 3 perros, sin jaulas y con cuidado especial para perros mayores, enfermos o con ansiedad. Si prefieres que se quede en su propia casa, voy a verlo, le doy de comer, lo saco a pasear y le hago compañía.",
+    a: "Residencia no, pero tu perro puede quedarse en mi piso de Alginet: sin jaulas, climatizado, como máximo 3 perros y con cuidado especial para perros mayores, enfermos o con ansiedad. Si prefieres que se quede en su propia casa, voy a verlo, le doy de comer, lo saco a pasear y le hago compañía.",
   },
   {
     q: "Trabajo todo el día. ¿Puedes venir a mediodía a sacar a mi perro?",
@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "¿Mi perro estará más tranquilo en casa que en una residencia?",
-    a: "Muchos perros llevan mejor quedarse en su entorno habitual, con sus rutinas, su cama y sus olores. Por eso puedo cuidarlo en su casa o, si lo prefieres, en la mía, con pocos perros y sin el ruido de una residencia.",
+    a: "Muchos perros llevan mejor quedarse en su entorno habitual, con sus rutinas, su cama y sus olores. Por eso puedo cuidarlo en su casa o, si lo prefieres, en mi piso, sin jaulas y con pocos perros y sin el ruido de una residencia.",
   },
   {
     q: "¿Recibiré información durante las visitas?",
@@ -163,9 +163,9 @@ export default function Page() {
         Si vives en Benifaió, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link>.
       </p>
 
-      <h2>¿Y si tu perro se queda en mi casa?</h2>
+      <h2>¿Y si tu perro se queda en mi piso?</h2>
       <p>
-        También puedo alojar a tu perro en mi casa de Alginet, con un máximo de 3 perros y sin jaulas.
+        También puedo alojar a tu perro en mi piso de Alginet: sin jaulas, climatizado y con un máximo de 3 perros.
         Es ideal para perros mayores, enfermos, con ansiedad o que no se llevan bien con otros. Mira el{" "}
         <Link href="/alojamiento-perros-alginet">alojamiento para perros en Alginet</Link>.
       </p>

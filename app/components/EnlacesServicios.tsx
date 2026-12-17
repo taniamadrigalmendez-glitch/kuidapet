@@ -18,7 +18,7 @@ const grupos = [
     enlaces: [
       { href: "/cuidador-gatos-alginet", texto: "Cuidador de gatos en Alginet" },
       { href: "/cuidador-mascotas-alginet", texto: "Cuidado de mascotas en Alginet" },
-      { href: "/alojamiento-perros-alginet", texto: "Alojamiento de perros en mi casa" },
+      { href: "/alojamiento-perros-alginet", texto: "Alojamiento de perros sin jaulas" },
       { href: "/cuidador-perros-alginet", texto: "Cuidador de perros en Alginet" },
       { href: "/paseador-perros-alginet", texto: "Paseador de perros en Alginet" },
     ],

@@ -72,8 +72,8 @@ const schema = {
         riberaAlta.map(ciudad),
       ),
       servicio(
-        "Alojamiento de perros en casa de la cuidadora",
-        "Máximo 3 perros y sin jaulas. Perros mayores, enfermos, en recuperación, con ansiedad o que no conviven con otros perros.",
+        "Alojamiento de perros sin jaulas en el piso de la cuidadora",
+        "Máximo 3 perros, sin jaulas y climatizado. Perros mayores, enfermos, en recuperación, con ansiedad o que no conviven con otros perros.",
         [ciudad("Alginet")],
       ),
       servicio(
