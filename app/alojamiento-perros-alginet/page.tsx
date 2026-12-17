@@ -252,6 +252,10 @@ export default function Page() {
               </tbody>
             </table>
           </div>
+          <figure className="p3-foto-ancha">
+            <Foto src="/fotos/piso/tres-perros.jpg" alt="Tres perros pequeños juntos en el salón del piso" ancho={1600} alto={900} pos="60% 60%" />
+            <figcaption>Tres perros que se llevan bien, juntos en el piso: nunca más de 3 a la vez.</figcaption>
+          </figure>
         </div>
       </section>
 

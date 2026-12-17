@@ -136,6 +136,10 @@ export default function Page() {
               </tbody>
             </table>
           </div>
+          <figure className="p3-foto-ancha">
+            <Foto src="/fotos/piso/tres-perros.jpg" alt="Three small dogs together in the living room of the flat" ancho={1600} alto={900} pos="60% 60%" />
+            <figcaption>Three dogs that get on well, together in the flat: never more than 3 at a time.</figcaption>
+          </figure>
           <p className="p3-aviso p3-aviso--centro">
             If your dog is young, very sociable and needs to run around outdoors with other dogs, a kennel
             with outdoor facilities may suit it better. I&apos;ll tell you honestly when we meet.
