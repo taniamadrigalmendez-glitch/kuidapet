@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ResenasGoogle from "../components/ResenasGoogle";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import ComoReservar from "../components/ComoReservar";
@@ -63,6 +64,7 @@ export default function Page() {
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
       <h1>Cuidador de mascotas a domicilio en Alginet</h1>
+      <ResenasGoogle className="mb-4" />
       <p>
         En KuidaPet cuido de gatos, perros y pequeñas mascotas en su propia casa en Alginet, para que
         mantengan su rutina mientras tú estás de viaje, trabajando o fuera de casa. Mantener a las

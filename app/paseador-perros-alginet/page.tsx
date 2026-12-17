@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ResenasGoogle from "../components/ResenasGoogle";
 import { faqVeterinario, faqReserva } from "../components/faqsComunes";
 import { ResumenManada } from "../components/PaseoManada";
 
@@ -60,6 +61,7 @@ export default function Page() {
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
       <h1>Paseador de perros en Alginet</h1>
+      <ResenasGoogle className="mb-4" />
       <p>
         Un perro que sale, se mueve y se relaciona es un perro más tranquilo en casa. Con los paseos de
         KuidaPet en Alginet tu perro tiene su rato de ejercicio y atención aunque tú estés trabajando o

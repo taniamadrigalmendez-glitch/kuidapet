@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ResenasGoogle from "../components/ResenasGoogle";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
 import { MANADA, RUTA_MANADA } from "../components/PaseoManada";
@@ -67,6 +68,7 @@ export default function Page() {
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
       <h1>Cuidado de perros a domicilio en Alginet</h1>
+      <ResenasGoogle className="mb-4" />
       <p>
         Tu perro no tiene por qué pasar tus días fuera en una residencia. En KuidaPet voy a tu casa en
         Alginet para darle de comer, hacerle compañía, sacarlo a hacer sus necesidades y mantener su
