@@ -575,9 +575,16 @@ export default function Home() {
       {/* DISPONIBILIDAD */}
       <section id="disponibilidad" className="p3-seccion p2-superficie">
         <div className="p2-wrap">
-          <h2>Disponibilidad</h2>
-          <p className="p2-sub">Calendario orientativo. Para confirmar tus fechas, escríbeme por WhatsApp.</p>
+          <h2>Plazas en mi piso</h2>
+          <p className="p2-sub">
+            Noches libres para la estancia de perros en Alginet. Para confirmar tus fechas, escríbeme por WhatsApp.
+          </p>
           <CalendarioDisponibilidad />
+          <p className="p3-aviso p3-aviso--centro">
+            <strong>Visitas a domicilio:</strong> no salen en el calendario porque casi siempre hay hueco.{" "}
+            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer">Escríbeme tus fechas</a> y te
+            confirmo en menos de 1 hora.
+          </p>
         </div>
       </section>
 

@@ -1,7 +1,10 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-import { disponibilidad, type Estado } from "./disponibilidad";
+import { disponibilidad, PLAZAS_MAXIMAS, type Plazas } from "./disponibilidad";
+
+// Calendario de plazas libres para la estancia de perros en el piso de Alginet.
+type Estado = "disponible" | "pocas" | "completo" | "no-disponible";
 
 const WHATSAPP = "34654533971";
 const MESES = [
@@ -14,15 +17,15 @@ const MESES_ADELANTE = 3;
 
 const estilos: Record<Estado | "pasado", { celda: string; texto: string }> = {
   disponible: { celda: "bg-green-50 text-green-900 border-green-200 hover:bg-green-100", texto: "libre" },
-  pocas: { celda: "bg-amber-50 text-amber-900 border-amber-300 hover:bg-amber-100", texto: "pocas" },
+  pocas: { celda: "bg-amber-50 text-amber-900 border-amber-300 hover:bg-amber-100", texto: "plazas" },
   completo: { celda: "bg-red-50 text-red-900 border-red-200", texto: "lleno" },
   "no-disponible": { celda: "bg-gray-100 text-gray-400 border-gray-200 line-through", texto: "—" },
   pasado: { celda: "bg-white text-gray-300 border-gray-100", texto: "" },
 };
 
 const leyenda: { estado: Estado; nombre: string }[] = [
-  { estado: "disponible", nombre: "Disponible" },
-  { estado: "pocas", nombre: "Pocas plazas" },
+  { estado: "disponible", nombre: `${PLAZAS_MAXIMAS} plazas libres` },
+  { estado: "pocas", nombre: "Quedan 1 o 2 plazas" },
   { estado: "completo", nombre: "Completo" },
   { estado: "no-disponible", nombre: "No disponible" },
 ];
@@ -30,11 +33,25 @@ const leyenda: { estado: Estado; nombre: string }[] = [
 const clave = (a: number, m: number, d: number) =>
   `${a}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 
-function estadoDe(fecha: string): Estado {
+function plazasDe(fecha: string): Plazas {
   for (const r of disponibilidad.rangos) {
-    if (fecha >= r.desde && fecha <= r.hasta) return r.estado;
+    if (fecha >= r.desde && fecha <= r.hasta) return r.plazas;
   }
-  return disponibilidad.estadoPorDefecto;
+  return disponibilidad.plazasPorDefecto;
+}
+
+function estadoDe(plazas: Plazas): Estado {
+  if (plazas === "no-disponible") return "no-disponible";
+  if (plazas <= 0) return "completo";
+  return plazas >= PLAZAS_MAXIMAS ? "disponible" : "pocas";
+}
+
+// Texto pequeño de cada día: «3 libres», «2 plazas», «1 plaza», «lleno», «—».
+function textoDe(plazas: Plazas, estado: Estado) {
+  if (typeof plazas === "number" && plazas > 0) {
+    return plazas >= PLAZAS_MAXIMAS ? `${plazas} libres` : `${plazas} ${plazas === 1 ? "plaza" : "plazas"}`;
+  }
+  return estilos[estado].texto;
 }
 
 function fechaLarga(iso: string) {
@@ -66,19 +83,21 @@ function Mes({ anio, mes, hoyClave }: { anio: number; mes: number; hoyClave: str
           const dia = i + 1;
           const fecha = clave(anio, mes, dia);
           const pasado = hoyClave !== "" && fecha < hoyClave;
-          const estado = estadoDe(fecha);
+          const plazas = plazasDe(fecha);
+          const estado = estadoDe(plazas);
           const e = estilos[pasado ? "pasado" : estado];
+          const texto = pasado ? "" : textoDe(plazas, estado);
           const finde = (huecos + i) % 7 >= 5;
           const esHoy = fecha === hoyClave;
           const reservable = !pasado && (estado === "disponible" || estado === "pocas");
           const clases = `flex aspect-square flex-col items-center justify-center rounded-lg border text-sm ${e.celda} ${
             finde ? "font-semibold" : ""
           } ${esHoy ? "ring-2 ring-sky-500 ring-offset-1" : ""}`;
-          const etiqueta = `${fechaLarga(fecha)}: ${pasado ? "día pasado" : e.texto}`;
+          const etiqueta = `${fechaLarga(fecha)}: ${pasado ? "día pasado" : texto}`;
           const contenido = (
             <>
               <span>{dia}</span>
-              {e.texto && <span className="text-[10px] leading-none opacity-80">{e.texto}</span>}
+              {texto && <span className="text-[10px] leading-none opacity-80">{texto}</span>}
             </>
           );
 
@@ -86,7 +105,7 @@ function Mes({ anio, mes, hoyClave }: { anio: number; mes: number; hoyClave: str
             <a
               key={fecha}
               href={`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
-                `Hola, ¿tienes disponible el ${fechaLarga(fecha)} para cuidar a mi mascota?`,
+                `Hola, ¿tienes plaza en tu piso para mi perro a partir del ${fechaLarga(fecha)}?`,
               )}`}
               target="_blank"
               rel="noopener"
@@ -145,7 +164,7 @@ export default function CalendarioDisponibilidad() {
         >
           ‹
         </button>
-        <span className="text-sm text-gray-500">Toca un día libre para reservar</span>
+        <span className="text-sm text-gray-500">Plazas por noche en mi piso</span>
         <button
           type="button"
           onClick={() => setDesplazamiento((d) => Math.min(MESES_ADELANTE, d + 1))}
@@ -173,7 +192,9 @@ export default function CalendarioDisponibilidad() {
         ))}
       </div>
 
-      <p className="mt-4 text-sm text-gray-600">Pulsa un día libre para consultarlo por WhatsApp.</p>
+      <p className="mt-4 text-sm text-gray-600">
+        Como máximo {PLAZAS_MAXIMAS} perros a la vez. Pulsa un día con plaza para consultarlo por WhatsApp.
+      </p>
       <p className="mt-1 text-xs text-gray-400">
         Actualizado el {fechaLarga(disponibilidad.actualizado)}
       </p>

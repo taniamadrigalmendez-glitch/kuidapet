@@ -2,7 +2,6 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import MedicacionInfo, { MED_RESUMEN } from "./MedicacionInfo";
 import ComoReservar from "./ComoReservar";
-import CalendarioDisponibilidad from "./CalendarioDisponibilidad";
 import QueIncluye from "./QueIncluye";
 import ResenaGoogle from "./ResenaGoogle";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "./faqsComunes";
@@ -131,8 +130,18 @@ export default function GatosPuebloPage({
 
       <section className="my-10 rounded-2xl border border-green-200 bg-green-50 p-6">
         <h2 className="text-2xl font-semibold mb-2">Disponibilidad</h2>
-        <p className="mb-6 text-gray-600">Calendario orientativo. Para confirmar tus fechas, escríbenos por WhatsApp.</p>
-        <CalendarioDisponibilidad />
+        <p className="text-gray-700">
+          Para las visitas a domicilio casi siempre hay hueco.{" "}
+          <a
+            href={"https://wa.me/34654533971?text=" + encodeURIComponent("Hola, ¿tenéis disponibilidad para cuidar a mi gato en estas fechas?")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-green-700 underline"
+          >
+            Escríbenos tus fechas por WhatsApp
+          </a>{" "}
+          y te confirmamos en menos de 1 hora (de 8:00 a 20:00).
+        </p>
       </section>
 
       <ComoReservar mascota="tu gato" zona={reservar.zona} intro={reservar.intro} plural={plural} />

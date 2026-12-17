@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import BanderaUK from "../components/BanderaUK";
 import ResenasGoogle from "../components/ResenasGoogle";
+import CalendarioDisponibilidad from "../components/CalendarioDisponibilidad";
 import { faqVeterinario, faqAntelacion } from "../components/faqsComunes";
 import { NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO, SENAL } from "../components/pagos";
 
@@ -329,8 +330,19 @@ export default function Page() {
         </div>
       </section>
 
+      {/* PLAZAS LIBRES */}
+      <section id="plazas" className="p3-seccion">
+        <div className="p2-wrap">
+          <div className="p3-cabeza">
+            <h2>Plazas libres</h2>
+            <p className="p2-sub">Cuántos perros más caben cada noche. Para confirmar tus fechas, escríbeme por WhatsApp.</p>
+          </div>
+          <CalendarioDisponibilidad />
+        </div>
+      </section>
+
       {/* TARIFAS */}
-      <section id="tarifas" className="p3-seccion">
+      <section id="tarifas" className="p3-seccion p2-superficie">
         <div className="p2-wrap">
           <div className="p3-cabeza">
             <h2>Tarifas</h2>
@@ -369,7 +381,7 @@ export default function Page() {
       </section>
 
       {/* PREGUNTAS */}
-      <section className="p3-seccion p2-superficie">
+      <section className="p3-seccion">
         <div className="p2-wrap p2-split p2-split--arriba">
           <div className="p2-col">
             <h2>Preguntas frecuentes</h2>
