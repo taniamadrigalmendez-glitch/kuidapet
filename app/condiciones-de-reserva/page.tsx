@@ -4,7 +4,7 @@ import { SENAL, PREVISITA } from "../components/pagos";
 
 const url = "https://kuidapet.es/condiciones-de-reserva";
 const title = "Reservas, pago y política de cancelación | KuidaPet";
-const description = `Cómo reservar el cuidado de tu mascota con KuidaPet: señal de ${SENAL} € que se descuenta del total, el resto en la pre-visita y cancelación con reembolso.`;
+const description = `Cómo reservar con KuidaPet visitas a domicilio o el alojamiento de tu perro: señal de ${SENAL} € que se descuenta del total, pagos y política de cancelación.`;
 
 export const metadata: Metadata = {
   title,
@@ -23,10 +23,11 @@ export default function Page() {
       <h1>Reservas, pago y política de cancelación</h1>
       <p>
         Aquí tienes cómo reservar, cuándo se paga cada cosa y qué pasa si tus planes cambian, para
-        que lo sepas todo antes de empezar.
+        que lo sepas todo antes de empezar. Las visitas a domicilio y el{" "}
+        <a href="#alojamiento">alojamiento de perros en mi piso</a> tienen condiciones distintas.
       </p>
 
-      <h2>Cómo reservar</h2>
+      <h2>Visitas a domicilio: cómo reservar</h2>
       <ol>
         <li>
           <strong>Escríbeme por WhatsApp</strong> con las fechas, tu pueblo o barrio y los datos de
@@ -47,7 +48,7 @@ export default function Page() {
         </li>
       </ol>
 
-      <h2>Cómo se paga</h2>
+      <h2>Visitas a domicilio: cómo se paga</h2>
       <div style={{ overflowX: "auto" }}>
         <table style={{ borderCollapse: "collapse", width: "100%" }}>
           <thead>
@@ -83,7 +84,7 @@ export default function Page() {
         <strong>efectivo</strong>. El servicio queda siempre pagado antes de la primera visita.
       </p>
 
-      <h2>Política de cancelación</h2>
+      <h2>Visitas a domicilio: política de cancelación</h2>
       <p>
         Si tus planes cambian, se te devuelve una parte de lo que hayas pagado del servicio según
         cuándo avises. Los plazos se cuentan desde el inicio del servicio.
@@ -135,6 +136,73 @@ export default function Page() {
         Para cancelar, avísame por WhatsApp. Si somos nosotras quienes tenemos que cancelar por causa
         de fuerza mayor, te devolvemos todo lo que hayas pagado.
       </p>
+
+      <h2 id="alojamiento">Alojamiento de perros en mi piso de Alginet</h2>
+      <p>
+        Si tu perro se queda en mi piso, las condiciones son estas. Las tarifas están en la página
+        del <Link href="/alojamiento-perros-alginet">alojamiento para perros sin jaulas en Alginet</Link>.
+      </p>
+
+      <h3>Reserva y pago</h3>
+      <ol>
+        <li>
+          <strong>Escríbeme por WhatsApp</strong> con las fechas y los datos de tu perro.
+        </li>
+        <li>
+          <strong>Visita previa gratis</strong> antes de la primera estancia: venís al piso, conozco a
+          tu perro y vemos que está a gusto.
+        </li>
+        <li>
+          <strong>Reserva con una señal de {SENAL} €</strong> por Bizum. Tus fechas quedan
+          bloqueadas y la señal se descuenta del total.
+        </li>
+        <li>
+          <strong>El resto se paga el día que dejas a tu perro</strong>, por Bizum, transferencia o
+          en efectivo.
+        </li>
+      </ol>
+
+      <h3>Cancelación del alojamiento</h3>
+      <p>Los plazos se cuentan desde el día de llegada de tu perro.</p>
+      <div style={{ overflowX: "auto" }}>
+        <table style={{ borderCollapse: "collapse", width: "100%" }}>
+          <thead>
+            <tr>
+              <th style={celda}>Cuándo avisas</th>
+              <th style={celda}>Reembolso de lo pagado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style={celda}>Con 7 días o más de antelación</td>
+              <td style={celda}><strong>100 %</strong> (señal incluida)</td>
+            </tr>
+            <tr>
+              <td style={celda}>Entre 6 y 4 días antes</td>
+              <td style={celda}><strong>50 %</strong></td>
+            </tr>
+            <tr>
+              <td style={celda}>Con 3 días o menos</td>
+              <td style={celda}><strong>Sin reembolso</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Si recoges a tu perro antes de lo previsto, las noches reservadas no se devuelven. Si soy yo
+        quien tiene que cancelar por causa de fuerza mayor, te devuelvo todo lo que hayas pagado.
+      </p>
+
+      <h3>Requisitos y condiciones básicas</h3>
+      <ul>
+        <li>Vacunas, desparasitación interna y antiparasitario externo (pulgas y garrapatas) al día, con la cartilla.</li>
+        <li>Si toma medicación o necesita curas, la pauta de su veterinario por escrito. Sigo la pauta y no hago tratamientos veterinarios.</li>
+        <li>Me cuentas con sinceridad su salud y su carácter: miedos, enfermedades, si ha mordido o si no se lleva bien con otros perros. Así puedo cuidarlo bien y decidir si se queda en exclusiva.</li>
+        <li>Las hembras en celo solo pueden quedarse en exclusiva, sin otros perros en el piso.</li>
+        <li>Traes su comida, su correa y, si quieres, su cama o una manta con su olor.</li>
+        <li>La entrega y la recogida se hacen a la hora que acordemos, y necesito un teléfono de contacto disponible durante la estancia.</li>
+        <li>Si se pone malo, te aviso enseguida y lo llevo a su veterinario o al más cercano. Los gastos veterinarios corren por cuenta del dueño.</li>
+      </ul>
 
       <h2>Tarifa única</h2>
       <p>

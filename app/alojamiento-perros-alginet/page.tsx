@@ -81,8 +81,8 @@ const especiales = [
 ];
 
 const pasos = [
-  { t: "Visita previa", d: "Venís al piso, conozco a tu perro y vemos que está a gusto." },
-  { t: "Reserva", d: `Con una señal de ${SENAL} € por Bizum que se descuenta del total.` },
+  { t: "Visita previa gratis", d: "Venís al piso, conozco a tu perro y vemos que está a gusto." },
+  { t: "Reserva", d: `Con una señal de ${SENAL} € por Bizum que se descuenta del total. El resto, al dejar a tu perro.` },
   { t: "Durante la estancia", d: "Mantengo sus horarios de comida y medicación, sale tranquilo varias veces al día y te mando fotos, vídeos e informe cada día." },
   { t: "Recogida", d: "Te cuento cómo ha comido, dormido y cómo se ha encontrado." },
 ];
@@ -126,7 +126,11 @@ const faqs = [
   },
   {
     q: "¿Cómo reservo?",
-    a: `Me escribes por WhatsApp con las fechas. Si hay plaza, quedamos para la visita previa y, si tu perro está a gusto, reservas con una señal de ${SENAL} € por Bizum que se descuenta del total.`,
+    a: `Me escribes por WhatsApp con las fechas. Si hay plaza, quedamos para la visita previa, que es gratis, y, si tu perro está a gusto, reservas con una señal de ${SENAL} € por Bizum que se descuenta del total. El resto lo pagas el día que dejas a tu perro.`,
+  },
+  {
+    q: "¿Y si tengo que cancelar?",
+    a: "Si cancelas con 7 días o más de antelación te devuelvo el 100 % de lo pagado, señal incluida. Entre 6 y 4 días antes, el 50 %. Con 3 días o menos, no hay reembolso. Tienes todos los detalles en las condiciones de reserva.",
   },
   {
     q: "¿Dónde está el piso?",
@@ -374,8 +378,11 @@ export default function Page() {
             <ul className="p2-lista-info">
               <li>Vacunas y desparasitación al día (cartilla).</li>
               <li>Pauta del veterinario por escrito si toma medicación o necesita curas.</li>
-              <li>Visita previa antes de la primera estancia.</li>
+              <li>Visita previa gratis antes de la primera estancia.</li>
             </ul>
+            <p>
+              <Link href="/condiciones-de-reserva#alojamiento">Condiciones del alojamiento y cancelación</Link>
+            </p>
           </div>
         </div>
       </section>
