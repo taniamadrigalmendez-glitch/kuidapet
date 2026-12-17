@@ -7,14 +7,14 @@ import { faqVeterinario, faqAntelacion } from "../components/faqsComunes";
 import { NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO, SENAL } from "../components/pagos";
 
 const url = "https://kuidapet.es/alojamiento-perros-alginet";
-const title = "Alojamiento para perros sin jaulas en Alginet: perros mayores, enfermos o con ansiedad | KuidaPet";
-const description = `Tu perro se queda en mi piso de Alginet: sin jaulas, climatizado, sin niños ni fumadores y con un máximo de ${PLAZAS_ALOJAMIENTO} perros. Ideal para perros mayores, enfermos o con ansiedad. ${NOCHE} € la noche.`;
+const title = "Alojamiento para perros sin jaulas en Alginet | KuidaPet";
+const description = `Tu perro se queda en un piso tranquilo de Alginet, sin jaulas y con ${PLAZAS_ALOJAMIENTO} perros como máximo. Para perros mayores, sensibles, pequeños o con ansiedad. ${NOCHE} €/noche.`;
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { es: url, en: "https://kuidapet.es/en/dog-boarding-alginet" } },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/fotos/piso/pastor-sofa.jpg"] },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: [{ url: "/fotos/piso/tres-perros.jpg", width: 1600, height: 900 }] },
 };
 
 const WHATSAPP =

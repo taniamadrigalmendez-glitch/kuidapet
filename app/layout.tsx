@@ -20,10 +20,10 @@ export const metadata: Metadata = {
   },
 
   title:
-    "Cuidador de gatos y mascotas en Valencia y Ribera Alta | KuidaPet",
+    "Cuidador de mascotas en Alginet y Ribera Alta | KuidaPet",
 
   description:
-    "Cuidado de gatos, perros y pequeñas mascotas a domicilio en Alginet, Benifaió y la Ribera Alta, y de gatos en Valencia capital. Medicación, fotos e informe.",
+    "Visitas a gatos, perros y pequeñas mascotas en Alginet, Benifaió y la Ribera Alta, alojamiento de perros sin jaulas en Alginet y gatos en Valencia capital.",
 
   keywords: [
     "cuidado de mascotas",
@@ -47,14 +47,14 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "Cuidador de gatos y mascotas en Valencia y Ribera Alta | KuidaPet",
+      "Cuidador de mascotas en Alginet y Ribera Alta | KuidaPet",
 
     description:
-      "Visitas a domicilio para gatos, perros y pequeñas mascotas. Medicación, fotos, vídeos, informes y riego de plantas incluido.",
+      "Visitas a domicilio en la Ribera Alta, alojamiento de perros sin jaulas en Alginet y gatos en Valencia capital. Fotos, vídeos e informe en cada servicio.",
 
     siteName: "KuidaPet",
 
-    images: ["/logo-kuidapet.png"],
+    images: [{ url: "/fotos/piso/tres-perros.jpg", width: 1600, height: 900, alt: "Tres perros pequeños juntos en el salón del piso" }],
 
     locale: "es_ES",
 

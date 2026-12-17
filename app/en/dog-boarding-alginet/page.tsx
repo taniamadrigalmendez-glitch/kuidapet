@@ -5,14 +5,14 @@ import { NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO, SENAL } from 
 // Versión en inglés de /alojamiento-perros-alginet. Fotos reales del piso, con permiso de los dueños.
 
 const url = "https://kuidapet.es/en/dog-boarding-alginet";
-const title = "Cage-Free Dog Boarding in Alginet (Valencia) | Senior, Sick or Anxious Dogs | KuidaPet";
+const title = "Cage-Free Dog Boarding in Alginet, Valencia | KuidaPet";
 const description = `Your dog stays in my flat in Alginet: no cages, heated and air-conditioned, no children or smokers, never more than ${PLAZAS_ALOJAMIENTO} dogs. English spoken. €${NOCHE} per night.`;
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { es: "https://kuidapet.es/alojamiento-perros-alginet", en: url } },
-  openGraph: { title, description, url, type: "website", locale: "en_GB", siteName: "KuidaPet", images: ["/fotos/piso/pastor-sofa.jpg"] },
+  openGraph: { title, description, url, type: "website", locale: "en_GB", siteName: "KuidaPet", images: [{ url: "/fotos/piso/tres-perros.jpg", width: 1600, height: 900 }] },
 };
 
 const WHATSAPP =

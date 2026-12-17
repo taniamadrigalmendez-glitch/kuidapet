@@ -7,15 +7,15 @@ import { resenas } from "../components/resenas";
 // Las fotos de IA de public/fotos/portada solo se usan en las dos portadas.
 
 const url = "https://kuidapet.es/en";
-const title = "Pet Sitter in Valencia and Alginet | Dog Boarding and Cat Sitting | KuidaPet";
+const title = "English-Speaking Pet Sitter in Alginet and Valencia | KuidaPet";
 const description =
-  "English-speaking pet sitter in Valencia and the Ribera Alta. Cage-free dog boarding in my flat in Alginet and home visits for cats, dogs and small pets. Photos and daily reports.";
+  "Cage-free dog boarding in my flat in Alginet, pet home visits in the Ribera Alta and cat sitting in Valencia city. English spoken, daily photos and reports.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { es: "https://kuidapet.es/", en: url } },
-  openGraph: { title, description, url, type: "website", locale: "en_GB", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
+  openGraph: { title, description, url, type: "website", locale: "en_GB", siteName: "KuidaPet", images: [{ url: "/fotos/piso/tres-perros.jpg", width: 1600, height: 900 }] },
 };
 
 const WHATSAPP =

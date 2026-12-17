@@ -41,7 +41,7 @@ const schema = {
   image: "https://kuidapet.es/logo-kuidapet.png",
   telephone: "+34654533971",
   email: "kuidapetvalencia@gmail.com",
-  priceRange: "13 € - 90 €",
+  priceRange: "24 € - 90 €",
   currenciesAccepted: "EUR",
   knowsLanguage: ["es", "en"],
   // Perfiles en redes sociales. Si cambia algún usuario, actualízalo aquí.

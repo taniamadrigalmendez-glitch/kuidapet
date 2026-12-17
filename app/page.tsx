@@ -298,7 +298,7 @@ export default function Home() {
       <section id="inicio" className="p3-hero">
         <div className="p2-wrap p3-hero__rejilla">
           <div className="p3-hero__texto">
-            <h1 className="p3-h1">Cuidador de gatos y mascotas a domicilio en Valencia, Alginet, Benifaió y la Ribera Alta</h1>
+            <h1 className="p3-h1">Cuidado de mascotas en la Ribera Alta, alojamiento de perros en Alginet y gatos en Valencia</h1>
             <p className="p3-titular">
               Cuidado de mascotas con la opción que <span>mejor se adapta a vosotros</span>
             </p>

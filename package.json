@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/resenas-google.mjs && next dev",
-    "build": "node scripts/resenas-google.mjs && next build",
+    "build": "node scripts/resenas-google.mjs && next build && node scripts/idioma-en.mjs",
     "start": "next start",
     "lint": "eslint",
     "indexnow": "node scripts/indexnow.mjs",

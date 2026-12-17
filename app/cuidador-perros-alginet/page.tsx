@@ -5,15 +5,15 @@ import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../
 import MedicacionInfo from "../components/MedicacionInfo";
 
 const url = "https://kuidapet.es/cuidador-perros-alginet";
-const title = "Cuidado de perros a domicilio en Alginet: visitas y estancia sin jaulas | KuidaPet";
+const title = "Cuidador de perros a domicilio en Alginet | KuidaPet";
 const description =
-  "Cuidado de perros a domicilio en Alginet: visitas desde 25 € y estancia sin jaulas en mi piso desde 24 € la noche. Fotos e informe en cada servicio. Pide presupuesto.";
+  "Visito a tu perro en su casa de Alginet: comida, salidas para sus necesidades, compañía y medicación, con fotos e informe en cada visita. Desde 25 €.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
-  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: ["/logo-kuidapet.png"] },
+  openGraph: { title, description, url, type: "website", locale: "es_ES", siteName: "KuidaPet", images: [{ url: "/fotos/piso/tres-perros.jpg", width: 1600, height: 900 }] },
 };
 
 const faqs = [
@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "¿Tenéis residencia o guardería para perros en Alginet?",
-    a: "Residencia no, pero tu perro puede quedarse en mi piso de Alginet: sin jaulas, climatizado, como máximo 3 perros y con cuidado especial para perros mayores, enfermos o con ansiedad. Si prefieres que se quede en su propia casa, voy a verlo, le doy de comer, lo saco a pasear y le hago compañía.",
+    a: "Residencia no, pero tu perro puede quedarse en mi piso de Alginet: sin jaulas, climatizado, como máximo 3 perros y con cuidado especial para perros mayores, sensibles, con ansiedad o con medicación. Si prefieres que se quede en su propia casa, voy a verlo, le doy de comer, lo saco a pasear y le hago compañía.",
   },
   {
     q: "Trabajo todo el día. ¿Puedes venir a mediodía a sacar a mi perro?",
@@ -66,7 +66,7 @@ export default function Page() {
     <main style={{ maxWidth: 800, margin: "0 auto", padding: "40px 20px", lineHeight: 1.7 }}>
       <p><Link href="/">← Volver a KuidaPet</Link></p>
 
-      <h1>Cuidado de perros a domicilio en Alginet</h1>
+      <h1>Cuidador de perros a domicilio en Alginet</h1>
       <ResenasGoogle className="mb-4" />
       <p>
         Tu perro no tiene por qué pasar tus días fuera en una residencia. En KuidaPet voy a tu casa en
@@ -74,18 +74,15 @@ export default function Page() {
         rutina. Tú recibes fotos, vídeos e informe después de cada visita, estés donde estés.
       </p>
 
-      <h2>Todo el cuidado de tu perro en Alginet</h2>
-      <ul>
-        <li>
-          <strong>Visitas a domicilio (desde 25 €):</strong> cuando te vas de viaje, de fin de semana o
-          pasas el día fuera. Comida, agua, salida para sus necesidades, compañía y medicación.
-        </li>
-        <li>
-          <strong>Estancia en mi piso (desde 24 € la noche):</strong> sin jaulas, climatizado y con un
-          máximo de 3 perros. Más información en la{" "}
-          <Link href="/alojamiento-perros-alginet">estancia de perros sin jaulas en Alginet</Link>.
-        </li>
-      </ul>
+      <h2>Visitas a tu perro en su casa de Alginet</h2>
+      <p>
+        <strong>Desde 25 € la visita:</strong> cuando te vas de viaje, de fin de semana o pasas el día
+        fuera. Comida, agua, salida para sus necesidades, compañía y medicación.
+      </p>
+      <p>
+        ¿Prefieres que no se quede solo en casa? Mira el{" "}
+        <Link href="/alojamiento-perros-alginet">alojamiento para perros sin jaulas en mi piso de Alginet</Link>.
+      </p>
 
       <h2>Si trabajas todo el día</h2>
       <p>
@@ -146,13 +143,6 @@ export default function Page() {
         Mira también la <Link href="/alojamiento-perros-alginet">estancia de perros en mi piso</Link> y
         el <Link href="/cuidador-mascotas-alginet">cuidado de mascotas a domicilio en Alginet</Link>.
         Si vives en Benifaió, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link>.
-      </p>
-
-      <h2>¿Y si tu perro se queda en mi piso?</h2>
-      <p>
-        También puedo alojar a tu perro en mi piso de Alginet: sin jaulas, climatizado y con un máximo de 3 perros.
-        Es ideal para perros mayores, enfermos, con ansiedad o que no se llevan bien con otros. Mira el{" "}
-        <Link href="/alojamiento-perros-alginet">alojamiento para perros en Alginet</Link>.
       </p>
 
       <MedicacionInfo animal="tu perro" />
