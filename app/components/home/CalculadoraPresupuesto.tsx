@@ -5,31 +5,37 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { SENAL, PREVISITA } from "../pagos";
+import { SENAL, PREVISITA, NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO } from "../pagos";
 import { pueblosRibera } from "../pueblosRibera";
-import { RUTA_MANADA } from "../PaseoManada";
 
 const PRECIOS = {
   gatos: { estandar: 24, ampliada: 35, medicacion: 38, compania: 90, incluidas: 3, extra: 3 },
   perros: { estandar: 25, ampliada: 36, medicacion: 38, compania: 90, incluidas: 1, extra: 8 },
-  paseo: { 30: { base: 13, extra: 9 }, 60: { base: 22, extra: 15 } },
+  estancia: { normal: NOCHE, especial: NOCHE_ESPECIAL, exclusiva: DIA_EXCLUSIVA },
   medCompleja: 3,
 };
 
-type Zona = { id: string; nombre: string; sup: number; perros: boolean; paseos: boolean };
+type Zona = { id: string; nombre: string; sup: number; perros: boolean };
 
 const ZONAS: Zona[] = [
-  { id: "alginet", nombre: "Alginet", sup: 0, perros: true, paseos: true },
-  { id: "benifaio", nombre: "Benifaió", sup: 0, perros: true, paseos: true },
-  { id: "valencia", nombre: "Valencia capital (solo gatos)", sup: 0, perros: false, paseos: false },
-  ...pueblosRibera.map((p) => ({ id: p.slug, nombre: p.nombre, sup: p.sup, perros: true, paseos: false })),
+  { id: "alginet", nombre: "Alginet", sup: 0, perros: true },
+  { id: "benifaio", nombre: "Benifaió", sup: 0, perros: true },
+  { id: "valencia", nombre: "Valencia capital (gatos a domicilio)", sup: 0, perros: false },
+  ...pueblosRibera.map((p) => ({ id: p.slug, nombre: p.nombre, sup: p.sup, perros: true })),
 ];
 
-type Servicio = "gatos" | "perros" | "paseo";
+type Servicio = "gatos" | "perros" | "estancia";
+type TipoEstancia = "normal" | "especial" | "exclusiva";
+
+const TIPOS_ESTANCIA: { id: TipoEstancia; nombre: string }[] = [
+  { id: "normal", nombre: `Estancia normal (${NOCHE} € la noche)` },
+  { id: "especial", nombre: `Necesidades especiales (${NOCHE_ESPECIAL} € la noche)` },
+  { id: "exclusiva", nombre: `En exclusiva, sin otros perros (${DIA_EXCLUSIVA} € el día)` },
+];
 type Tipo = "estandar" | "ampliada" | "medicacion" | "compania";
 
 const TIPOS: { id: Tipo; nombre: string }[] = [
-  { id: "estandar", nombre: "Visita estándar (45-60 min)" },
+  { id: "estandar", nombre: "Visita estándar (50 min)" },
   { id: "ampliada", nombre: "Visita ampliada (75-90 min)" },
   { id: "medicacion", nombre: "Plan medicación (2 visitas de 30 min al día)" },
   { id: "compania", nombre: "Compañía prolongada (4 horas)" },
@@ -85,25 +91,24 @@ export default function CalculadoraPresupuesto() {
   const [mascotas, setMascotas] = useState(1);
   const [medCompleja, setMedCompleja] = useState(false);
   const [primeraVez, setPrimeraVez] = useState(true);
-  const [duracion, setDuracion] = useState<"30" | "60">("30");
+  const [tipoEstancia, setTipoEstancia] = useState<TipoEstancia>("normal");
 
   const zona = ZONAS.find((z) => z.id === zonaId) ?? ZONAS[0];
-  // Si la zona no admite el servicio elegido, se pasa a gatos.
-  const servicio: Servicio =
-    (servicioElegido === "perros" && !zona.perros) || (servicioElegido === "paseo" && !zona.paseos) ? "gatos" : servicioElegido;
+  // Las visitas a perros no llegan a Valencia capital; la estancia es en mi piso, para cualquier zona.
+  const servicio: Servicio = servicioElegido === "perros" && !zona.perros ? "gatos" : servicioElegido;
 
-  const maxMascotas = servicio === "gatos" ? 8 : servicio === "perros" ? 4 : 3;
+  const maxMascotas = servicio === "gatos" ? 8 : servicio === "perros" ? 4 : tipoEstancia === "exclusiva" ? 1 : PLAZAS_ALOJAMIENTO;
   const mascotasVisibles = Math.min(mascotas, maxMascotas);
 
   const r = useMemo(() => {
     const lineas: { texto: string; importe: number }[] = [];
-    let unidades = 0; // visitas o paseos
+    let unidades = 0; // visitas o noches
 
-    if (servicio === "paseo") {
-      const p = PRECIOS.paseo[duracion];
-      const precio = p.base + (mascotasVisibles - 1) * p.extra;
+    if (servicio === "estancia") {
+      const precio = PRECIOS.estancia[tipoEstancia];
+      const unidad = tipoEstancia === "exclusiva" ? "día" : "noche";
       unidades = dias;
-      lineas.push({ texto: `${dias} paseo${dias > 1 ? "s" : ""} de ${duracion} min con ${mascotasVisibles} perro${mascotasVisibles > 1 ? "s" : ""} (${euros(precio)} cada uno)`, importe: precio * dias });
+      lineas.push({ texto: `${dias} ${unidad}${dias > 1 ? "s" : ""} × ${mascotasVisibles} perro${mascotasVisibles > 1 ? "s" : ""} (${euros(precio)} cada ${unidad})`, importe: precio * dias * mascotasVisibles });
     } else {
       const t = PRECIOS[servicio];
       const porDia = tipo === "medicacion" ? 2 : tipo === "compania" ? 1 : visitasDia;
@@ -124,20 +129,20 @@ export default function CalculadoraPresupuesto() {
       }
     }
 
-    if (zona.sup > 0) {
+    if (zona.sup > 0 && servicio !== "estancia") {
       lineas.push({ texto: `Desplazamiento a ${zona.nombre}: +${euros(zona.sup)} por visita`, importe: zona.sup * unidades });
     }
-    if (primeraVez) {
+    if (primeraVez && servicio !== "estancia") {
       lineas.push({ texto: "Pre-visita y entrega de llaves (solo la primera vez)", importe: PREVISITA });
     }
     const total = lineas.reduce((s, l) => s + l.importe, 0);
     return { lineas, total, unidades };
-  }, [servicio, tipo, dias, visitasDia, mascotasVisibles, medCompleja, primeraVez, duracion, zona]);
+  }, [servicio, tipo, tipoEstancia, dias, visitasDia, mascotasVisibles, medCompleja, primeraVez, zona]);
 
   const resumen = [
     `Zona: ${zona.nombre}`,
-    servicio === "paseo"
-      ? `Servicio: ${dias} paseos de ${duracion} min, ${mascotasVisibles} perro(s)`
+    servicio === "estancia"
+      ? `Servicio: estancia en tu piso, ${TIPOS_ESTANCIA.find((x) => x.id === tipoEstancia)!.nombre}, ${dias} noche(s), ${mascotasVisibles} perro(s)`
       : `Servicio: ${servicio === "gatos" ? "gatos y pequeñas mascotas" : "perros"}, ${TIPOS.find((x) => x.id === tipo)!.nombre}, ${dias} día(s)` +
         (tipo === "estandar" || tipo === "ampliada" ? `, ${visitasDia} visita(s) al día` : "") +
         `, ${mascotasVisibles} mascota(s)` + (medCompleja && tipo !== "medicacion" ? ", medicación compleja" : ""),
@@ -171,16 +176,16 @@ export default function CalculadoraPresupuesto() {
           opciones={[
             { id: "gatos", nombre: "Gatos y pequeñas mascotas" },
             { id: "perros", nombre: "Visitas a perros", deshabilitada: !zona.perros },
-            { id: "paseo", nombre: "Paseos", deshabilitada: !zona.paseos },
+            { id: "estancia", nombre: "Estancia de perros en mi piso" },
           ]}
         />
-        {!zona.paseos && (
+        {!zona.perros && (
           <p className="-mt-3 text-xs text-gray-500">
-            {zona.perros ? "Los paseos son solo en Alginet y Benifaió." : "En Valencia capital solo cuido gatos."}
+            En Valencia capital las visitas a domicilio son solo para gatos. Tu perro sí puede quedarse en mi piso de Alginet.
           </p>
         )}
 
-        {servicio !== "paseo" ? (
+        {servicio !== "estancia" ? (
           <>
             <Opciones<Tipo> etiqueta="Tipo de visita" valor={tipo} onChange={setTipo} opciones={TIPOS} />
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
@@ -202,21 +207,24 @@ export default function CalculadoraPresupuesto() {
           </>
         ) : (
           <>
-            <Opciones<"30" | "60"> etiqueta="Duración del paseo" valor={duracion} onChange={setDuracion} opciones={[{ id: "30", nombre: "30 minutos" }, { id: "60", nombre: "60 minutos" }]} />
+            <Opciones<TipoEstancia> etiqueta="Tipo de estancia" valor={tipoEstancia} onChange={setTipoEstancia} opciones={TIPOS_ESTANCIA} />
             <div className="grid grid-cols-2 gap-5">
-              <Contador etiqueta="Número de paseos" valor={dias} min={1} max={40} onChange={setDias} />
-              <Contador etiqueta="Perros compatibles" valor={mascotasVisibles} min={1} max={maxMascotas} onChange={setMascotas} />
+              <Contador etiqueta={tipoEstancia === "exclusiva" ? "Días" : "Noches"} valor={dias} min={1} max={60} onChange={setDias} />
+              <Contador etiqueta="Perros" valor={mascotasVisibles} min={1} max={maxMascotas} onChange={setMascotas} />
             </div>
             <p className="text-sm text-gray-600">
-              ¿Paseos todas las semanas? El <Link href={RUTA_MANADA} className="font-semibold text-green-700 hover:underline">paseo en manada</Link> tiene bono de 20 paseos al mes por 150 €.
+              Sin jaulas, climatizado y con un máximo de {PLAZAS_ALOJAMIENTO} perros. Más información en la{" "}
+              <Link href="/alojamiento-perros-alginet" className="font-semibold text-green-700 hover:underline">estancia de perros en mi piso</Link>.
             </p>
           </>
         )}
 
+        {servicio !== "estancia" && (
         <label className="flex items-start gap-3 text-sm">
           <input type="checkbox" checked={primeraVez} onChange={(e) => setPrimeraVez(e.target.checked)} className="mt-1 h-4 w-4 accent-green-600" />
           <span>Es la primera vez que reservo con KuidaPet (incluye la pre-visita y la entrega de llaves).</span>
         </label>
+        )}
 
         {/* En el móvil, el total se ve siempre mientras se rellena el formulario. */}
         <a
@@ -241,7 +249,7 @@ export default function CalculadoraPresupuesto() {
         </ul>
         <p className="mt-4 text-sm text-gray-700">
           {r.unidades >= 3
-            ? `Reservas con una señal de ${SENAL} € por Bizum, que se descuenta del total. El resto se paga en la pre-visita.`
+            ? `Reservas con una señal de ${SENAL} € por Bizum, que se descuenta del total.${servicio === "estancia" ? "" : " El resto se paga en la pre-visita."}`
             : "Para 1 o 2 visitas, el servicio se paga al reservar."}{" "}
           Mismo precio todos los días, también festivos.
         </p>

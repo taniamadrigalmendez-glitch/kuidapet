@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Onest } from "next/font/google";
+import { Onest, Nunito } from "next/font/google";
 import "./globals.css";
 import LocalBusinessSchema from "./components/LocalBusinessSchema";
 import Cabecera from "./components/home/Cabecera";
@@ -8,6 +8,8 @@ import OrigenWhatsApp from "./components/OrigenWhatsApp";
 
 // Letra de la portada nueva (se descarga en la compilación; el navegador no llama a Google).
 const onest = Onest({ subsets: ["latin"], variable: "--font-onest", display: "swap" });
+// Letra redondeada para los títulos.
+const nunito = Nunito({ subsets: ["latin"], weight: ["700", "800"], variable: "--font-redonda", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kuidapet.es"),
@@ -34,8 +36,8 @@ export const metadata: Metadata = {
     "cuidador de mascotas Benifaió",
     "cuidado de mascotas Ribera Alta",
     "administración de medicación mascotas",
-    "paseador de perros Alginet",
-    "paseador de perros Benifaió",
+    "alojamiento perros Alginet",
+    "residencia canina sin jaulas",
     "cuidado de gatos a domicilio Valencia",
   ],
 
@@ -71,7 +73,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={onest.variable}>
+    <html lang="es" className={`${onest.variable} ${nunito.variable}`}>
       <body>
         <Cabecera />
         {children}

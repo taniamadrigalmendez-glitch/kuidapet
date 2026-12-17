@@ -52,9 +52,9 @@ export default function Page() {
           <Link href="/cuidador-mascotas-benifaio" className={enlace}>
             cuidado de mascotas en Benifaió
           </Link>{" "}
-          y los{" "}
-          <Link href="/paseador-perros-benifaio" className={enlace}>
-            paseos para perros en Benifaió
+          y la{" "}
+          <Link href="/alojamiento-perros-alginet" className={enlace}>
+            estancia de perros sin jaulas en Alginet
           </Link>
           . También cuido gatos en{" "}
           <Link href="/cuidador-gatos-alginet" className={enlace}>

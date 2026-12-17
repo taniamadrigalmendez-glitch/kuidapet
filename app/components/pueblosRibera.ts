@@ -34,7 +34,7 @@ export const pueblosRibera: PuebloRibera[] = [
       },
       {
         q: "¿Cuidas también perros en Algemesí?",
-        a: "Sí. En Algemesí cuido gatos, perros y pequeñas mascotas con visitas a domicilio. Los paseos de perros son solo en Alginet y Benifaió.",
+        a: "Sí. En Algemesí cuido gatos, perros y pequeñas mascotas con visitas a domicilio.",
       },
     ],
     vecinos: ["alcudia", "carlet", "almussafes"],

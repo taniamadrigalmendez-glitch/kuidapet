@@ -41,7 +41,7 @@ const servicioLd = {
     "@type": "Offer",
     price: "24",
     priceCurrency: "EUR",
-    description: "Visita de 45 a 60 minutos, hasta 3 gatos, sin suplemento de desplazamiento",
+    description: "Visita de 50 minutos, hasta 3 gatos, sin suplemento de desplazamiento",
   },
 };
 
@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: `¿Cuánto cuesta un cuidador de gatos a domicilio?`,
-    a: `La visita estándar de 45-60 minutos cuesta 24 € e incluye hasta 3 mascotas. La visita ampliada de 75-90 minutos cuesta 35 €. Te confirmo el presupuesto final por WhatsApp.`,
+    a: `La visita estándar de 50 minutos cuesta 24 € e incluye hasta 3 mascotas. La visita ampliada de 75-90 minutos cuesta 35 €. Te confirmo el presupuesto final por WhatsApp.`,
   },
   {
     q: `¿Puedes darle medicación a mi gato?`,
@@ -158,7 +158,7 @@ export default function CuidadorGatosValencia() {
 
       <h2 className="text-2xl font-semibold mb-4">¿Cuánto cuesta un cuidador de gatos en Valencia?</h2>
       <p className="mb-8">
-        La visita estándar de 45 a 60 minutos cuesta 24 € e incluye hasta 3 gatos, medicación sencilla,
+        La visita estándar de 50 minutos cuesta 24 € e incluye hasta 3 gatos, medicación sencilla,
         fotos, vídeos e informe. Dentro de unos 5 km alrededor de la Avenida Pérez Galdós no hay
         suplemento de desplazamiento, y el precio es el mismo todos los días del año, también en
         Navidad, puentes y verano. La pre-visita para conocer a tu gato y recoger las llaves cuesta
@@ -223,7 +223,7 @@ export default function CuidadorGatosValencia() {
 
       <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
-        <li>Visita estándar (45-60 min): 24 €</li>
+        <li>Visita estándar (50 min): 24 €</li>
         <li>Visita ampliada (75-90 min): 35 €</li>
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>

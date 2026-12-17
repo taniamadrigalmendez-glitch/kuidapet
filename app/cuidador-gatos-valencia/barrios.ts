@@ -37,7 +37,7 @@ export const barrios: Barrio[] = [
       },
       {
         q: "¿Cuidas perros en Patraix?",
-        a: "No. En Valencia capital solo cuidamos gatos. Los perros y los paseos los atendemos en Alginet, Benifaió y la Ribera Alta.",
+        a: "No. En Valencia capital solo cuidamos gatos. Los perros los atendemos en Alginet, Benifaió y la Ribera Alta.",
       },
     ],
     cerca: ["extramurs", "olivereta", "jesus", "xirivella"],

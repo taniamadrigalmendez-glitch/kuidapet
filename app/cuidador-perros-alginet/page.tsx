@@ -3,12 +3,11 @@ import Link from "next/link";
 import ResenasGoogle from "../components/ResenasGoogle";
 import { faqVeterinario, faqAntelacion, faqLargaDuracion, faqReserva } from "../components/faqsComunes";
 import MedicacionInfo from "../components/MedicacionInfo";
-import { MANADA, RUTA_MANADA } from "../components/PaseoManada";
 
 const url = "https://kuidapet.es/cuidador-perros-alginet";
-const title = "Cuidado de perros a domicilio en Alginet: visitas y paseos | KuidaPet";
+const title = "Cuidado de perros a domicilio en Alginet: visitas y estancia sin jaulas | KuidaPet";
 const description =
-  "Cuidado de perros a domicilio en Alginet: visitas desde 25 €, paseos desde 13 € y paseo en manada. Tu perro en su casa, con fotos e informe. Pide presupuesto.";
+  "Cuidado de perros a domicilio en Alginet: visitas desde 25 € y estancia sin jaulas en mi piso desde 24 € la noche. Fotos e informe en cada servicio. Pide presupuesto.";
 
 export const metadata: Metadata = {
   title,
@@ -20,7 +19,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "¿Cuánto cuesta cuidar a un perro a domicilio en Alginet?",
-    a: "Una visita estándar de 45-60 minutos para un perro cuesta 25 €, y 33 € para dos perros compatibles. En Alginet el desplazamiento está incluido.",
+    a: "Una visita estándar de 50 minutos para un perro cuesta 25 €, y 33 € para dos perros compatibles. En Alginet el desplazamiento está incluido.",
   },
   {
     q: "¿Tenéis residencia o guardería para perros en Alginet?",
@@ -28,7 +27,7 @@ const faqs = [
   },
   {
     q: "Trabajo todo el día. ¿Puedes venir a mediodía a sacar a mi perro?",
-    a: "Sí. Puedes reservar una visita a mediodía (25 €) o un paseo de 30 o 60 minutos (13 € o 22 €). Si lo necesitas varios días a la semana, el paseo en manada con bono mensual sale a 7,50 € por paseo.",
+    a: "Sí. Puedes reservar una visita a mediodía (25 €): le doy de comer si hace falta, lo saco a hacer sus necesidades y le hago compañía.",
   },
   {
     q: "¿Mi perro estará más tranquilo en casa que en una residencia?",
@@ -82,24 +81,17 @@ export default function Page() {
           pasas el día fuera. Comida, agua, salida para sus necesidades, compañía y medicación.
         </li>
         <li>
-          <strong>Paseos individuales (desde 13 €):</strong> 30 o 60 minutos solo para tu perro, ideal
-          para perros que no se llevan bien con otros o que necesitan su propio ritmo. Más información
-          en <Link href="/paseador-perros-alginet">paseos para perros en Alginet</Link>.
-        </li>
-        <li>
-          <strong>Paseo en manada (bono de 20 paseos al mes por {MANADA.mensual1} €):</strong> 45 minutos
-          con uno o dos perros compatibles por los caminos de la huerta, de lunes a viernes. Más
-          información en el <Link href={RUTA_MANADA}>paseo de perros en grupo</Link>.
+          <strong>Estancia en mi piso (desde 24 € la noche):</strong> sin jaulas, climatizado y con un
+          máximo de 3 perros. Más información en la{" "}
+          <Link href="/alojamiento-perros-alginet">estancia de perros sin jaulas en Alginet</Link>.
         </li>
       </ul>
 
       <h2>Si trabajas todo el día</h2>
       <p>
         Muchas familias de Alginet salen a trabajar por la mañana y no vuelven hasta la tarde. Para un
-        perro son muchas horas sin salir y sin compañía. Una visita o un paseo a mediodía le permite
-        hacer sus necesidades, moverse y volver a casa más tranquilo. Si es algo de todos los días, el
-        paseo en manada con bono mensual es la opción más económica. Te lo explicamos con más detalle en
-        la guía{" "}
+        perro son muchas horas sin salir y sin compañía. Una visita a mediodía le permite hacer sus
+        necesidades, moverse y volver a casa más tranquilo. Te lo explicamos con más detalle en la guía{" "}
         <Link href="/guias/cuantas-horas-puede-estar-solo-un-perro">¿cuántas horas puede estar solo un perro?</Link>.
       </p>
 
@@ -139,26 +131,19 @@ export default function Page() {
       <h2>Tarifas para perros en Alginet</h2>
       <h3>Visitas a domicilio</h3>
       <ul>
-        <li>1 perro (45-60 min): 25 €</li>
-        <li>2 perros compatibles (45-60 min): 33 €</li>
+        <li>1 perro (50 min): 25 €</li>
+        <li>2 perros compatibles (50 min): 33 €</li>
         <li>Visita ampliada (75-90 min): 36 €</li>
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>
         <li>Perro adicional compatible: +8 € por visita</li>
         <li>Pre-visita y entrega de llaves: 15 €</li>
       </ul>
-      <h3>Paseos</h3>
-      <ul>
-        <li>Paseo individual de 30 minutos: 13 € (perro adicional compatible: +9 €)</li>
-        <li>Paseo individual de 60 minutos: 22 € (perro adicional compatible: +15 €)</li>
-        <li>Paseo en manada, bono de 20 paseos al mes: {MANADA.mensual1} € (7,50 € por paseo)</li>
-        <li>Paseo en manada, bono de 10 paseos: {MANADA.bono10_1} €</li>
-      </ul>
       <p>En Alginet el desplazamiento está incluido.</p>
 
       <h2>Otros servicios en Alginet</h2>
       <p>
-        Mira también los <Link href="/paseador-perros-alginet">paseos para perros en Alginet</Link> y
+        Mira también la <Link href="/alojamiento-perros-alginet">estancia de perros en mi piso</Link> y
         el <Link href="/cuidador-mascotas-alginet">cuidado de mascotas a domicilio en Alginet</Link>.
         Si vives en Benifaió, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link>.
       </p>

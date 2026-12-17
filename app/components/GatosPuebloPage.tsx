@@ -43,7 +43,7 @@ export function faqsGatos(
     ...propias,
     {
       q: `¿Cuánto cuesta un cuidador de gatos en ${pueblo}?`,
-      a: `La visita estándar de 45-60 minutos cuesta 24 € e incluye hasta 3 mascotas. La visita ampliada de 75-90 minutos cuesta 35 €. ${desplazamiento} El precio es el mismo todos los días, también fines de semana y festivos.`,
+      a: `La visita estándar de 50 minutos cuesta 24 € e incluye hasta 3 mascotas. La visita ampliada de 75-90 minutos cuesta 35 €. ${desplazamiento} El precio es el mismo todos los días, también fines de semana y festivos.`,
     },
     {
       q: `¿Puedes darle medicación a mi gato?`,
@@ -113,7 +113,7 @@ export default function GatosPuebloPage({
 
       <h2 className="text-2xl font-semibold mb-4">Tarifas para gatos en {pueblo}</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
-        <li>Visita estándar (45-60 min): 24 €</li>
+        <li>Visita estándar (50 min): 24 €</li>
         <li>Visita ampliada (75-90 min): 35 €</li>
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>

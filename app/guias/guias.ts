@@ -400,7 +400,7 @@ export const guias: Guia[] = [
       },
       {
         q: "¿Cuánto cuesta una visita para mi perro?",
-        a: "En Alginet y Benifaió, la visita de 45 a 60 minutos para un perro cuesta 25 € y el paseo de 30 minutos, 13 €, con el desplazamiento incluido.",
+        a: "En Alginet y Benifaió, la visita de 50 minutos para un perro cuesta 25 €, con el desplazamiento incluido.",
       },
     ],
     enlace: {
@@ -451,25 +451,21 @@ export const guias: Guia[] = [
           {
             tipo: "p",
             texto:
-              "Si trabajas muchas horas o te vas unos días, un paseador de perros puede encargarse del paseo de mediodía o de todos los paseos mientras estás fuera, con fotos para que veas cómo va.",
+              "Si trabajas muchas horas, una visita a mediodía le permite salir y estirar las patas. Si te vas unos días, puede quedarse en un piso sin jaulas donde sale varias veces al día, con fotos para que veas cómo va.",
           },
         ],
       },
     ],
     faqs: [
       {
-        q: "¿Cuánto cuesta un paseador de perros?",
-        a: "En Alginet y Benifaió, el paseo de 30 minutos cuesta 13 € y el de 60 minutos, 22 €, para un perro. Cada perro adicional compatible suma 9 € en el paseo de 30 minutos y 15 € en el de 60 minutos.",
-      },
-      {
-        q: "¿Hacéis paseos en Valencia capital?",
-        a: "No. Los paseos de perros son solo en Alginet y Benifaió. En Valencia capital cuidamos solo gatos.",
+        q: "¿Ofrecéis paseos de perros sueltos?",
+        a: "Ahora mismo no. Si te vas de viaje, tu perro puede quedarse en mi piso de Alginet, sin jaulas, donde sale varias veces al día, o puedo visitarlo en su casa en Alginet, Benifaió y la Ribera Alta.",
       },
     ],
     enlace: {
-      href: "/paseador-perros-alginet",
-      texto: "paseador de perros en Alginet",
-      frase: "¿Necesitas ayuda con los paseos? Mira nuestro servicio de",
+      href: "/alojamiento-perros-alginet",
+      texto: "estancia de perros sin jaulas en Alginet",
+      frase: "¿Te vas unos días? Mira la",
     },
   },
   {
@@ -620,7 +616,7 @@ export const guias: Guia[] = [
       },
       {
         q: "¿Cuánto cuesta?",
-        a: "La visita estándar de 45 a 60 minutos cuesta 24 € e incluye hasta 3 mascotas. En Alginet y Benifaió el desplazamiento está incluido.",
+        a: "La visita estándar de 50 minutos cuesta 24 € e incluye hasta 3 mascotas. En Alginet y Benifaió el desplazamiento está incluido.",
       },
     ],
     enlace: {

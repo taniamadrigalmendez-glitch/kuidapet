@@ -1,7 +1,7 @@
 // Bloque que hace visible todo lo que incluye la visita estándar de gatos,
 // para que el precio se compare con lo que se recibe, no solo con la cifra.
 const incluido = [
-  { t: "Visita de 45 a 60 minutos", d: "Tiempo real para comer, limpiar, jugar y mimar, sin prisas." },
+  { t: "Visita de 50 minutos", d: "Tiempo real para comer, limpiar, jugar y mimar, sin prisas." },
   { t: "Hasta 3 gatos sin coste extra", d: "Muchos servicios cobran aparte desde el segundo o el tercero." },
   { t: "Medicación sencilla incluida", d: "Pastilla en la comida, pipeta, jarabe o gotas, sin suplemento." },
   { t: "Fotos, vídeos e informe", d: "En cada visita, para que sepas cómo está sin tener que preguntar." },

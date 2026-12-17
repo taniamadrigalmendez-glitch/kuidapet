@@ -41,7 +41,7 @@ export default function Page() {
       <p>
         Esta web ofrece información sobre los servicios de cuidado de mascotas a domicilio que presto
         bajo la marca KuidaPet: visitas para gatos y pequeñas mascotas, cuidado de perros,
-        administración de medicación y paseos.
+        administración de medicación y estancia de perros en el domicilio de la cuidadora.
       </p>
 
       <h2>3. Condiciones de uso</h2>

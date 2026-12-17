@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta un cuidador de perros en Benifaió?",
-    a: "Una visita estándar de 45-60 minutos para un perro cuesta 25 €. Para dos perros compatibles son 33 €. En Benifaió el desplazamiento está incluido.",
+    a: "Una visita estándar de 50 minutos para un perro cuesta 25 €. Para dos perros compatibles son 33 €. En Benifaió el desplazamiento está incluido.",
   },
   {
     q: "¿Tengo que hacer una pre-visita?",
@@ -84,19 +84,19 @@ export default function Page() {
 
       <h2>Tarifas para perros en Benifaió</h2>
       <ul>
-        <li>1 perro (45-60 min): 25 €</li>
-        <li>2 perros compatibles (45-60 min): 33 €</li>
+        <li>1 perro (50 min): 25 €</li>
+        <li>2 perros compatibles (50 min): 33 €</li>
         <li>Visita ampliada (75-90 min): 36 €</li>
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>
         <li>Perro adicional compatible: +8 € por visita</li>
         <li>Pre-visita y entrega de llaves: 15 €</li>
       </ul>
-      <p>En Benifaió el desplazamiento está incluido. En temporada alta las visitas pueden ajustarse a 30-45 minutos.</p>
+      <p>En Benifaió el desplazamiento está incluido.</p>
 
       <h2>Otros servicios en Benifaió</h2>
       <p>
-        También ofrezco <Link href="/paseador-perros-benifaio">paseos para perros en Benifaió</Link> y
+        También ofrezco la <Link href="/alojamiento-perros-alginet">estancia de perros sin jaulas en mi piso de Alginet</Link> y
         cuidado de <Link href="/cuidador-gatos-benifaio">gatos</Link> y <Link href="/cuidador-mascotas-benifaio">pequeñas mascotas</Link>. Si vives
         en Alginet, mira el <Link href="/cuidador-perros-alginet">cuidado de perros en Alginet</Link>.
       </p>

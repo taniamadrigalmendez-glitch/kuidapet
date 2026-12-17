@@ -1,0 +1,4 @@
+# Redirecciones permanentes (Cloudflare Pages). Los paseos ya no se ofrecen.
+/paseador-perros-alginet /cuidador-perros-alginet 301
+/paseador-perros-benifaio /cuidador-perros-benifaio 301
+/paseo-perros-grupo-alginet-benifaio /alojamiento-perros-alginet 301

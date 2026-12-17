@@ -19,10 +19,9 @@ const paginas: { ruta: string; lastModified: string; priority: number }[] = [
   { ruta: "/alojamiento-perros-alginet", lastModified: "2026-12-17", priority: 0.9 },
   { ruta: "/cuidador-perros-alginet", lastModified: "2026-12-17", priority: 0.8 },
   { ruta: "/cuidador-perros-benifaio", lastModified: "2026-11-29", priority: 0.8 },
-  { ruta: "/paseador-perros-alginet", lastModified: "2026-11-29", priority: 0.8 },
-  { ruta: "/paseador-perros-benifaio", lastModified: "2026-11-29", priority: 0.8 },
-  { ruta: "/paseo-perros-grupo-alginet-benifaio", lastModified: "2026-11-30", priority: 0.9 },
+  { ruta: "/en", lastModified: "2026-12-17", priority: 0.8 },
   { ruta: "/en/cat-sitter-valencia", lastModified: "2026-11-30", priority: 0.8 },
+  { ruta: "/en/dog-boarding-alginet", lastModified: "2026-12-17", priority: 0.8 },
   { ruta: "/condiciones-de-reserva", lastModified: "2026-11-29", priority: 0.5 },
 ];
 

@@ -53,9 +53,9 @@ export default function Page() {
           <Link href="/cuidador-mascotas-alginet" className={enlace}>
             cuidado de mascotas en Alginet
           </Link>{" "}
-          y los{" "}
-          <Link href="/paseador-perros-alginet" className={enlace}>
-            paseos para perros en Alginet
+          y la{" "}
+          <Link href="/alojamiento-perros-alginet" className={enlace}>
+            estancia de perros sin jaulas en Alginet
           </Link>
           . Si vives cerca, también cuido gatos en{" "}
           <Link href="/cuidador-gatos-benifaio" className={enlace}>

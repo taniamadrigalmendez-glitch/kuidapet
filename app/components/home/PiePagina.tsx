@@ -1,14 +1,13 @@
 // Pie de página común a toda la web y botón flotante de WhatsApp.
 
 import Link from "next/link";
-import { RUTA_MANADA } from "../PaseoManada";
 
 const servicios = [
   { href: "/cuidador-gatos-valencia", texto: "Cuidador de gatos en Valencia" },
   { href: "/cuidador-mascotas-alginet", texto: "Cuidado de mascotas en Alginet" },
   { href: "/cuidador-mascotas-benifaio", texto: "Cuidado de mascotas en Benifaió" },
   { href: "/cuidador-mascotas-ribera-alta", texto: "Cuidado de mascotas en la Ribera Alta" },
-  { href: RUTA_MANADA, texto: "Paseo de perros en grupo" },
+  { href: "/alojamiento-perros-alginet", texto: "Estancia de perros sin jaulas" },
   { href: "/guias", texto: "Guías para cuidar a tu mascota" },
 ];
 

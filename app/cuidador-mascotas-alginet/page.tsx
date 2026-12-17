@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta un cuidador de mascotas en Alginet?",
-    a: "Para gatos y pequeñas mascotas, la visita estándar de 45-60 minutos cuesta 24 € e incluye hasta 3 mascotas. Para perros, 25 € por 1 perro y 33 € por 2 perros compatibles. En Alginet el desplazamiento está incluido.",
+    a: "Para gatos y pequeñas mascotas, la visita estándar de 50 minutos cuesta 24 € e incluye hasta 3 mascotas. Para perros, 25 € por 1 perro y 33 € por 2 perros compatibles. En Alginet el desplazamiento está incluido.",
   },
   {
     q: "¿Puedes darle medicación a mi mascota?",
@@ -82,9 +82,9 @@ export default function Page() {
       <h2>Servicios para perros</h2>
       <p>
         Visitas a domicilio con comida, agua, compañía, salida corta para necesidades y medicación
-        cuando haga falta. También tengo paseos disponibles en Alginet. Mira el detalle en
-        <Link href="/cuidador-perros-alginet"> cuidado de perros en Alginet</Link> y en
-        <Link href="/paseador-perros-alginet"> paseos para perros en Alginet</Link>.
+        cuando haga falta. Y si te vas de viaje, tu perro puede quedarse en mi piso, sin jaulas. Mira
+        el detalle en <Link href="/cuidador-perros-alginet">cuidado de perros en Alginet</Link> y en la{" "}
+        <Link href="/alojamiento-perros-alginet">estancia de perros en mi piso</Link>.
       </p>
 
       <h2>Pequeñas mascotas</h2>
@@ -107,7 +107,7 @@ export default function Page() {
       <h2>Tarifas en Alginet</h2>
       <h3>Gatos y pequeñas mascotas</h3>
       <ul>
-        <li>Visita estándar (45-60 min): 24 €</li>
+        <li>Visita estándar (50 min): 24 €</li>
         <li>Visita ampliada (75-90 min): 35 €</li>
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>
@@ -115,19 +115,13 @@ export default function Page() {
       </ul>
       <h3>Perros</h3>
       <ul>
-        <li>1 perro (45-60 min): 25 €</li>
-        <li>2 perros compatibles (45-60 min): 33 €</li>
+        <li>1 perro (50 min): 25 €</li>
+        <li>2 perros compatibles (50 min): 33 €</li>
         <li>Visita ampliada (75-90 min): 36 €</li>
         <li>Perro adicional compatible: +8 € por visita</li>
       </ul>
-      <h3>Paseos</h3>
-      <ul>
-        <li>30 minutos (1 perro): 13 €. Cada perro adicional compatible: +9 €</li>
-        <li>60 minutos (1 perro): 22 €. Cada perro adicional compatible: +15 €</li>
-      </ul>
       <p>
-        Pre-visita y entrega de llaves: 15 €. En Alginet el desplazamiento está incluido. En
-        temporada alta las visitas pueden ajustarse a 30-45 minutos.
+        Pre-visita y entrega de llaves: 15 €. En Alginet el desplazamiento está incluido.
       </p>
 
       <h2>¿Por qué elegir un cuidador de mascotas en Alginet?</h2>

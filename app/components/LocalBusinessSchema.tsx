@@ -35,7 +35,7 @@ const schema = {
   "@id": "https://kuidapet.es/#negocio",
   name: "KuidaPet",
   description:
-    "Cuidado de mascotas a domicilio. Gatos, perros y pequeñas mascotas en Alginet, Benifaió y la Ribera Alta; paseos de perros en Alginet y Benifaió; cuidado de gatos en Valencia capital.",
+    "Cuidado de mascotas a domicilio. Gatos, perros y pequeñas mascotas en Alginet, Benifaió y la Ribera Alta; estancia de perros sin jaulas en Alginet; cuidado de gatos en Valencia capital.",
   url: "https://kuidapet.es/",
   logo: "https://kuidapet.es/logo-kuidapet.png",
   image: "https://kuidapet.es/logo-kuidapet.png",
@@ -81,10 +81,6 @@ const schema = {
         "Conejos, cobayas, hámsters, hurones, aves, tortugas y peces.",
         riberaAlta.map(ciudad),
       ),
-      servicio("Paseo de perros", "Paseos de 30 y 60 minutos.", [
-        ciudad("Alginet"),
-        ciudad("Benifaió"),
-      ]),
     ],
   },
 };

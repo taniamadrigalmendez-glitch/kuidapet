@@ -4,5 +4,6 @@ export const PREVISITA = 15; // pre-visita y entrega de llaves, se paga siempre
 
 // Alojamiento de perros en casa de la cuidadora (precio por noche).
 export const NOCHE = 24; // estancia normal
-export const NOCHE_ESPECIAL = 28; // cuidados especiales o estancia en exclusiva
+export const NOCHE_ESPECIAL = 28; // perros con necesidades especiales (medicación compleja, curas, postoperatorio)
+export const DIA_EXCLUSIVA = 45; // perro en exclusiva, sin otros perros en el piso (precio por día)
 export const PLAZAS_ALOJAMIENTO = 3; // perros a la vez como máximo

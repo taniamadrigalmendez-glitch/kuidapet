@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "How much does it cost?",
-    a: "A standard visit of 45-60 minutes is €24 and includes up to 3 cats. An extended visit of 75-90 minutes is €35. Travel is included in our Valencia area, and the price is the same every day of the year, weekends and holidays included.",
+    a: "A standard visit of 50 minutes is €24 and includes up to 3 cats. An extended visit of 75-90 minutes is €35. Travel is included in our Valencia area, and the price is the same every day of the year, weekends and holidays included.",
   },
   {
     q: "Can you give my cat medication?",
@@ -115,7 +115,7 @@ export default function Page() {
 
       <h2 className="text-2xl font-semibold mb-4">Prices</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
-        <li>Standard visit (45-60 min): €24</li>
+        <li>Standard visit (50 min): €24</li>
         <li>Extended visit (75-90 min): €35</li>
         <li>Medication Plan (2 visits of 30 min a day): €38</li>
         <li>Long company visit (4 hours): €90</li>

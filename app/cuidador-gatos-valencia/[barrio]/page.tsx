@@ -72,7 +72,7 @@ export default async function Page({ params }: Props) {
           <Link href="/cuidador-gatos-valencia" className={enlace}>
             cuidador de gatos en Valencia
           </Link>
-          . En Valencia capital solo cuidamos gatos; perros, paseos y pequeñas mascotas los atendemos en{" "}
+          . En Valencia capital solo cuidamos gatos; perros y pequeñas mascotas los atendemos en{" "}
           <Link href="/cuidador-mascotas-alginet" className={enlace}>
             Alginet
           </Link>

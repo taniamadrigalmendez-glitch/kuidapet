@@ -20,7 +20,6 @@ const grupos = [
       { href: "/cuidador-mascotas-alginet", texto: "Cuidado de mascotas en Alginet" },
       { href: "/alojamiento-perros-alginet", texto: "Alojamiento de perros sin jaulas" },
       { href: "/cuidador-perros-alginet", texto: "Cuidador de perros en Alginet" },
-      { href: "/paseador-perros-alginet", texto: "Paseador de perros en Alginet" },
     ],
   },
   {
@@ -29,7 +28,6 @@ const grupos = [
       { href: "/cuidador-gatos-benifaio", texto: "Cuidador de gatos en Benifaió" },
       { href: "/cuidador-mascotas-benifaio", texto: "Cuidado de mascotas en Benifaió" },
       { href: "/cuidador-perros-benifaio", texto: "Cuidador de perros en Benifaió" },
-      { href: "/paseador-perros-benifaio", texto: "Paseador de perros en Benifaió" },
     ],
   },
   {

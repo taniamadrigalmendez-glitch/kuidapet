@@ -65,10 +65,6 @@ const faqs = [
     a: `Gatos, perros y pequeñas mascotas: conejos, cobayas, hámsters, jerbos, ratones, hurones, aves domésticas, tortugas y peces ornamentales.`,
   },
   {
-    q: `¿Ofreces paseos de perros en estos pueblos?`,
-    a: `No. Los paseos están disponibles exclusivamente en Alginet y Benifaió. En el resto de pueblos hago visitas a domicilio.`,
-  },
-  {
     q: `¿Cuidas gatos en Valencia ciudad?`,
     a: `Sí, pero solo gatos y en un radio de unos 5 km alrededor de la Avenida Pérez Galdós, con el desplazamiento incluido.`,
   },

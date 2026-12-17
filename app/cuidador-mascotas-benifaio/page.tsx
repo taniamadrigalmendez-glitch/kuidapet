@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta cuidar a un gato en Benifaió?",
-    a: "La visita estándar de 45-60 minutos cuesta 24 € e incluye hasta 3 pequeñas mascotas. Mascota adicional: +3 € por visita. El desplazamiento en Benifaió está incluido.",
+    a: "La visita estándar de 50 minutos cuesta 24 € e incluye hasta 3 pequeñas mascotas. Mascota adicional: +3 € por visita. El desplazamiento en Benifaió está incluido.",
   },
   {
     q: "¿Y si mi mascota necesita medicación?",
@@ -77,7 +77,7 @@ export default function Page() {
 
       <h2>Tarifas para gatos y pequeñas mascotas</h2>
       <ul>
-        <li>Visita estándar (45-60 min): 24 €</li>
+        <li>Visita estándar (50 min): 24 €</li>
         <li>Visita ampliada (75-90 min): 35 €</li>
         <li>Plan medicación (2 visitas de 30 min): 38 €</li>
         <li>Compañía prolongada (4 horas): 90 €</li>
@@ -89,8 +89,8 @@ export default function Page() {
       <h2>Otros servicios en Benifaió</h2>
       <p>
         Si tienes gato, mira el <Link href="/cuidador-gatos-benifaio">cuidador de gatos en Benifaió</Link>.
-        Si tienes perro, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link> y
-        los <Link href="/paseador-perros-benifaio">paseos para perros en Benifaió</Link>. Si vives en
+        Si tienes perro, consulta el <Link href="/cuidador-perros-benifaio">cuidado de perros en Benifaió</Link> y la{" "}
+        <Link href="/alojamiento-perros-alginet">estancia de perros en mi piso de Alginet</Link>. Si vives en
         Alginet, tienes el <Link href="/cuidador-mascotas-alginet">cuidado de mascotas en Alginet</Link>.
       </p>
 
