@@ -46,11 +46,14 @@ export default function PiePagina() {
             KuidaPet
           </p>
           <p className="text-gray-600 leading-relaxed">
-            Cuidado de gatos, perros y pequeñas mascotas a domicilio en Alginet, Benifaió y la Ribera
-            Alta, y de gatos en Valencia capital.
+            Estancia de perros sin jaulas en mi piso de Alginet y cuidado de gatos, perros y pequeñas
+            mascotas a domicilio en la Ribera Alta, y de gatos en Valencia capital.
           </p>
           <p className="mt-3">
             <a href="tel:+34654533971" className="font-semibold text-green-700 hover:underline">654 53 39 71</a>
+          </p>
+          <p className="mt-2">
+            <a href="mailto:kuidapetvalencia@gmail.com" className="font-semibold text-green-700 hover:underline">kuidapetvalencia@gmail.com</a>
           </p>
           {/* Solo Instagram: Facebook y TikTok aún no tienen contenido y restarían confianza. */}
           <p className="mt-3">

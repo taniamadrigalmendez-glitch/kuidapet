@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BanderaUK from "./components/BanderaUK";
 import EnlacesServicios from "./components/EnlacesServicios";
 import CalendarioDisponibilidad from "./components/CalendarioDisponibilidad";
 import { faqReserva } from "./components/faqsComunes";
@@ -323,7 +324,7 @@ export default function Home() {
               <a href="#tarifas" className="p2-btn p3-btn p3-btn--borde">Ver precios</a>
             </div>
             <p className="p3-idioma">
-              Hablo español e inglés · <Link href="/en" lang="en">English version</Link>
+              Hablo español e inglés · <Link href="/en" lang="en"><BanderaUK /> English version</Link>
             </p>
           </div>
           <div className="p3-hero__foto">
@@ -533,7 +534,7 @@ export default function Home() {
             <p className="p3-ingles">
               <strong>Hablo español e inglés.</strong>{" "}
               <span lang="en">I speak English, so we can talk in English too.</span>{" "}
-              <Link href="/en" lang="en">English version →</Link>
+              <Link href="/en" lang="en"><BanderaUK /> English version →</Link>
             </p>
           </div>
         </div>
@@ -614,6 +615,9 @@ export default function Home() {
               </a>
               <a href="tel:+34654533971" className="p2-btn p3-btn p3-btn--transparente">Llamar al 654 53 39 71</a>
             </div>
+            <p className="p3-correo">
+              Escríbeme también por correo: <a href="mailto:kuidapetvalencia@gmail.com">kuidapetvalencia@gmail.com</a>
+            </p>
           </div>
         </div>
       </section>

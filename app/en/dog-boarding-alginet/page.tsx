@@ -190,6 +190,9 @@ export default function Page() {
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="p2-btn p3-btn p3-btn--blanco">Check dates on WhatsApp</a>
               <a href="tel:+34654533971" className="p2-btn p3-btn p3-btn--transparente">Call +34 654 53 39 71</a>
             </div>
+            <p className="p3-correo">
+              Or email me: <a href="mailto:kuidapetvalencia@gmail.com">kuidapetvalencia@gmail.com</a>
+            </p>
           </div>
         </div>
       </section>

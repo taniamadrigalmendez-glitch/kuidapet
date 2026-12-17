@@ -486,3 +486,5 @@ body:has(main[data-portada]) {
 .p3-foto-ancha { margin: 32px 0 0; }
 .p3-foto-ancha img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; }
 .p3-foto-ancha figcaption { margin-top: 10px; text-align: center; color: var(--p2-muted); font-size: 15px; }
+.p3-correo { flex-basis: 100%; margin: 0; color: #dbe9e0; font-size: 15px; }
+.p3-correo a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BanderaUK from "../components/BanderaUK";
 import ResenasGoogle from "../components/ResenasGoogle";
 import { faqVeterinario, faqAntelacion } from "../components/faqsComunes";
 import { NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO, SENAL } from "../components/pagos";
@@ -194,7 +195,7 @@ export default function Page() {
             </div>
             <ResenasGoogle className="mt-5" />
             <p className="p3-idioma">
-              Hablo español e inglés · <Link href="/en/dog-boarding-alginet" lang="en">English version</Link>
+              Hablo español e inglés · <Link href="/en/dog-boarding-alginet" lang="en"><BanderaUK /> English version</Link>
             </p>
           </div>
           <div className="p3-hero__foto p3-hero__foto--alta">
@@ -401,6 +402,9 @@ export default function Page() {
               </a>
               <a href="tel:+34654533971" className="p2-btn p3-btn p3-btn--transparente">Llamar al 654 53 39 71</a>
             </div>
+            <p className="p3-correo">
+              Escríbeme también por correo: <a href="mailto:kuidapetvalencia@gmail.com">kuidapetvalencia@gmail.com</a>
+            </p>
           </div>
           <p className="p3-aviso p3-aviso--centro">
             ¿Prefieres que tu perro se quede en su casa? <Link href="/cuidador-perros-alginet">Cuidado de perros a domicilio en Alginet</Link>.

@@ -5,6 +5,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import BanderaUK from "../BanderaUK";
 
 const WHATSAPP =
   "https://wa.me/34654533971?text=" +
@@ -84,8 +85,8 @@ export default function Cabecera() {
               Español
             </Link>
           ) : (
-            <Link href={otroIdioma} lang="en" title="English version" className="text-sm font-semibold text-gray-700 hover:text-green-700 mr-1 px-2">
-              EN
+            <Link href={otroIdioma} lang="en" title="English version" className="inline-flex items-center gap-1.5 text-sm font-semibold text-gray-700 hover:text-green-700 mr-1 px-2">
+              <BanderaUK /> EN
             </Link>
           )}
           <a
