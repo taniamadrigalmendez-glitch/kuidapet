@@ -180,7 +180,8 @@ export default function Page() {
         <Link href="/cuidador-mascotas-alginet">mascotas en Alginet</Link>,{" "}
         <Link href="/cuidador-mascotas-benifaio">mascotas en Benifaió</Link>,{" "}
         <Link href="/cuidador-perros-alginet">perros en Alginet</Link>,{" "}
-        <Link href="/cuidador-perros-benifaio">perros en Benifaió</Link> y{" "}
+        <Link href="/cuidador-perros-benifaio">perros en Benifaió</Link>,{" "}
+        <Link href="/alojamiento-perros-alginet">alojamiento de perros sin jaulas en Alginet</Link> y{" "}
         <Link href="/condiciones-de-reserva">condiciones de reserva</Link>.
       </p>
 

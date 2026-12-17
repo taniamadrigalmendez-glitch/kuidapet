@@ -40,6 +40,10 @@ export default function GatosRiberaPage({ slug }: { slug: string }) {
           <Link href="/cuidador-mascotas-ribera-alta" className={enlace}>
             cuidado de mascotas en la Ribera Alta
           </Link>
+          . Si te vas varios días y tu perro no puede quedarse solo en casa, puede alojarse en mi{" "}
+          <Link href="/alojamiento-perros-alginet" className={enlace}>
+            piso de Alginet, sin jaulas
+          </Link>
           . También cuido gatos en{" "}
           {vecinos.map((v, i) => (
             <span key={v.slug}>

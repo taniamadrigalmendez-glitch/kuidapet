@@ -1,4 +1,5 @@
 // Datos estructurados de negocio local (schema.org) para Google.
+import { NOCHE } from "./pagos";
 // Si cambias teléfono, zonas o servicios, actualízalos aquí.
 
 const ciudad = (name: string) => ({ "@type": "City", name });
@@ -24,9 +25,10 @@ const valenciaCirculo = {
   geoRadius: 5000,
 };
 
-const servicio = (name: string, description: string, areaServed: unknown) => ({
+const servicio = (name: string, description: string, areaServed: unknown, extra: { price?: number; url?: string } = {}) => ({
   "@type": "Offer",
-  itemOffered: { "@type": "Service", name, description, areaServed },
+  ...(extra.price ? { price: extra.price, priceCurrency: "EUR" } : {}),
+  itemOffered: { "@type": "Service", name, description, areaServed, ...(extra.url ? { url: extra.url } : {}) },
 });
 
 const schema = {
@@ -74,8 +76,9 @@ const schema = {
       ),
       servicio(
         "Alojamiento de perros sin jaulas en el piso de la cuidadora",
-        "Máximo 3 perros, sin jaulas y climatizado. Perros mayores, enfermos, en recuperación, con ansiedad o que no conviven con otros perros.",
+        "Máximo 3 perros, sin jaulas y climatizado. Perros mayores, pequeños, sensibles, en recuperación, con ansiedad o que no conviven con otros perros. Visita previa gratis.",
         [ciudad("Alginet")],
+        { price: NOCHE, url: "https://kuidapet.es/alojamiento-perros-alginet" },
       ),
       servicio(
         "Cuidado de pequeñas mascotas a domicilio",

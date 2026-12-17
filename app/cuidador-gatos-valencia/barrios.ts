@@ -28,7 +28,7 @@ export const barrios: Barrio[] = [
     ],
     porQue: [
       "En Patraix la mayoría de los gatos viven en pisos y conocen muy bien su casa: cada rincón, cada ventana y su sitio para dormir. Sacarlos de ahí para llevarlos a una residencia suele estresarlos más que quedarse solos con visitas diarias.",
-      "Con visitas a domicilio mantiene sus horarios de comida y su arenero, y yo comprobamos cada día que come, bebe y está bien.",
+      "Con visitas a domicilio mantiene sus horarios de comida y su arenero, y comprobamos cada día que come, bebe y está bien.",
     ],
     faqs: [
       {

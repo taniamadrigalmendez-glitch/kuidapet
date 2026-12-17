@@ -39,13 +39,21 @@ const comparativa = [
   ["News", "Depends on the kennel", "Photos, videos and a report every day"],
 ];
 
+const special = [
+  { t: "Senior dogs", d: "I respect their pace, naps and short walks. If your dog has reduced mobility or incontinence, I adapt." },
+  { t: "Ill or recovering", d: "Medication, rest after surgery and simple care of small wounds, always following your vet's instructions." },
+  { t: "Small, sensitive or anxious", d: "Small dogs that have never slept away from home, shy dogs and dogs stressed by noise: a calm flat, no children, few dogs, fixed routines and lots of patience." },
+  { t: "Can't be with other dogs", d: "They stay exclusively. On those days I don't take any other dogs." },
+];
+
 const faqs = [
   { q: "How much does it cost?", a: `€${NOCHE} per night. Dogs with special needs (complex medication, wound care, after surgery): €${NOCHE_ESPECIAL} per night. Exclusive stay with no other dogs in the flat: €${DIA_EXCLUSIVA} per day.` },
   { q: "Is it a house with a garden?", a: "No, it's a flat in Alginet, heated and air-conditioned, with no children and no smokers. There is no garden: dogs go out several times a day, calmly and at their own pace." },
   { q: "My dog is anxious or doesn't get on with other dogs. Can it stay?", a: "Yes. These are the dogs I most like working with. If needed, your dog stays exclusively, with no other dogs those days." },
   { q: "My dog is old or ill. Can you look after it?", a: "Yes. I care for senior dogs, dogs with chronic illness, dogs recovering from surgery and dogs with reduced mobility. I give medication and clean small wounds, always following your vet's written instructions. I don't do veterinary treatment: if I notice anything unusual, I tell you and take your dog to the vet if needed." },
   { q: "What should I bring?", a: "Food, medication with the vet's instructions in writing, its bed or a blanket that smells of home, lead and favourite toy, plus its health booklet with vaccinations and worming up to date." },
-  { q: "How do I book?", a: `Message me on WhatsApp with your dates. If there's space, you come to meet me and see the flat, and if your dog is comfortable you book with a €${SENAL} deposit by Bizum, deducted from the total.` },
+  { q: "How do I book?", a: `Message me on WhatsApp with your dates. If there's space, you come to meet me and see the flat (this first visit is free), and if your dog is comfortable you book with a €${SENAL} deposit by Bizum, deducted from the total. You pay the rest on the day you drop your dog off.` },
+  { q: "What if I need to cancel?", a: "Cancel 7 days or more before the stay and I refund 100% of what you paid, deposit included. Between 6 and 4 days before, 50%. 3 days or less before, no refund. If you collect your dog early, unused nights are not refunded." },
   { q: "Where is the flat?", a: "In Alginet (Valencia), about 30 minutes from Valencia city. For the safety of the dogs I care for, I give you the exact address when we arrange your visit." },
 ];
 
@@ -147,7 +155,29 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="prices" className="p3-seccion p2-superficie">
+      <section className="p3-seccion p2-superficie">
+        <div className="p2-wrap">
+          <div className="p3-cabeza">
+            <h2>Dogs that need special care</h2>
+            <p className="p2-sub">Not every dog needs the same care. The dogs that struggle most in kennels are exactly the ones I know best.</p>
+          </div>
+          <ul className="p3-rasgos">
+            {special.map((s) => (
+              <li key={s.t}>
+                <h3>{s.t}</h3>
+                <p>{s.d}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="p3-aviso p3-aviso--centro">
+            Before the stay I ask for your vet&apos;s instructions in writing. I follow them exactly, never
+            change doses and don&apos;t do veterinary treatment: if I notice anything unusual, I tell you
+            straight away and take your dog to its vet if needed.
+          </p>
+        </div>
+      </section>
+
+      <section id="prices" className="p3-seccion">
         <div className="p2-wrap">
           <div className="p3-cabeza"><h2>Prices</h2></div>
           <ul className="p3-precios">
@@ -160,6 +190,14 @@ export default function Page() {
             welcome when there are no other bookings those days. Christmas, Easter, Fallas and summer fill
             up early.
           </p>
+          <div className="p2-caja p3-requisitos">
+            <h3>Requirements</h3>
+            <ul className="p2-lista-info">
+              <li>Vaccinations, worming and flea and tick treatment up to date (health booklet).</li>
+              <li>Your vet&apos;s instructions in writing if your dog takes medication or needs wound care.</li>
+              <li>A free meet-and-greet visit before the first stay.</li>
+            </ul>
+          </div>
         </div>
       </section>
 

@@ -67,8 +67,8 @@ const especiales = [
     alt: "Una perrita dormida en el sofá sobre una manta",
   },
   {
-    t: "Con ansiedad o miedosos",
-    d: "Piso tranquilo, sin niños, pocos perros, rutinas fijas y mucha paciencia.",
+    t: "Pequeños, sensibles o con ansiedad",
+    d: "Perros pequeños que nunca han dormido fuera de casa, miedosos o que se estresan con el ruido: piso tranquilo, sin niños, pocos perros, rutinas fijas y mucha paciencia.",
     foto: "/fotos/piso/westie-calma.jpg",
     alt: "Un westie tranquilo tumbado en casa",
   },
@@ -293,7 +293,7 @@ export default function Page() {
         <div className="p2-wrap">
           <div className="p3-cabeza">
             <h2>Perros que necesitan un cuidado especial</h2>
-            <p className="p2-sub">Los perros que peor lo pasan en una residencia son justo los que mejor conozco.</p>
+            <p className="p2-sub">No todos los perros necesitan los mismos cuidados. Los que peor lo pasan en una residencia son justo los que mejor conozco.</p>
           </div>
           <ul className="p3-tarjetas p3-tarjetas--cuatro">
             {especiales.map((e) => (
@@ -426,7 +426,10 @@ export default function Page() {
             </p>
           </div>
           <p className="p3-aviso p3-aviso--centro">
-            ¿Prefieres que tu perro se quede en su casa? <Link href="/cuidador-perros-alginet">Cuidado de perros a domicilio en Alginet</Link>.
+            ¿Prefieres que tu perro se quede en su casa? Hago visitas a domicilio en{" "}
+            <Link href="/cuidador-perros-alginet">Alginet</Link>,{" "}
+            <Link href="/cuidador-perros-benifaio">Benifaió</Link> y el resto de la{" "}
+            <Link href="/cuidador-mascotas-ribera-alta">Ribera Alta</Link>.
           </p>
         </div>
       </section>

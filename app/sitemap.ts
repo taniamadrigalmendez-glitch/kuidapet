@@ -15,14 +15,14 @@ const paginas: { ruta: string; lastModified: string; priority: number }[] = [
   { ruta: "/cuidador-gatos-benifaio", lastModified: "2026-11-29", priority: 0.9 },
   { ruta: "/cuidador-mascotas-alginet", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/cuidador-mascotas-benifaio", lastModified: "2026-11-29", priority: 0.8 },
-  { ruta: "/cuidador-mascotas-ribera-alta", lastModified: "2026-11-30", priority: 0.8 },
+  { ruta: "/cuidador-mascotas-ribera-alta", lastModified: "2026-12-17", priority: 0.8 },
   { ruta: "/alojamiento-perros-alginet", lastModified: "2026-12-17", priority: 0.9 },
   { ruta: "/cuidador-perros-alginet", lastModified: "2026-12-17", priority: 0.8 },
   { ruta: "/cuidador-perros-benifaio", lastModified: "2026-11-29", priority: 0.8 },
   { ruta: "/en", lastModified: "2026-12-17", priority: 0.8 },
   { ruta: "/en/cat-sitter-valencia", lastModified: "2026-11-30", priority: 0.8 },
   { ruta: "/en/dog-boarding-alginet", lastModified: "2026-12-17", priority: 0.8 },
-  { ruta: "/condiciones-de-reserva", lastModified: "2026-11-29", priority: 0.5 },
+  { ruta: "/condiciones-de-reserva", lastModified: "2026-12-17", priority: 0.5 },
 ];
 
 const paginasGuias = [
@@ -32,7 +32,7 @@ const paginasGuias = [
 
 const paginasPueblos = pueblosRibera.map((p) => ({
   ruta: `/cuidador-gatos-${p.slug}`,
-  lastModified: "2026-11-30",
+  lastModified: "2026-12-17",
   priority: 0.8,
 }));
 
