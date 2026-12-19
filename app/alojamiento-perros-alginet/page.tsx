@@ -7,8 +7,8 @@ import { faqVeterinario, faqAntelacion } from "../components/faqsComunes";
 import { NOCHE, NOCHE_ESPECIAL, DIA_EXCLUSIVA, PLAZAS_ALOJAMIENTO, SENAL } from "../components/pagos";
 
 const url = "https://kuidapet.es/alojamiento-perros-alginet";
-const title = "Alojamiento para perros sin jaulas en Alginet | KuidaPet";
-const description = `Tu perro se queda en un piso tranquilo de Alginet, sin jaulas y con ${PLAZAS_ALOJAMIENTO} perros como máximo. Para perros mayores, sensibles, pequeños o con ansiedad. ${NOCHE} €/noche.`;
+const title = "Alternativa a la residencia canina en Alginet | KuidaPet";
+const description = `¿Buscas residencia canina cerca de Alzira, Algemesí o Carlet? Tu perro se queda en mi piso de Alginet, sin jaulas y con ${PLAZAS_ALOJAMIENTO} perros como máximo. ${NOCHE} €/noche.`;
 
 export const metadata: Metadata = {
   title,
@@ -91,6 +91,14 @@ const faqs = [
   {
     q: "¿Cuánto cuesta dejar a mi perro en tu piso?",
     a: `${NOCHE} € la noche. Si necesita cuidados especiales (medicación compleja, curas, postoperatorio), ${NOCHE_ESPECIAL} € la noche. Si tiene que estar en exclusiva, sin otros perros en el piso, ${DIA_EXCLUSIVA} € al día.`,
+  },
+  {
+    q: "¿Es una residencia canina?",
+    a: `No. Es mi piso, donde vivo yo. Tu perro convive conmigo, sin jaulas ni boxes, y con ${PLAZAS_ALOJAMIENTO} perros como máximo. Si buscas una residencia o un hotel para perros pero te preocupa que lo pase mal, esta es la alternativa.`,
+  },
+  {
+    q: "¿Puedo dejar a mi perro si vivo en Alzira, Algemesí o Carlet?",
+    a: "Sí. Lo traes a mi piso de Alginet y lo recoges a la vuelta. Antes hacemos una visita previa gratis para que os conozca.",
   },
   {
     q: "¿Usáis jaulas o boxes?",
@@ -183,7 +191,9 @@ export default function Page() {
               <strong>Tu perro no duerme en una jaula: duerme en mi piso, conmigo, y si quiere, en el sofá o en la cama.</strong>{" "}
               Cuido como máximo {PLAZAS_ALOJAMIENTO} perros a la vez en un piso tranquilo y climatizado de
               Alginet. Me especializo en los perros que peor lo pasan en una residencia: los mayores, los
-              enfermos, los que tienen ansiedad y los que no pueden estar con otros perros.
+              enfermos, los que tienen ansiedad y los que no pueden estar con otros perros. Es una
+              alternativa a la residencia canina para familias de Alginet, Alzira, Algemesí, Carlet y toda
+              la Ribera.
             </p>
             <ul className="p3-chips">
               <li>Sin jaulas</li>
