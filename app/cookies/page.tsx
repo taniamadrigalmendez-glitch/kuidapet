@@ -61,6 +61,12 @@ export default function Page() {
         </table>
       </div>
 
+      <p>
+        Para saber cuántas personas visitan la web y qué páginas se ven más, uso Cloudflare Web
+        Analytics. <strong>No guarda cookies en tu dispositivo</strong> ni te identifica: solo cuenta
+        visitas de forma anónima y agregada.
+      </p>
+
       <h2>3. Enlaces a otros sitios</h2>
       <p>
         Esta web incluye enlaces, como el botón de WhatsApp, que te llevan fuera de kuidapet.es. Cada
